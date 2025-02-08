@@ -1,0 +1,1 @@
+Aside from the function covered elsewhere, there is not much else a user needs to do. As discussed, there is the `Home` area for notifications and the `Logs` one for further information and troubleshooting, but there are a couple of more.
