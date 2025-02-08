@@ -1,0 +1,1 @@
+Since <b>Streaming Library Manager</b> is designed to run as a service that you access through a webpage, it should be set up to launch at system startup. There may also be reasons to start manually, like after initial installation or an upgrade.
