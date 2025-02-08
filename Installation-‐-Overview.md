@@ -1,0 +1,35 @@
+![SpaceX_ASDS_in_position_prior_to_Falcon_9_Flight_17_carrying_CRS-6_(17127808431)_EDITED](https://github.com/user-attachments/assets/c45005cf-081f-4eba-bcb4-fcdccd7ca281)
+<i>Image (edited) courtesy of SpaceX, CC0, via Wikimedia Commons.</i>
+
+There are several methods to install <b>Streaming Library Manager</b> and only one should be followed. While Docker is the preferred route for those who have it as it is the most controlled path, if you are not comfortable with Docker or are having issues, you can do a straight self-deployment in Windows or Linux, or use Python in any OS type. For those unfamiliar with Docker, you can easily [install Docker Desktop as a stand-alone application](https://www.docker.com/products/docker-desktop/). If you are installing Docker in Windows, please set up Windows Subsystem for Linux (WSL) first by following [these directions](https://community.getchannels.com/t/espn-fox-sports-with-custom-channels-via-eplustv/31144/591). Channels DVR users who have deployed [OliveTin for Channels](https://community.getchannels.com/t/37609) and/or [Project One-Click](https://community.getchannels.com/t/39669) can use those, as well, to simplify the process. Just follow one of these paths throughout the entire installation, doing the step-by-step actions exactly as described.
+
+![SLM Installation Decision Tree v2](https://github.com/user-attachments/assets/0cd52be1-bbe3-45ea-98b3-ecf906d2565f)
+
+You can also follow along in the video here:
+
+[![image](https://github.com/user-attachments/assets/89f8ef22-80bd-42a5-a827-24723f1c4515)](https://www.youtube.com/watch?v=APuUaAvNo-k)
+* [00:00:00](https://www.youtube.com/watch?v=APuUaAvNo-k&t=0s) Introduction
+* [00:02:14](https://www.youtube.com/watch?v=APuUaAvNo-k&t=134s) Docker Info
+* [00:03:19](https://www.youtube.com/watch?v=APuUaAvNo-k&t=199s) Portainer Info
+* [00:04:53](https://www.youtube.com/watch?v=APuUaAvNo-k&t=293s) Installation
+* [00:10:16](https://www.youtube.com/watch?v=APuUaAvNo-k&t=616s) Installation Verification
+* [00:12:36](https://www.youtube.com/watch?v=APuUaAvNo-k&t=756s) First Time Launch
+* [00:15:02](https://www.youtube.com/watch?v=APuUaAvNo-k&t=902s) Settings - Channels URL
+* [00:16:43](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1003s) Settings - Channels Folder
+* [00:18:35](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1115s) Settings - Search Defaults and Streaming Services
+* [00:20:50](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1250s) Manage Streaming Services
+* [00:27:07](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1627s) Settings - Prune
+* [00:28:34](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1714s) Settings - More for Later
+* [00:28:51](https://www.youtube.com/watch?v=APuUaAvNo-k&t=1731s) Streaming Services, Files, Notifications, and Logs
+* [00:35:40](https://www.youtube.com/watch?v=APuUaAvNo-k&t=2140s) Add Program - Search
+* [00:43:27](https://www.youtube.com/watch?v=APuUaAvNo-k&t=2607s) Add Program - Manual
+* [00:48:22](https://www.youtube.com/watch?v=APuUaAvNo-k&t=2902s) Modify Programs
+* [00:53:07](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3187s) Run Process - Overview and Generate Stream Links
+* [00:55:35](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3335s) Stream Link Files
+* [00:59:14](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3554s) Run Process - Import Updates from Channels and Modify Episodes
+* [01:02:11](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3731s) Delete Episodes and Run Process - Get New Episodes
+* [01:04:47](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3887s) Update Media in Channels
+* [01:06:08](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3968s) Settings - Scheduler
+* [01:08:56](https://www.youtube.com/watch?v=APuUaAvNo-k&t=4136s) Final Thoughts
+
+As a general note, it does not matter "where" <b>Streaming Library Manager</b> is installed; it could even be placed in the Channels DVR directory. The only requirements are that—if you are using Channels DVR—it must be on a machine and in a location that has directory access to the Channels DVR directory and be able to see the Channels DVR Administrative webpage. Otherwise, the program should function normally anywhere.
