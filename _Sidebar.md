@@ -78,4 +78,6 @@
 
 ### [Troubleshooting / FAQ](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ)
 
+### [Version History](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Version-History)
+
 ### [Support](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Support)
