@@ -1,0 +1,1 @@
+Complete version history can be seen on the [releases page](https://github.com/babsonnexus/stream-link-manager-for-channels/releases) here on GitHub or in the [About](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-About) area in a local installation.
