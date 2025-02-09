@@ -17,25 +17,25 @@
 ### Docker
 * **[Installation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Docker)**
 * **[Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Docker)**
-* **[Post Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Post-Startup-Activities)**
+* **[First Time Build](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/First-Time-Build)**
 * **[Upgrade](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Upgrade-%E2%80%90-Docker)**
 
 ### Windows
 * **[Installation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Windows)**
 * **[Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Windows)**
-* **[Post Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Post-Startup-Activities)**
+* **[First Time Build](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/First-Time-Build)**
 * **[Upgrade](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Upgrade-%E2%80%90-Windows)**
 
 ### Linux
 * **[Installation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Linux)**
 * **[Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Linux)**
-* **[Post Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Post-Startup-Activities)**
+* **[First Time Build](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/First-Time-Build)**
 * **[Upgrade](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Upgrade-%E2%80%90-Linux)**
 
 ### Python
 * **[Installation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Python)**
 * **[Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Python)**
-* **[Post Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Post-Startup-Activities)**
+* **[First Time Build](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/First-Time-Build)**
 * **[Upgrade](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Upgrade-%E2%80%90-Python)**
 
 ## Usage
