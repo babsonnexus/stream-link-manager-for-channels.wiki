@@ -110,7 +110,7 @@ Follow the directions related to "TIMEZONE" in the installation steps above.
 This block is just an indicator to let you know nothing is stuck and that things are still running in the background. For actions that last less than a couple of seconds, not enough time will pass to begin to fill it in. For anything longer, you will see information fill up to the top, but it will all clear out when the process finishes running. However, there are some issues with certain browsers like Safari where it seems incapable of displaying what is happening. Rest assured that although the background process is running as expected, you can always verify in the logs if desired.
 
 ### Additional questions or issues
-For general **Streaming Library Manager** support, please visit the **[Channels Community Message Board](https://community.getchannels.com/t/42369)** or open a question under `Issues` above. Otherwise, for specific extension questions, see:
+For general **Streaming Library Manager** support, please visit the **[Channels Community Message Board](https://community.getchannels.com/t/42369)** or open a question under **[Issues](https://github.com/babsonnexus/stream-link-manager-for-channels/issues)** above. Otherwise, for specific extension questions, see:
 
 * **[SLM](https://community.getchannels.com/t/39684)**
 * **[PLM](https://community.getchannels.com/t/41719)**
