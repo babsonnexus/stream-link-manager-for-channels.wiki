@@ -28,7 +28,7 @@ In the first row, you can select a `Source`, put a `URL`, and click the `Test` b
 
 ![image](https://github.com/user-attachments/assets/fad552d7-3bff-4ee1-a5d4-909625df09cc)
 
-Doing so will give you the option to open the streaming m3u8 in the tool of your choice, thus confirming the availability and correctness of the original `URL`.
+Doing so will give you the option to open the streaming m3u8 in the tool of your choice, thus confirming the availability and correctness of the original `URL`. If nothing happens, it is most likely you have a pop-up blocker enabled that is blocking this function and need to add an allowance exception for **Streaming Library Manager**.
 
 ![image](https://github.com/user-attachments/assets/9a85673e-f6d7-4e9c-9f40-e7dc9f352f4c)
 
