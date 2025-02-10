@@ -1,3 +1,7 @@
+_**NOTE:** Due the variety and near infinite possible flavors of Linux installations, this path may not work in your particular setup. While most major configurations have been attempted to be represented, yours may not be possible. No additional support will be provided for this route and you are directed to follow the [Docker](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Docker) or [Python](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Python) directions._
+
+---
+
 1. Download the [slm.sh](https://github.com/babsonnexus/stream-link-manager-for-channels/blob/main/executables/slm.sh) file and place it in the final destination folder.
 
 ![image](https://github.com/user-attachments/assets/49a843e6-3819-4a3a-9513-a8c6768d269f)
