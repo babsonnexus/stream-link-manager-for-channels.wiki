@@ -4,6 +4,15 @@ MacOS and all other operating systems are fully supported using the four Docker 
 ### [GEN] I am having an issue with the Linux installer.
 Unlike Windows, Linux comes in many, many flavors. While I have attempted to capture most major situations, there isn't a good way to deal with all of them. There are just too many variables and I cannot provide support for all possible configurations. It is highly recommended to install Docker Desktop to create the necessary standardization.
 
+### [GEN] After an install/upgrade, the program won't start. Looking at the logs, it appears to be in an infinite loop trying to connect to `justwatch.com`.
+
+This is a safety check in all versions of **Streaming Library Manager** to make sure it doesn't delete everything in case there is an issue. If you see this behavior it means that either you are having an internet issue, JustWatch is down, or JustWatch is refusing your connection. Some potential resolutions include:
+
+* Trying again later.
+* Making sure there are no filtering mechanisms like a VPN or router-level blocker involved in the connection to JustWatch. JustWatch may see connections from things like a VPN as an attack and block them.
+* Rebooting your router.
+* Releasing your internet service provider's assigned IP address and then rebooting your router to get a new one (as the old one may be refused by JustWatch).
+
 ### [SLM] My Streaming Service is missing.
 First, make sure you have selected the correct country code and saved. If that is already done, please make a request for the missing service by filling out [this form](https://forms.gle/APyd1t8qs3nhpKRy9). Note that JustWatch is responsible for the availability of Streaming Services and SLM is just a downstream consumer.
 
