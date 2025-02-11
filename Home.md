@@ -10,6 +10,3 @@ Making these tasks a seamless and simple experience is the purpose behind <b>Str
 * **Streaming Library Manager Solo Edition**
 
 <i><b>NOTE:</b> Some of the visuals seen in the videos and in the screen shots throughout may be out of date as updates to format and functionality have been applied to the program.</i>
-
-
-### [»»»» Extensions »»»»](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Overview)
