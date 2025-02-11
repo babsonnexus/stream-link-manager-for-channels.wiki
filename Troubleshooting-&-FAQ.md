@@ -2,7 +2,7 @@
 MacOS and all other operating systems are fully supported using the four Docker paths and the Python path. There are even specific directions in the Python path for creating your own application on that OS. However, without physical copies of machines with those operating systems running, I cannot create a stand-alone application for that particular environment. Installing Docker Desktop is free and fairly easy. After that, it is basically a copy & paste job from the details in this repo.
 
 ### [GEN] I am having an issue with the Linux installer.
-Unlike Windows, Linux comes in many, many flavors. While I have attempted to capture most major situations, there isn't a good way to deal with all of them. There are just too many variables and I cannot provide support for all possible configurations. It is highly recommended to install Docker Desktop to create the necessary standardization.
+Unlike Windows, Linux comes in many, many flavors. While I have attempted to capture most major situations, there isn't a good way to deal with all of them. There are just too many variables and I cannot provide support for all possible configurations. It is highly recommended to install Docker Desktop to create the necessary standardization. Otherwise, follow the Python path for a self-deployment.
 
 ### [GEN] After an install/upgrade, the program won't start. Looking at the logs, it appears to be in an infinite loop trying to connect to `justwatch.com`.
 
