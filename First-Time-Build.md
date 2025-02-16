@@ -9,20 +9,20 @@ Also worth highlighting: if you are using Docker, you may still see it says it s
 2. With the startup complete, you can navigate to the webpage:
 
 ```
-https://localhost:[YOUR_PORT_HERE]
+http://localhost:[YOUR_PORT_HERE]
 ```
 
 i.e.,
 
 ```
 Default...
-https://localhost:5000
+http://localhost:5000
 
 Example Mapped...
-https://localhost:7900
+http://localhost:7900
 ```
 
-If you are on a different machine than where <b>Streaming Library Manager</b> is installed, you will need to use the name or IP Address of that machine in place of ```localhost``` and make sure the port is open (as discussed in the installation directions) to be accessed.
+If you are on a different machine than where <b>Streaming Library Manager</b> is installed, you will need to use the name or IP Address of that machine in place of ```localhost``` and make sure the port is open (as discussed in the installation directions) to be accessed. It is also important to note that you should use `http://` and not `https://` as the latter may cause the webpage to not be able to load.
 
 3. Once at the location, you should see the homepage:
 
