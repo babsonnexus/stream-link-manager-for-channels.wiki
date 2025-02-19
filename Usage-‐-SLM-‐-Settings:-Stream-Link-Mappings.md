@@ -35,4 +35,10 @@ This results in the following for a Movie and TV Show:
 
 ![image](https://github.com/user-attachments/assets/ea42f9c6-6f0b-4ec3-927b-5c5bb5ae0955)
 
-It is not required to set these **Stream Link Mappings** immediately; they can be added, deleted, or modified at any time.
+If for some reason an application has not been set up to accept deep links or was built incorrectly so it has improper behavior, you could also make the mapping just open up the app directly. For Android/Google TV, you can use the `intent://` command to open up an application. For example, Kanopy (`kanopy.com`) would be `intent://com.kanopy.tvapp` and Hoopla (`hoopladigital.com`) would be `intent://com.hoopladigital.android`.
+
+![image](https://github.com/user-attachments/assets/fe5036ef-ea59-4c44-9c2f-1fb0863e2cfb)
+
+Although this means it will not go to the content directly and you will have to search for it, it will at the very least open the correct app where the content lives.
+
+No matter the approach, it is not required to set these **Stream Link Mappings** immediately; they can be added, deleted, or modified at any time.
