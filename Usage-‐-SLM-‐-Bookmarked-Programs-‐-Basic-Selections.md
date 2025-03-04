@@ -1,4 +1,4 @@
-No matter the search or add method used, clicking on a Movie will get you something like this:
+No matter the search or add method used, choosing a Movie will get you something like this:
 
 ![image](https://github.com/user-attachments/assets/86499e3f-2e3a-44be-97d3-a7d0dc2e05ec)
 
