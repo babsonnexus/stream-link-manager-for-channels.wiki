@@ -4,6 +4,14 @@ MacOS and all other operating systems are fully supported using the four Docker 
 ### [GEN] I am having an issue with the Linux installer.
 Unlike Windows, Linux comes in many, many flavors. While I have attempted to capture most major situations, there isn't a good way to deal with all of them. There are just too many variables and I cannot provide support for all possible configurations. It is highly recommended to install Docker Desktop to create the necessary standardization. Otherwise, follow the Python path for a self-deployment.
 
+### [GEN] Windows says that this program is a virus (Trojan:Win32/Wacatac.B!ml). Are you trying to hijack my system? 
+_Windows Defender_ is a bit overzealous with Python code that has been converted to an executable. Despite what a Google search may return, this is actually a generic response for an executable that Windows does not recognize. You should just set `slm.exe` to be allowed as an exception and it will not bother you again.
+
+* Open `Virus & threat protection`
+* Under `Virus & threat protection settings`, click `Manage settings`
+* Scroll down to `Exclusions` and click `Add or remove exclusions`
+* Click `+ Add an exclusion`, choose file, and then navigate to the **Streaming Library Manager** directory and select the `slm.exe` file.
+
 ### [GEN] After an install/upgrade, the program won't start. Looking at the logs, it appears to be in an infinite loop trying to connect to `justwatch.com`.
 
 This is a safety check in all versions of **Streaming Library Manager** to make sure it doesn't delete everything in case there is an issue. If you see this behavior it means that either you are having an internet issue, JustWatch is down, or JustWatch is refusing your connection. Some potential resolutions include:
