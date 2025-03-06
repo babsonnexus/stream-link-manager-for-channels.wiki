@@ -79,10 +79,12 @@
 * **[Files](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-Files)**
 * **[About](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-About)**
 
-## Other
+## Information
+
+### Upkeep
+* **[Version History](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Version-History)**
+* **[Prerelease](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)**
 
 ### [Troubleshooting / FAQ](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ)
-
-### [Version History](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Version-History)
 
 ### [Support](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Support)
