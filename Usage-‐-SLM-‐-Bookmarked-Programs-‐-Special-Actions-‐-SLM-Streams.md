@@ -1,0 +1,31 @@
+### NOTE: This is only available in the [Prerelease version](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
+
+Among some video hosting sites, SLM has the ability to turn their programs into content that can be consumed natively by different applications, notably the Channels DVR client internal player.
+
+![Image](https://github.com/user-attachments/assets/1597ae48-f720-4e33-aa07-7f4fc7aceef7)
+_Example of a YouTube video in the Channels DVR client for Android TV_
+
+![Image](https://github.com/user-attachments/assets/7b5ab62a-d673-4856-a42f-16cbaad57bd5)
+_Example of a Twitch Video in the Channels DVR client for Android TV_
+
+This is known as an "SLM Stream" and in `Special Action`, you can select `Make SLM Stream` in order to take advantage of this feature.
+
+![image](https://github.com/user-attachments/assets/1d2dcbb0-bebb-4325-98ce-4565d6525c13)
+
+All that is necessary is to put a link to the program in the `Stream Link/File Override` field and make this selection.
+
+![image](https://github.com/user-attachments/assets/0183bb41-4690-4cb6-a105-f861b8abb362)
+
+This works with a variety providers including _YouTube_, _Twitch_, _Daily Motion_, and more! A theoretical list of possible services is available [here](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md), however your mileage may vary. **Streaming Library Manager** provides no guarantee that any specific one will work. More so, the content cannot have DRM protections enabled. That said, there may be specialized ways to get a specific service working with additional settings, so if you have a use case and believe a method can be found to make it work, please submit an [Issue request](https://github.com/babsonnexus/stream-link-manager-for-channels/issues). Some examples (and certainly not limited to) are:
+
+* **YouTube:** `https://www.youtube.com/watch?v=Ke6XX8FHOHM`
+* **Twitch:** `https://www.twitch.tv/videos/2346935842?filter=all&sort=time`
+* **Daily Motion:** `https://www.dailymotion.com/video/x6rjc8u`
+
+You can also test these ahead of time by using [**PLM Streaming Stations**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) and selecting the `Live Streams (HLS)` option.
+
+In order for **SLM Streams** to function correctly, it's important to understand how it works. What this does is create a _Stream File (STRM)_ and point that file back at SLM. This is unlike _Streaming Stations_ which calls the activity on the server, thus allowing it to be directed to locations like `localhost`. When dealing with a _Stream File_, though, the client looks to consume it directly. That means that the address it is pointed to must be one that the client itself can understand. In other words, if you had the link pointed to `localhost`, the client would try to resolve to itself. As such, in `Settings`, you must set a valid `SLM Stream Address`.
+
+![image](https://github.com/user-attachments/assets/768835b9-4b38-4513-9d5b-521d2ff3d825)
+
+When you first installed/upgraded an attempt was made to determine your host machine's IP address and port used, but may not have found it correctly. It is up to you to set this to the right value that will work with the client. In this case, the client cannot read local machine names, but has no issue going to specific IP addresses. With that, though, this would only work when streaming at home. If you want to stream while away from home, you would need to have some type of Tailscale, VPN, or open to the internet situation where your copy of **Streaming Library Manager** was exposed to an address you could access while not on your home network. Again, this is totally up to you to manage and get an acceptable value.
