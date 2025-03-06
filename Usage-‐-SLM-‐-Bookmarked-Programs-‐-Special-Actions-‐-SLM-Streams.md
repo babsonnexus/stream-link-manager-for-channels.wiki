@@ -30,4 +30,6 @@ In order for **SLM Streams** to function correctly, it's important to understand
 
 When you first installed/upgraded an attempt was made to determine your host machine's IP address and port used, but may not have found it correctly. It is up to you to set this to the right value that will work with the client. In this case, the client cannot read local machine names, but has no issue going to specific IP addresses. With that, though, this would only work when streaming at home. If you want to stream while away from home, you would need to have some type of Tailscale, VPN, or open to the internet situation where your copy of **Streaming Library Manager** was exposed to an address you could access while not on your home network. Again, this is totally up to you to manage and get an acceptable value.
 
-_**NOTE:** If you are looking to get all metadata information from the videos like their descriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
+_**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and not in the web interface._
+
+_**NOTE 2:** If you are looking to get all metadata information from the videos like their descriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
