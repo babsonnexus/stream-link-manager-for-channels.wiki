@@ -34,4 +34,4 @@ When you first installed/upgraded an attempt was made to determine your host mac
 
 _**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and not in the web interface._
 
-_**NOTE 2:** If you are looking to get all metadata information from the videos like their descriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
+_**NOTE 2:** If you are looking to get all metadata information from the videos like their descriptions, or do something like sync YouTube playlists/subscriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
