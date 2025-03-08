@@ -1,5 +1,7 @@
 ### NOTE: This is only available in the [Prerelease version](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
 
+_WARNING: Currently, this is only working in Android/Google TV Clients_
+
 Among some video hosting sites, SLM has the ability to turn their programs into content that can be consumed natively by different applications, notably the Channels DVR client internal player.
 
 ![Image](https://github.com/user-attachments/assets/1597ae48-f720-4e33-aa07-7f4fc7aceef7)
@@ -28,7 +30,7 @@ In order for **SLM Streams** to function correctly, it's important to understand
 
 ![image](https://github.com/user-attachments/assets/768835b9-4b38-4513-9d5b-521d2ff3d825)
 
-When you first installed/upgraded an attempt was made to determine your host machine's IP address and port used, but may not have found it correctly. It is up to you to set this to the right value that will work with the client. In this case, the client cannot read local machine names, but has no issue going to specific IP addresses. With that, though, this would only work when streaming at home. If you want to stream while away from home, you would need to have some type of Tailscale, VPN, or open to the internet situation where your copy of **Streaming Library Manager** was exposed to an address you could access while not on your home network. Again, this is totally up to you to manage and get an acceptable value.
+When you first installed/upgraded an attempt was made to determine your host machine's IP address and port used, but may not have found it correctly. For instance, if you see something like `http://172.24.0.2:5000`, that is most likely looking within a Docker container and needs to be modified. It is up to you to set this to the right value that will work with the client. The clients cannot read local machine names or internal Docker addresses, but have no issue going to specific IP addresses. One way to test this is to try to access **Streaming Library Manager** using the host server's IP address from another device on network (i.e., another computer, a tablet, your phone). Should you be successful, that is what the client will need as well. With that, though, this would only work when streaming at home. If you want to stream while away from home, you would need to have some type of Tailscale, VPN, or open to the internet situation where your copy of **Streaming Library Manager** was exposed to an address you could access while not on your home network. Again, this is totally up to you to manage and get an acceptable value.
 
 _**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and not in the web interface._
 
