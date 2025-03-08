@@ -8,7 +8,7 @@ Change your `tag` to `main` and update your container accordingly.
 
 ### Windows
 
-Make sure you are using a version of the batch script from after March 5, 2025. If you downloaded your batch script before them, just redownload it and replace it. After doing so, all you will do is add "prerelease" to the end of the command. For instance, to upgrade, it would be this:
+Make sure you are using a version of the batch script from after March 5, 2025. If you downloaded your batch script before then, just redownload it and replace it. After doing so, all you will do is add "prerelease" to the end of the command. For instance, to upgrade, it would be this:
 
 ```
 slm.bat upgrade prerelease
@@ -22,7 +22,7 @@ If using PowerShell, type in:
 
 ### Linux
 
-Make sure you are using a version of the bash script from after March 5, 2025. If you downloaded your bash script before them, just redownload it and replace it. After doing so, all you will do is add "prerelease" to the end of the command. For instance, to upgrade, it would be this:
+Make sure you are using a version of the bash script from after March 5, 2025. If you downloaded your bash script before then, just redownload it and replace it. After doing so, all you will do is add "prerelease" to the end of the command. For instance, to upgrade, it would be this:
 
 ```
 ./slm.sh upgrade prerelease
