@@ -12,6 +12,8 @@ Out of the box, you do not even need to have PLM turned on to take advantage of 
 
 Enter the link `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=[URL_TO_CONTENT]`, filling in the fields between brackets and removing the brackets. For instance, to get an individual stream, you would use something like `http://localhost:5000/playlists/streams/stream?url=https://www.youtube.com/watch?v=R7vrbiDi0Tc`.
 
+_NOTE: If you used or are using the prior release with the `/youtubelive?url=` suffix, that will continue to work for the time being. It is recommended that you modify your links to this updated method as this old implementation will be discontinued in the future._
+
 This works with a variety providers including _YouTube_, _Twitch_, _CBS News_, and more! A theoretical list of possible services is available [here](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md), however your mileage may vary. **Streaming Library Manager** provides no guarantee that any specific one will work. More so, the content cannot have DRM protections enabled. That said, there may be specialized ways to get a specific service working with additional settings, so if you have a use case and believe a method can be found to make it work, please submit an [Issue request](https://github.com/babsonnexus/stream-link-manager-for-channels/issues). Some examples for the `[URL_TO_CONTENT]` (and certainly not limited to) are:
 
 * **YouTube Live Stream (Specific):** `https://www.youtube.com/watch?v=R7vrbiDi0Tc`
