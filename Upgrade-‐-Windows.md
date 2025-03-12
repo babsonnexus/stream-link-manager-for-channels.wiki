@@ -14,4 +14,4 @@ If using PowerShell, type in:
 
 ![image](https://github.com/user-attachments/assets/a4196964-74c4-453a-b4e8-ecb54f37ce98)
 
-3. The most important thing is that ```slm.exe``` was terminated or not running, allowing the upgrade to take place. After the upgrade, you will need to restart the program manually or with a reboot. See <b>Startup</b> below.
+3. The most important thing is that ```slm.exe``` was terminated or not running, allowing the upgrade to take place. After the upgrade, you will need to restart the program manually or with a reboot. See <b>[Startup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Startup-%E2%80%90-Windows)</b> for details.
