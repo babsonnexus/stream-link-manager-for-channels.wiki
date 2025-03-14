@@ -21,7 +21,7 @@ All that is necessary is to put a link to the program in the `Stream Link/File O
 This works with a variety providers including _YouTube_, _Twitch_, _Daily Motion_, and more! A theoretical list of possible services is available [here](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md), however your mileage may vary. **Streaming Library Manager** provides no guarantee that any specific one will work. At this time, this solution is only available for providers who have freely and openly available content that is accessible through a webpage, not PVOD (i.e., _Netflix_, _Disney+_, _Hulu_, _Max_, _Paramount+_, _Amazon Prime_, etc...). More so, the content cannot have DRM protections enabled. That said, there may be specialized ways to get a specific service working with additional settings, so if you have a use case and believe a method can be found to make it work, please submit an [Issue request](https://github.com/babsonnexus/stream-link-manager-for-channels/issues). Some examples (and certainly not limited to) are:
 
 * **YouTube:** `https://www.youtube.com/watch?v=Ke6XX8FHOHM`
-* **Twitch:** `https://www.twitch.tv/videos/2346935842?filter=all&sort=time`
+* **Twitch:** `https://www.twitch.tv/videos/2403823983`
 * **Daily Motion:** `https://www.dailymotion.com/video/x6rjc8u`
 
 You can also test these ahead of time by using [**PLM Streaming Stations**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) and selecting the `Live Streams (HLS)` option.
