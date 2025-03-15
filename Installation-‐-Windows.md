@@ -21,7 +21,9 @@ If using PowerShell, type in:
 4. The process will then run normally until complete. You should see something similar to this when done:
 
 ![image](https://github.com/user-attachments/assets/fc8cd8bc-8f0a-4670-ae76-2d46b5d88190)
-  
+
+During this process, you may get a warning from _Windows Defender_. If you do, there is nothing to worry about, but please [review the FAQ on this topic](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ#gen-windows-says-that-this-program-is-a-virus-trojanwin32wacatacbml-are-you-trying-to-hijack-my-system).
+
 5. In your folder, you should now have this:
 
 ![image](https://github.com/user-attachments/assets/8cbdac78-5dba-469d-ad58-93459bdf6056)
