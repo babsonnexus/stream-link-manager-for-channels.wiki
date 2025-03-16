@@ -2,6 +2,9 @@
 
 _WARNING: Currently, this is only working in Android/Google TV Clients_
 
+![SLM Streams Cover](https://github.com/user-attachments/assets/bd285f96-8e07-4607-be97-3fcca533e34e)
+_Video coming soon...._
+
 Among some video hosting sites, SLM has the ability to turn their programs into content that can be consumed natively by different applications, notably the Channels DVR client internal player.
 
 ![Image](https://github.com/user-attachments/assets/1597ae48-f720-4e33-aa07-7f4fc7aceef7)
