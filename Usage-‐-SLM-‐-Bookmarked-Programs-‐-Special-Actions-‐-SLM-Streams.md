@@ -1,6 +1,6 @@
 ### NOTE: This is only available in the [Prerelease version](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
 
-_WARNING: Currently, this is only working in Android/Google TV Clients_
+_WARNING: Currently, this is only verified working in Android/Google TV Clients. Apple TV Client testing is ongoing._
 
 ![SLM Streams Cover](https://github.com/user-attachments/assets/bd285f96-8e07-4607-be97-3fcca533e34e)
 _Video coming soon...._
