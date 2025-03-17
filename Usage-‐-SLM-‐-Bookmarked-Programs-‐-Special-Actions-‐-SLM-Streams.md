@@ -35,6 +35,10 @@ In order for **SLM Streams** to function correctly, it's important to understand
 
 When you first installed/upgraded an attempt was made to determine your host machine's IP address and port used, but may not have found it correctly. For instance, if you see something like `http://172.24.0.2:5000`, that is most likely looking within a Docker container and needs to be modified. It is up to you to set this to the right value that will work with the client. The clients cannot read local machine names or internal Docker addresses, but have no issue going to specific IP addresses. One way to test this is to try to access **Streaming Library Manager** using the host server's IP address from another device on network (i.e., another computer, a tablet, your phone). Should you be successful, that is what the client will need as well. With that, though, this would only work when streaming at home. If you want to stream while away from home, you would need to have some type of Tailscale, VPN, or open to the internet situation where your copy of **Streaming Library Manager** was exposed to an address you could access while not on your home network. Again, this is totally up to you to manage and get an acceptable value.
 
-_**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and not in the web interface._
+_**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and not in the web interface. However, you can use the 'VLC links' option, and it will work in there. If you are receiving error messages in VLC, please [see this solution](https://community.getchannels.com/t/play-in-vlc-integration-now-broken/39004/4). You will need to add the line for the http protocol._
+
+![image](https://github.com/user-attachments/assets/e66ebb93-7bef-4004-812f-f756a0f28625)
+
+![image](https://github.com/user-attachments/assets/458b9db7-1317-40cb-bb2b-2e43eb184c79)
 
 _**NOTE 2:** If you are looking to get all metadata information from the videos like their descriptions, or do something like sync YouTube playlists/subscriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
