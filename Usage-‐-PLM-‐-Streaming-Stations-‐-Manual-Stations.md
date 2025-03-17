@@ -23,4 +23,4 @@ This works with a variety providers including _YouTube_, _Twitch_, _CBS News_, a
 
 Now, you can take these links and put them into your own m3u files. Some users who have been utilizing similar methods that are no longer available can easily switch the links they have been using to ones hosted locally and provided by **Streaming Library Manager** without doing anything else. The stream is only active when you call it to watch and automatically closes out when you do. As such, there are no concerns about the stream having a timeout or expiring at some point, nor do you need to kill or keep track of activities.
 
-That all said, there is a better and less manual option with the "Manage Stations" option.
+That all said, there is a better and less manual option with the "[Manage Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations)" option.
