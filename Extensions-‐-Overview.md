@@ -6,10 +6,4 @@
 
 * **[Media Tools Manager [MTM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Media-Tools-Manager-%5BMTM%5D)**
 
-For additional detail, see the **Installation & Setup** sections for each of these extensions:
-
-* **[Stream Link/File Manager [SLM]]()**
-
-* **[Playlist Manager [PLM]]()**
-
-* **[Media Tools Manager [MTM]]()**
+For additional detail on managing extensions and sub-functions, see **[Settings: Extensions, Advanced, and Experimental](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Extensions,-Advanced,-and-Experimental)**
