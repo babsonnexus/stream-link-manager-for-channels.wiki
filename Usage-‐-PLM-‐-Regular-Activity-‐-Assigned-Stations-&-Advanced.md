@@ -8,4 +8,4 @@ Additionally, there are some advanced features that can be used in either locati
 
 ![image](https://github.com/user-attachments/assets/814c125f-21df-40bb-bcbd-3868c29999b6)
 
-For instance, if your source m3u is generally HLS, it would make sense to label it as so. However, there might be a few child stations that are actually MPEG-TS. In these instances, you can input that override with this field and PLM will handle parsing them to the correct downstream playlists to be consumed by Channels DVR or other players.
+As an example, if your source m3u is generally HLS, it would make sense to label it as so. However, there might be a few child stations that are actually MPEG-TS. In these instances, you can input that override with this field and PLM will handle parsing them to the correct downstream playlists to be consumed by Channels DVR or other players.
