@@ -1,6 +1,4 @@
-### NOTE: This is only available in the [Prerelease version](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
-
-_WARNING: Currently, this is only verified working in Android/Google TV Clients. Apple TV Client testing is ongoing._
+_**WARNING:** Currently, this is only working in Android/Google TV Channels DVR Clients and other third-party tools like VLC. There is a bug in the Channels DVR Apple TV client that must be resolved by the Devs there._
 
 ![SLM Streams Cover](https://github.com/user-attachments/assets/bd285f96-8e07-4607-be97-3fcca533e34e)
 _Video coming soon...._
