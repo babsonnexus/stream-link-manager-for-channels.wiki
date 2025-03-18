@@ -1,7 +1,7 @@
 _**WARNING:** Currently, this is only working in Android/Google TV Channels DVR Clients and other third-party tools like VLC. There is a bug in the Channels DVR Apple TV client that must be resolved by the Devs there._
 
-![SLM Streams Cover](https://github.com/user-attachments/assets/bd285f96-8e07-4607-be97-3fcca533e34e)
-_Video coming soon...._
+[![image](https://github.com/user-attachments/assets/b6509f11-7987-4a50-8653-bc0ccdf8bb3a)](https://www.youtube.com/watch?v=6_pZkAb6Pfs)
+_Click the video to watch at https://www.youtube.com/watch?v=6_pZkAb6Pfs_
 
 Among some video hosting sites, SLM has the ability to turn their programs into content that can be consumed natively by different applications, notably the Channels DVR client internal player.
 
