@@ -1,12 +1,6 @@
 Out of the box, you do not even need to have PLM turned on to take advantage of these features. With just a base installation of **Streaming Library Manager**, you can input the following:
 
-### NOTE: The refers to the production version of Streaming Library Manager
-
-**YouTube Live:** Enter the link `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/youtubelive?url=[YOUTUBE_URL]`, filling in the fields between brackets and removing the brackets. For instance, to get an individual stream, you would use something like `http://localhost:5000/playlists/streams/youtubelive?url=https://www.youtube.com/watch?v=R7vrbiDi0Tc`. Additionally, you can get the most recently posted active live stream of a channel by using its `@` username and `/live`, i.e., `http://localhost:5000/playlists/streams/youtubelive?url=https://www.youtube.com/@KittenAcademy/live'`.
-
 ---
-
-### NOTE: This refers to the [Prerelease version](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease) and is only available there.
 
 Enter the link `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=[URL_TO_CONTENT]`, filling in the fields between brackets and removing the brackets. For instance, to get an individual stream, you would use something like `http://localhost:5000/playlists/streams/stream?url=https://www.youtube.com/watch?v=R7vrbiDi0Tc`.
 
