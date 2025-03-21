@@ -1,1 +1,1 @@
-Aside from the function covered elsewhere, there is not much else a user needs to do. As discussed, there is the `Home` area for notifications and the `Logs` one for further information and troubleshooting, but there are a couple of more.
+Aside from the function covered elsewhere, there is not much else a user needs to do. That said, these `Controls` and related areas are available for more advanced concerns.
