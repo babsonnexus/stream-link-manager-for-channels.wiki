@@ -32,8 +32,4 @@ In all cases, it is recommended to set a schedule to run automatically at some p
 
 ![image](https://github.com/user-attachments/assets/d3dea0dc-edf6-40eb-bd6c-0d573deafd1f)
 
-If you are looking for additional detail as to what transpired, the ```Logs``` area contains more information.
-
-![image](https://github.com/user-attachments/assets/a5467c2e-8a06-4c3b-b9cc-c51250aa7908)
-
-Unlike the notifications and live process trackers, the log is in order of action.
+If you are looking for additional details on what has transpired, you can see that in the [**Logs**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-Logs).
