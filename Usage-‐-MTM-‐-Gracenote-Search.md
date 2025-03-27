@@ -1,6 +1,6 @@
 **Gracenote Search** is a tool used to find the correct `Gracenote ID` for a station, something very useful for getting guide data when using extensions like PLM. While there are other solutions available for this in various locations like **OliveTin for Channels**, the MTM approach is to have the visual interaction be at the forefront. Please note that an active subscription to Channels DVR is required for this to function.
 
-First, users should expand the top panel to reveal a frame linked to the *Zap2It* website, which uses the Gracenote guide data. After selecting a guide location and type, the list of stations is made available. Most importantly is the short code below each station. For instance, the code for "NFL Network" is "NFLHD".
+First, users should expand the top panel to reveal a frame linked to a website that uses the Gracenote guide data. After selecting a guide location and type, the list of stations is made available. Most importantly is the short code below each station. For instance, the code for "NFL Network" is "NFLHD".
 
 ![image](https://github.com/user-attachments/assets/e6a49db1-722f-4d8a-b670-54829f6327bf)
 
