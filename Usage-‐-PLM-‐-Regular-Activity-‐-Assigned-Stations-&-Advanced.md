@@ -1,6 +1,6 @@
 Everything that is set for a station can always be changed and even undone in the ```Modify Assigned Stations``` section:
 
-![image](https://github.com/user-attachments/assets/f2b4f86c-58c5-49af-99f8-35792e447458)
+![image](https://github.com/user-attachments/assets/f7d60d85-dbc0-40cc-9297-51fcaba67501)
 
 All the functions discussed in **[Unassigned Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-Unassigned-Stations)** also applies here.
 
