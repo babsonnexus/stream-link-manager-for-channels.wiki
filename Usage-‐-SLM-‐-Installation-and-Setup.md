@@ -1,3 +1,3 @@
-`Use Stream Link/File Manager` is on by default. You have the option to turn it off if you are not using those tools. It will then hide everything related to SLM.
+`On-Demand: Stream Link/File Manager Extension [SLM]` is on by default. You have the option to turn it off if you are not using those tools. It will then hide everything related to SLM.
 
-![image](https://github.com/user-attachments/assets/5a621e0c-e0d7-4a9d-ad4c-e734b64b00e2)
+![image](https://github.com/user-attachments/assets/a06a863a-5fb1-4f70-ad90-16eba35b25a6)
