@@ -3,9 +3,12 @@
 ### [Program Overview](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki)
 
 ### [Extensions](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Overview)
-* **[On-Demand: Stream Link/File Manager [SLM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Stream-Link-&-File-Manager-%5BSLM%5D)**
-* **[Linear: Playlist Manager [PLM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Playlist-Manager-%5BPLM%5D)**
-* **[Tools: Media Tools Manager [MTM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Media-Tools-Manager-%5BMTM%5D)**
+* **On-Demand**
+   * **[Stream Link/File Manager [SLM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Stream-Link-&-File-Manager-%5BSLM%5D)**
+* **Linear**
+   * **[Playlist Manager [PLM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Playlist-Manager-%5BPLM%5D)**
+* **Tools**
+   * **[Media Tools Manager [MTM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Extensions-%E2%80%90-Media-Tools-Manager-%5BMTM%5D)**
 
 ## Setup & Management Overview
 * **[Installation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Overview)**
