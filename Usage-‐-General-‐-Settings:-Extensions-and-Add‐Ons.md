@@ -1,4 +1,4 @@
-Under ```Extensions and Add-ons```, you will find some switches to manage the overall program and what you interact with.
+Under ```Extensions and Add-Ons```, you will find some switches to manage the overall program and what you interact with.
 
 ![image](https://github.com/user-attachments/assets/ee3db5d4-6fc1-4e71-8fc3-adce4c7009f3)
 
