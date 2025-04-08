@@ -27,7 +27,7 @@ This works with a variety providers including _YouTube_, _Twitch_, _Daily Motion
 
 You can also test these ahead of time by using [**PLM Streaming Stations**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) and selecting the `Live Streams (HLS)` option.
 
-In order for **SLM Streams** to function correctly, it's important to understand how it works. What this does is create a _Stream File (STRM)_ and point that file back at SLM. This is unlike _Streaming Stations_ which calls the activity on the server, thus allowing it to be directed to locations like `localhost`. When dealing with a _Stream File_, though, the client looks to consume it directly. That means that the address it is pointed to must be one that the client itself can understand. In other words, if you had the link pointed to `localhost`, the client would try to resolve to itself. As such, in `Settings`, you must set a valid `SLM Stream Address`.
+In order for **SLM Streams** to function correctly, it's important to understand how it works. What this does is create a _Stream File (STRM)_ and point that file back at SLM. This is unlike _Streaming Stations_ which calls the activity on the server, thus allowing it to be directed to locations like `localhost`. When dealing with a _Stream File_, though, the client looks to consume it directly. That means that the address it is pointed to must be one that the client itself can understand. In other words, if you had the link pointed to `localhost`, the client would try to resolve to itself. As such, in `Manage Providers`, you must set a valid `SLM Stream Address`.
 
 ![image](https://github.com/user-attachments/assets/768835b9-4b38-4513-9d5b-521d2ff3d825)
 
