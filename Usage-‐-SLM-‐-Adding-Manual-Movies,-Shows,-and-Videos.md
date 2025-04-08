@@ -1,10 +1,8 @@
 Sometimes when searching, you still might not be able to find the Movie or Show you are looking for. While uncommon (see [**Troubleshooting / FAQ**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ)), it may happen, especially for rare or foreign content. Also you may have Videos that do not fit neatly into the Movie or Show categories. In these cases, you can always create a manual bookmark.
 
-![image](https://github.com/user-attachments/assets/c763e42f-8af8-4e0a-bad7-9e72caff7865)
+![image](https://github.com/user-attachments/assets/e7d28e94-f44d-4fa7-8568-5df08514aa37)
 
 While Movies are relatively the same as with a search, Shows provide a different setup when clicking ```Add Manual```:
-
-![image](https://github.com/user-attachments/assets/a76be8f9-8ae1-412b-81b2-3414948ec1f5)
 
 ![image](https://github.com/user-attachments/assets/ab08b780-1022-46df-83f6-59e5b8c8ba8e)
 
