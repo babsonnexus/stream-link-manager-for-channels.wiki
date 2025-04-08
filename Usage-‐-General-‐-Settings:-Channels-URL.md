@@ -1,4 +1,4 @@
-Make sure the Channels URL is correct.
+If you are using Channels DVR, you must make sure the Channels URL is correct.
 
 ![image](https://github.com/user-attachments/assets/b24ac2e4-2dd3-4319-acb0-35763f18582e)
 
