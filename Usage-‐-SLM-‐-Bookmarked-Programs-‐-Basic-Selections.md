@@ -2,7 +2,7 @@ No matter the search or add method used, choosing a Movie will get you something
 
 ![image](https://github.com/user-attachments/assets/86499e3f-2e3a-44be-97d3-a7d0dc2e05ec)
 
-Notice that the ```Search``` and other line buttons are no longer available. You must finish this process by selecting ```Done``` or ```Generate Stream Links```. If you do not generate Stream Links at the time of creation, they will be created (if valid) during the next run of the process as detailed above. Although it is not necessary, if you review the logs, you can generally see a successfully generated Stream Link appear as so:
+Notice that any previously available line buttons and functionality are no longer available. You must finish this process by selecting ```Done``` or ```Generate Stream Links```. If you do not generate Stream Links at the time of creation, they will be created (if valid) during the next run of the process as [detailed elsewhere](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Processes). Although it is not necessary, if you review the logs, you can generally see a successfully generated Stream Link appear as so:
 
 ```
     10 Buildings That Changed America (2013) assigned Stream Link: https://www.kanopy.com/product/10-buildings-changed-america
@@ -15,7 +15,7 @@ On the other hand, if a Stream Link could not be generated, a reason will be giv
     Amélie (2001) assigned Stream Link: None due to not found on your selected streaming services
 ```
 
-In order for a Stream Link to be generated, the Movie or Episode must first have an ```Unwatched``` status, and then be available on one of the Streaming Services that were selected during ```Settings```. The ```Watched / Unwatched``` status applies even if you put in a link of your own to override whatever may or may not be generated. This completely optional feature is not required, so leave it blank if you do not want to put anything there.
+In order for a Stream Link to be generated, the Movie or Episode must first have an ```Unwatched``` status, and then be available on one of the Streaming Services that were selected and is "active" in```Manage Providers```. The ```Watched / Unwatched``` status applies even if you put in a link of your own to override whatever may or may not be generated. This completely optional feature is not required, so leave it blank if you do not want to put anything there.
 
 ![image](https://github.com/user-attachments/assets/2205dad1-7010-4e49-bdda-24b0ebb23134)
 
