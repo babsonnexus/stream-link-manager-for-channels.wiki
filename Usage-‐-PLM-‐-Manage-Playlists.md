@@ -22,7 +22,7 @@ As you add each source, they are given a priority. You adjust that value in the 
 
 ![31a0a4916609bf4c678658bdedfcbb2867934f05](https://github.com/user-attachments/assets/c5fb201b-1aea-4661-98c1-6b79814fd688)
 
-Back on the ```Main Page```, there is a button called ```Update Station List```. Pressing this will then read through each of the m3u playlists and gather all the stations for your assignment.
+Back on the ```Final Playlists``` page, there is a button called ```Update Station List```. Pressing this will then read through each of the m3u playlists and gather all the stations for your assignment.
 
 ![a4ceabc270ea0fb923a608dbf46342026816a893](https://github.com/user-attachments/assets/7fbe62bb-65c9-4aea-a75a-b2b52bf7f002)
 
