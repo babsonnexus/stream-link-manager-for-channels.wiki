@@ -1,6 +1,6 @@
 While maintaining your own m3u using the "[Manual Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations)" option is available, it does not take advantage of the functionality inherent in PLM. Clicking on `Streaming Stations` will reveal the "Managed Stations" area for this tool:
 
-![image](https://github.com/user-attachments/assets/8bb74996-4151-416d-beab-e5c02c7f682f)
+![image](https://github.com/user-attachments/assets/93638f8e-71a0-4025-af55-bae4e1fbc518)
 
 In the first row, you can select a `Source`, put a `URL`, and click the `Test` button, which will do the same function as going to the direct links above.
 
