@@ -2,7 +2,7 @@ Everything that is set for a station can always be changed and even undone in th
 
 ![image](https://github.com/user-attachments/assets/f2b4f86c-58c5-49af-99f8-35792e447458)
 
-All the functions discussed in **[Unassigned Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Standard-Station-Management-%E2%80%90-Main-and-Unassigned-Stations)** also applies here.
+All the functions discussed in **[Unassigned Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-Unassigned-Stations)** also applies here.
 
 Additionally, there are some advanced features that can be used in either location. For instance, there is an option to override the "Stream Format" inherited from the source Playlist.
 
