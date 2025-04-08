@@ -1,6 +1,6 @@
 In order to streamline answers to some questions you may have, certain reports and queries have been made available in the same named area:
 
-![image](https://github.com/user-attachments/assets/bbe0be58-9c25-4536-aa00-1528b8d73e31)
+![image](https://github.com/user-attachments/assets/2e993f49-5ade-4b8c-82f0-f7c71f16459b)
 
 To navigate the data, there are several functions such as number of results per page...
 
