@@ -1,4 +1,4 @@
-Under ```Automation``` in MTM (see details below) are two more things for you to set. The first is the equivalent of the ```Update Station List``` button. Turning this on will run a process at the time and frequency you set to update the station list, thus giving you an automated way to handle changes and get new selections in the ```Unassigned Stations``` section.
+Under ```Automation``` [in MTM](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation) are two more things for you to set. The first is the equivalent of the ```Update Station List``` button. Turning this on will run a process at the time and frequency you set to update the station list, thus giving you an automated way to handle changes and get new selections in the ```Unassigned Stations``` section.
 
 ![image](https://github.com/user-attachments/assets/2d45aef8-bd2f-40ba-ae3e-102eda23b36c)
 
