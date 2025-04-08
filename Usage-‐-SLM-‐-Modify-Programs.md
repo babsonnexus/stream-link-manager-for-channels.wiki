@@ -1,10 +1,10 @@
 Even if a Movie, Show, or Video is added through search or manual selection, that does not mean they are set in stone. You can use the ```Modify Programs``` area to make any update as desired.
 
-![image](https://github.com/user-attachments/assets/a0a4e244-0288-48f8-9a81-26705e034665)
+![image](https://github.com/user-attachments/assets/085c917d-e27b-4907-81f3-df03382914a2)
 
 For instance, here is a Show that was created using search, but the search will only link to the subtitled episodes. In order to get dubbed episodes, a number of inputs are needed:
 
-![image](https://github.com/user-attachments/assets/189cc7e6-15f8-4611-907a-e6c42755efe1)
+![image](https://github.com/user-attachments/assets/1e31e68c-fb2c-4d6a-8b28-bba50b6d1c7b)
 
 While you can delete an episode, if it is a searched bookmark and not a manual one, the episode will just get re-added as "unwatched". Aside from deleting episodes, there is also the ability to add additional episodes:
 
