@@ -1,6 +1,6 @@
 With so many shows, movies, stations, and more available, keeping track and managing them all can be quite difficult. Even using this program can add layers of concerns, considerations, and questions. To resolve this quandary and quagmire is the **Media Tools Manager** extension!
 
-![image](https://github.com/user-attachments/assets/9b5f8a61-0076-4309-a421-f9b90fa71bc8)
+![image](https://github.com/user-attachments/assets/c9b2ee7c-345f-481c-9653-9f58d6f3c51b)
 
 Included are a set of activities that can be done to help work with certain datasets, controls, processes, and plenty of other options. This is especially true with functions available within or because of Channels DVR. Details on these instruments are available below:
 
