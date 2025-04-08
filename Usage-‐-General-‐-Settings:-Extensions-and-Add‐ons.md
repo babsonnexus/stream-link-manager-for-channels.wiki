@@ -1,8 +1,8 @@
-Under ```Extensions, Advanced, and Experimental```, you will find some switches to manage the overall program and what you interact with.
+Under ```Extensions and Add-ons```, you will find some switches to manage the overall program and what you interact with.
 
-![image](https://github.com/user-attachments/assets/0acc9c91-c6dc-4545-9669-cc5798d0e4b1)
+![image](https://github.com/user-attachments/assets/ee3db5d4-6fc1-4e71-8fc3-adce4c7009f3)
 
-These toggles control which extensions and their sub-functions are active, as well as some other specifics. For additional detail, see the **Installation & Setup** sections for each of these extensions:
+These toggles control which extensions and their add-on sub-functions are active. While there is an overview of the purpose of each available on this page, you can find additional detail in the **Installation & Setup** sections for each of these extensions:
 
 * **[Stream Link/File Manager [SLM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Installation-and-Setup)**
 
