@@ -10,13 +10,13 @@ You can always modify these after the fact, too, including renaming or removing 
 
 ![e3581e7eadd6f020fdd63b662a40469816592e3a](https://github.com/user-attachments/assets/b3880f05-4fd4-4164-900c-0fd0df06771c)
 
-As another option, you can upload your own playlists and guide files.
+As another option, you can upload your own playlists and guide files. This is also where you will find generate playlists, such as with [managed streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations).
 
-![image](https://github.com/user-attachments/assets/0f314a1b-3c4d-43fe-a88f-12654134b51d)
+![image](https://github.com/user-attachments/assets/077e0d11-4389-4597-a933-c7e67db49155)
 
-When you upload a file, it is given a link that you can use in the ```Enter Playlists``` area above.
+When you upload a file, it is given a link that you can use in the ```Enter Playlists``` area above. To simplify the process, you can also just click the `Add to Playlists` button.
 
-![image](https://github.com/user-attachments/assets/a601ad03-1226-4c92-8424-682719ed38a3)
+![image](https://github.com/user-attachments/assets/50d28316-94dd-4f66-913a-436046a3c413)
 
 As you add each source, they are given a priority. You adjust that value in the ```Prioritize Playlists``` section. In the end, PLM will parse through each of these sources in priority order (excluding inactive playlists) to find the matches for individual stations, and this sequence will determine which one to use. For instance, *CBS News* is available on many providers, but based upon the order shown below, in this example it will take the one from Channels (TVE) over the ones on Plex, Pluto, etc...
 
