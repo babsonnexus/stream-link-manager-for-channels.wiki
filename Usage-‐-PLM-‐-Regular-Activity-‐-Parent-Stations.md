@@ -18,8 +18,18 @@ Using this selection, you can set it for multiple parents at once, resulting in 
 
 Should you try to create a new parent using the 'Delete' tag, it will be assigned 'None'.
 
-Finally, you can temporarily turn off a Parent Station by making it inactive.
+Importantly, you can temporarily turn off a Parent Station by making it inactive.
 
 ![image](https://github.com/user-attachments/assets/9de02219-2dfa-44db-b059-905986db5148)
 
 This is useful for many cases, such as seasonal programming. This also saves you from having to manage the stations in downstream tools like Channels DVR where you would have to either hide/unhide or add/remove from Channel Collections.
+
+There may be some cases when you want even more granular control for a station than is shown in `Parent Stations`. In these situations, you can select `Edit` under the `More Fields` column.
+
+![image](https://github.com/user-attachments/assets/f327df04-7afb-4f82-94d3-d501c21434ef)
+
+This will bring you to the `More Parents` page. Conversely, you can navigate to that page directly and then select the station you want to edit.
+
+![image](https://github.com/user-attachments/assets/0eff2bfb-8cf2-4dc3-9fd7-f6f061f88707)
+
+There are a plethora of potential fields to edit here, although almost all of them are optional.
