@@ -10,11 +10,11 @@ You can always modify these after the fact, too, including renaming or removing 
 
 ![e3581e7eadd6f020fdd63b662a40469816592e3a](https://github.com/user-attachments/assets/b3880f05-4fd4-4164-900c-0fd0df06771c)
 
-As another option, you can upload your own playlists and guide files. This is also where you will find generate playlists, such as with [managed streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations).
+As another option, you can upload your own playlists and guide files. This is also where you will find internal and generate playlists, such as with [managed streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations), [PBS stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-PBS-Stations), and other [internal playlists](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations).
 
-![image](https://github.com/user-attachments/assets/077e0d11-4389-4597-a933-c7e67db49155)
+![image](https://github.com/user-attachments/assets/13d16fd6-4198-4aa4-9b09-3b50eda9d30a)
 
-When you upload a file, it is given a link that you can use in the ```Enter Playlists``` area above. To simplify the process, you can also just click the `Add to Playlists` button.
+When you upload or generate a file, it is given a link that you can use in the ```Enter Playlists``` area above. To simplify the process, you can also just click the `Add to Playlists` button.
 
 ![image](https://github.com/user-attachments/assets/50d28316-94dd-4f66-913a-436046a3c413)
 
