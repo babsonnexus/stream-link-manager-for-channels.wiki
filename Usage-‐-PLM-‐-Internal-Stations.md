@@ -5,4 +5,4 @@ While PLM is generally designed to import playlists from third-party sources, it
 Details for each are available in their own pages:
 
 * **[Streaming Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations)**
-* **[PBS Stations]()**
+* **[PBS Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-PBS-Stations)**
