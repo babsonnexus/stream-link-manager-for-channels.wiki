@@ -1,8 +1,20 @@
 While maintaining your own m3u using the "[Manual Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations)" option is available, it does not take advantage of the functionality inherent in PLM. Clicking on `Streaming Stations` will reveal the "Managed Stations" area for this tool:
 
+![image](https://github.com/user-attachments/assets/eb56118d-92d3-4502-9dca-8ee42fcc9ea8)
+
 ![image](https://github.com/user-attachments/assets/93638f8e-71a0-4025-af55-bae4e1fbc518)
 
-In the first row, you can select a `Source`, put a `URL`, and click the `Test` button, which will do the same function as going to the direct links above.
+If you do not see this navigation option, you need to check `Linear: Playlist Manager Extension [PLM]` on the `Settings` page and save that first. Once this is done and you have activated `Linear: PLM Streaming Stations Add-on` (on by default), you will find an option under `Internal Playlists` on the `Manage Playlists` page called `Streaming Stations`.
+
+![image](https://github.com/user-attachments/assets/90d15878-98d0-49bb-b83b-d3bcb01f2a27)
+
+Once activated and on this page, you have similar settings for overall **Playlist Manager**, with the ability of `Streaming Stations` to have its own station numbers and maximum number of stations per playlist.
+
+![image](https://github.com/user-attachments/assets/da186171-963f-4d31-82f0-3747156d3ec2)
+
+How you approach this will depend upon how you intend to integrate Streaming Stations, either directly into something like Channels DVR or parsing through the main PLM functionality.
+
+Meanwhile, outside the core settings, is the input and testing area. In the first row, you can select a `Source`, put a `URL`, and click the `Test` button, which will do the same function as going to the direct links discussed under [manual stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations).
 
 ![image](https://github.com/user-attachments/assets/16948ca2-26c5-4c27-97bc-6b9c5b96eb6d)
 
