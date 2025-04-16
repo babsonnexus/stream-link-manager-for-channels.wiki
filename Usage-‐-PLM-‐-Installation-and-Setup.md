@@ -22,16 +22,4 @@ However, by selecting it on, a modified line is added to the m3u files for those
 
 Do note that these is a hidden setting that determines the 'url root' that is used for this link. It takes whatever the value is when you save the PLM options and `Add URL tag to m3u(s)` is on. As such, if you access the webpage at `http://localhost:5000`, then that is the 'url root'. However, if you did something like `http://127.0.0.0:8000`, then that will end up being your 'url root'.
 
-Finally, if you already have `Linear: Playlist Manager Extension [PLM]` initiated, you will find a selection for `Linear: PLM Streaming Stations Add-on`. 
-
-![image](https://github.com/user-attachments/assets/54b7fcdd-55b7-470a-bfc5-0f7704177c0f)
-
-If you do not see this, you need to check `Linear: Playlist Manager Extension [PLM]` and save that first. Once this is done and you have activated `Linear: PLM Streaming Stations Add-on` (on by default), you will find an option in the navigation menu called `Streaming Stations`.
-
-![image](https://github.com/user-attachments/assets/eb56118d-92d3-4502-9dca-8ee42fcc9ea8)
-
-You also have similar settings for overall **Playlist Manager**, with the ability of Streaming Stations to have its own station numbers and maximum number of stations per playlist.
-
-![image](https://github.com/user-attachments/assets/da186171-963f-4d31-82f0-3747156d3ec2)
-
-How you approach this will depend upon how you intend to integrate Streaming Stations, either directly into something like Channels DVR or parsing through the main PLM functionality.
+Finally, if you already have `Linear: Playlist Manager Extension [PLM]` initiated, you will find more selections under [**Internal Playlists**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations) on the `Manage Playlists` page.
