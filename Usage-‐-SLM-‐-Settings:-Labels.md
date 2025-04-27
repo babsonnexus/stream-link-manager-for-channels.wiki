@@ -1,5 +1,5 @@
 ---
-### NOTE: This is currently in prerelease only
+### NOTE: This feature is currently in [prerelease](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease) only!
 ---
 
 `Labels` are a way to note and manage your content, especially in relation to [the same-named function in Channels DVR](https://community.getchannels.com/t/beta-labels/28488). For instance, a Movie, TV Show, or Video Group can be assigned these labels:
@@ -14,7 +14,7 @@ Some use cases might be for a specific home user, some desired type of content, 
 
 ![image](https://github.com/user-attachments/assets/6f4dca6e-6b0e-4ae8-a008-4109b71bf7e4)
 
-The issue is that while Channels DVR can remember the labels for TV Shows, it cannot do that for other content, especially Movies. This is quite troublesome for SLM content as things like Movies may be added, moved, and removed on a regular basis. This means that every time a Movie is imported, it is considered a "new" item and must have the labels manually reassigned.
+The issue is that while Channels DVR can remember the labels for TV Shows, it cannot do that for other programs, especially Movies. This is quite troublesome for SLM generated content as things like Movies may be added, moved, and removed on a regular basis. This means that every time a Movie is imported, it is considered a "new" item and must have the labels manually reassigned.
 
 This is where the `Labels` settings in `Manage Providers` comes into play!
 
@@ -32,7 +32,7 @@ Depending upon the size of your library (both Channels and SLM), this may take s
 
 ![image](https://github.com/user-attachments/assets/bdd739d3-2e20-437a-b201-238b57a8933b)
 
-Of course, you are free to add, delete, or modify these to your heart's content. You can even run the import again if you add another label and/or assignment in Channels and SLM will only add the difference.
+Of course, you are free to add, delete, or modify these to your heart's content. You can even run the import again if you add another label and/or assignment in Channels and SLM will only pick up the difference.
 
 Now, when you add [search](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Searching-for-Movies-and-Shows) or [manual](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Adding-Manual-Movies,-Shows,-and-Videos) content, or [modify](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs) it after the fact, you will see a button for `Labels` with the program setting.
 
@@ -42,7 +42,7 @@ Clicking this will reveal a panel with all of those labels (assuming there are s
 
 ![image](https://github.com/user-attachments/assets/fc3b939e-cf8e-46ab-a8d9-3be68a29e94c)
 
-At this juncture, you can check off which ones, if any, you want, always free to adjust later. Back in `Manage Providers`, you can also update the name of the label and that will propagate everywhere without affecting the assignments. In other words, if you "misspeel" a label, you can fix it later to "misspell" and all the Movies, TV Shows, and Video Groups that those labels checked off will automatically be updated. Another option is to disable the label my unchecking its `Active` mark:
+At this juncture, you can check off which ones, if any, you want, always free to adjust later. Back in `Manage Providers`, you can also update the name of the label and that will propagate everywhere without affecting the assignments. In other words, if you "misspeel" a label, you can fix it later to "misspell" and all the Movies, TV Shows, and Video Groups that have those labels checked off will automatically be updated. Another option is to disable the label by unchecking its `Active` mark:
 
 ![image](https://github.com/user-attachments/assets/574ec818-4f63-4904-9dc9-2a5989c7f806)
 
@@ -57,3 +57,5 @@ Finally, in order to actually get SLM to assign labels in Channels, the option m
 ![image](https://github.com/user-attachments/assets/fe2183ec-d9f9-458c-a244-1009e2a1f00a)
 
 As warned in the description, only turn this on if you want to have SLM manage labels for Stream Link/File programs. Once this is done and `Run Updates in Channels` is run (either manually or through automation), SLM will remove any label in Channels DVR that is not assigned within it, so long as there is at least one generated Stream Link/File in there for that program.
+
+Another reason this is an optional feature is because it can take a significant amount of time, again dependent upon the size your library both in SLM and Channels DVR. At about one second per Movie, TV Show, or Video Group that is also in Channels DVR, this may not sound like much, but even just a thousand programs will add 15-20 minutes of processing time.
