@@ -1,3 +1,7 @@
+---
+### NOTE: This is currently in prerelease only
+---
+
 `Labels` are a way to note and manage your content, especially in relation to [the same-named function in Channels DVR](https://community.getchannels.com/t/beta-labels/28488). For instance, a Movie, TV Show, or Video Group can be assigned these labels:
 
 ![image](https://github.com/user-attachments/assets/550725e6-a28f-4588-9340-125ed422cddc)
