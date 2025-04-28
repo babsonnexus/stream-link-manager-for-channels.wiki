@@ -76,5 +76,3 @@ Finally, in order to actually get SLM to assign labels in Channels, the option m
 ![image](https://github.com/user-attachments/assets/fe2183ec-d9f9-458c-a244-1009e2a1f00a)
 
 As warned in the description, only turn this on if you want to have SLM manage labels for Stream Link/File programs. Once this is done and `Run Updates in Channels` is run (either manually or through automation), SLM will remove any label in Channels DVR that is not assigned within it, so long as there is at least one generated Stream Link/File in there for that program.
-
-Another reason this is an optional feature is because it can take a significant amount of time, again dependent upon the size of your library both in SLM and Channels DVR. At about one second per Movie, TV Show, or Video Group that is also in Channels DVR, this may not sound like much, but even just a thousand programs will add 15-20 minutes of processing time.
