@@ -42,7 +42,22 @@ Clicking this will reveal a panel with all of those labels (assuming there are s
 
 ![image](https://github.com/user-attachments/assets/fc3b939e-cf8e-46ab-a8d9-3be68a29e94c)
 
-At this juncture, you can check off which ones, if any, you want, always free to adjust later. Back in `Manage Providers`, you can also update the name of the label and that will propagate everywhere without affecting the assignments. In other words, if you "misspeel" a label, you can fix it later to "misspell" and all the Movies, TV Shows, and Video Groups that have those labels checked off will automatically be updated. Another option is to disable the label by unchecking its `Active` mark:
+At this juncture, you can check off which ones, if any, you want, always free to adjust later. When you save the program as normal, the labels assignments are also recorded.
+
+Back in `Manage Providers`, you can also update the name of the label and that will propagate everywhere without affecting the assignments. In other words, if you "misspeel" a label, you can fix it later to "misspell" and all the Movies, TV Shows, and Video Groups that have those labels checked off will automatically be updated. In the logs you might see something like this:
+
+```
+2025-04-28 09:09:19.376554:  INFO: Updating Channels DVR labels...
+2025-04-28 09:09:19.722638:  INFO: Deleted label 'User: Robotz' from Iron Man (2008) | MOVIE.
+2025-04-28 09:09:19.863841:  INFO: Deleted label 'User: Robotz' from Random Video 1 (2025) | VIDEO.
+2025-04-28 09:09:19.878280:  INFO: Deleted label 'User: Robotz' from Iron Man: Armored Adventures (2009) | SHOW.
+2025-04-28 09:09:20.002538:  INFO: Added label 'User: Robot' to Iron Man (2008) | MOVIE.
+2025-04-28 09:09:20.004721:  INFO: Added label 'User: Robot' to Iron Man: Armored Adventures (2009) | SHOW.
+2025-04-28 09:09:20.102250:  INFO: Added label 'User: Robot' to Random Video 1 (2025) | VIDEO.
+2025-04-28 09:09:20.104372:  Label assignments complete.
+```
+
+Instead of renaming or deleting, another option is to disable the label by unchecking its `Active` mark:
 
 ![image](https://github.com/user-attachments/assets/574ec818-4f63-4904-9dc9-2a5989c7f806)
 
@@ -58,4 +73,4 @@ Finally, in order to actually get SLM to assign labels in Channels, the option m
 
 As warned in the description, only turn this on if you want to have SLM manage labels for Stream Link/File programs. Once this is done and `Run Updates in Channels` is run (either manually or through automation), SLM will remove any label in Channels DVR that is not assigned within it, so long as there is at least one generated Stream Link/File in there for that program.
 
-Another reason this is an optional feature is because it can take a significant amount of time, again dependent upon the size your library both in SLM and Channels DVR. At about one second per Movie, TV Show, or Video Group that is also in Channels DVR, this may not sound like much, but even just a thousand programs will add 15-20 minutes of processing time.
+Another reason this is an optional feature is because it can take a significant amount of time, again dependent upon the size of your library both in SLM and Channels DVR. At about one second per Movie, TV Show, or Video Group that is also in Channels DVR, this may not sound like much, but even just a thousand programs will add 15-20 minutes of processing time.
