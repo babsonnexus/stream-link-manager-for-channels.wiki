@@ -67,9 +67,9 @@ Now, when you return to the content, you can see that the label is no longer ava
 
 But worry not for that assignment still exists if you make the label active again. Only deleting a label will remove the assignment automatically.
 
-At any time you can also review the label assignments en masse by running the [**report / query**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Reports-&-Queries) for `On Demand: Summary`:
+At any time you can also review the label assignments en masse (including seeing 'No Assigned Labels') by running the [**report / query**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Reports-&-Queries) for `On Demand: Summary`:
 
-![image](https://github.com/user-attachments/assets/ff5e1c1b-9f04-49e7-846a-1a99646d9ab3)
+![image](https://github.com/user-attachments/assets/c997f21e-561f-4363-801c-e9be6da694e0)
 
 Finally, in order to actually get SLM to assign labels in Channels, the option must be turned on in the `Settings` area.
 
