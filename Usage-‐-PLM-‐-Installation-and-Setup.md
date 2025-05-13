@@ -8,7 +8,7 @@ Uncheck the box for ```Linear: Playlist Manager Extension [PLM]``` and click sav
 
 Assuming PLM is set to be on, there are some additional inputs that you can find in `Final Playlists`. One is the station number you would like to start at, with a default of ```1000```. Each new Parent that is added will increase this value by one.
 
-![image](https://github.com/user-attachments/assets/7e03017f-352d-4ca8-80b1-2eb04250308f)
+![image](https://github.com/user-attachments/assets/5dbb1b6c-989f-4dcb-b49a-4e62771e6dcd)
 
 Another choice is the ```Max Stations per m3u```, with a default of ```750```. This is the number of stations that will be in an m3u file before it splits into a new file, 750 being the maximum Channels DVR allows at the time of this writing. This can be set to any positive integer. It should be noted the XML EPG data is split by the same stations in the end-result m3u(s).
 
@@ -21,5 +21,7 @@ However, by selecting it on, a modified line is added to the m3u files for those
 ![image](https://github.com/user-attachments/assets/1c8a8f06-8a78-4144-94c7-f67968873f0c)
 
 Do note that these is a hidden setting that determines the 'url root' that is used for this link. It takes whatever the value is when you save the PLM options and `Add URL tag to m3u(s)` is on. As such, if you access the webpage at `http://localhost:5000`, then that is the 'url root'. However, if you did something like `http://127.0.0.0:8000`, then that will end up being your 'url root'.
+
+There is also the option for `Check Child Station Status`. This is discussed in detail [on its own page](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes-%E2%80%90-Check-Station-Status).
 
 Finally, if you already have `Linear: Playlist Manager Extension [PLM]` initiated, you will find more selections under [**Internal Playlists**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations) on the `Manage Playlists` page.
