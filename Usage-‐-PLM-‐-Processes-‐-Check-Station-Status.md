@@ -12,7 +12,7 @@ This is off by default for reasons that will be outlined below. However, just tu
 
 ![image](https://github.com/user-attachments/assets/65e9f3b6-6c70-4e3d-927e-260ff6d5aa86)
 
-There are some playlists that you would most likely not want to run this process for. For instance, HDHR might not be a good choice because the rapid nature of the checks might result in filling all the available tuners and ending up with a false negative. Similarly, **[PLM Internal Playlists](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations)** should most likely not be checked off because of the circular references and slower start-up time for some stations.
+There are some playlists that you would most likely not want to run this process for. For instance, HDHR might not be a good choice because the rapid nature of the checks might result in filling all the available tuners and ending up with a false negative. For similar reasons, **[PLM Internal Playlists](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations)** should most likely not be checked off because of the circular references and slower start-up time for some stations. Also, things tied to other tools like [**Chrome Capture for Channels**](https://community.getchannels.com/t/chrome-capture-for-channels/36667/130), HDMI encoder capture, and similar situations would not be best.
 
 By default, each existing and newly added source playlist is set to be off, so you must "opt in" to run the test against these child stations. When you do so, you may see in the logs the results being parsed.
 
