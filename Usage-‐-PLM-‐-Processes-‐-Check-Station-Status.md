@@ -1,9 +1,3 @@
----
-
-### NOTE: This feature is currently only available in [Prerelease](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
-
----
-
 While there are many sources for playlists, not all of the resulting stations are valid or working for any number of reasons. As such, it can be frustrating to launch a station and find that it is not available only after the fact. To alleviate this issue, users can turn on the `Check Station Status` option in the `Final Playlists` area.
 
 ![image](https://github.com/user-attachments/assets/201a092e-1121-49c4-909b-9e4c84269e37)
