@@ -1,7 +1,60 @@
 ---
 
 ### NOTE: The feature is currently only available in [Prerelease](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
+_Current status available [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/19)._
 
 ---
 
-_Status available [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/19)._
+There may be occasions when users need some automated solutions to deal with the large amount of potentially loaded child stations. For instance, perhaps a user wants a child station to be always set to a specific parent or `Ignore` if it contains a certain value in its name. Or there might be other situations where the URL needs to be corrected because it is not coming from the source in an expected way. With these situations and plenty more, there is the `Child Station Mappings` feature found in `Manage Playlists`.
+
+![image](https://github.com/user-attachments/assets/59d816a0-96b7-4d7b-ba1e-4d15d299fc32)
+
+Here you can create a set of rules that match your specific needs. First, you must give your rule a name, otherwise the `Add` and `Save` buttons remain disabled until you do so. Uniqueness of names is not enforced, but will most likely make life confusing for you if you choose to name things the same. After giving a rule a required name, you can then put in the source information to examine:
+
+* The source playlist to check against, either all of them or a single specific one.
+
+* The field to check within that playlist, again either all of them or a specific one. 
+
+* How you want to check that field, meaning either equal to, contains, begins with, ends with, has a [REGEX pattern](https://www.regular-expressions.info/quickstart.html), or the opposite ("not") of each of those.
+
+* The value to use that check with. As an example, you might want to verify if the `Station Name` | `Contains` | `"Baseball"`. Leaving this blank is fine as it will be interpreted as no value. This can be used in reverse, too, where something like `Categories` | `Not Equals` | `""` would be seen as "Categories are not empty". Please note that this is case sensitive.
+
+With this information to test for, you can then set what you want to happen if the conditions are met:
+
+* You can choose to change a single field's value. This can be the source field (i.e., if the source field is `Station Logo`, so, too, will be the changed field), any other field, or no field at all if you only want to use this for parent assignment.
+
+* If you are changing a field, you can choose what you want to do by either replacing, appending, or prepending the value in that field. With a positive test (i.e., equals, contains, etc...), you can either choose to replace the matching string or the entire field's contents. Should you be replacing a string with a REGEX pattern match, you can also use a REGEX pattern for the target replacement. Otherwise, putting in a REGEX pattern in a non-REGEX text will treat those values as literal. Conversely, with a negative test (i.e., not equals, does not contain, etc...), you can only replace the entire field's contents. The `Add` and `Save` buttons are disabled when you have an incorrect combination selected.
+
+* The value you want to change the field to. Once more, leaving this blank is okay as it would set the field to be nothing, thus removing whatever came from the source playlist.
+
+* Finally, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent.
+
+To further illustrate this, let's look at this example. The source playlist may have something like this:
+
+[IMAGE]
+
+Now, we'll create this rule:
+
+[IMAGE]
+
+In this rule, we are saying [TBD]. Now, when the rule runs, the final output will look like this:
+
+[IMAGE]
+
+And this is what you'll see in final consumption tools like Channels DVR.
+
+[IMAGE]
+
+These mapping rules execute as the last step in the [**Update Station List**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes) process, directly changing the details of the child stations each time. Because order matters, you have the ability to set the priority:
+
+![image](https://github.com/user-attachments/assets/105580fe-c22f-42ec-9625-003ac5cec3bf)
+
+The test will then run in order, allowing you to make one change then another in succession, almost like a nested statement. In other words, you can made one modification and then test that modification in order to do another action. It is up to you to decide the best order for you actions. It should also be noted that only `Active` mapping rules are available for prioritization and, thus, being able to be run.
+
+Another way that a rule might become inactive is if a source playlist is assigned, but then that source playlist is deleted.
+
+![image](https://github.com/user-attachments/assets/f510f139-9109-4ff6-9a22-06ad21986bd7)
+
+![image](https://github.com/user-attachments/assets/c1375b3b-d8c4-4970-88eb-6a424cff3b0c)
+
+As can be seen, not only did the rule become inactive, but its source playlist turned into a warning.
