@@ -7,7 +7,7 @@ _Current status available [here](https://github.com/babsonnexus/stream-link-mana
 
 There may be occasions when users need some automated solutions to deal with the large amount of potentially loaded child stations. For instance, perhaps a user wants a child station to be always set to a specific parent or `Ignore` if it contains a certain value in its name. Or there might be other situations where the URL needs to be corrected because it is not coming from the source in an expected way. With these situations and plenty more, there is the `Child Station Mappings` feature found in `Manage Playlists`.
 
-![image](https://github.com/user-attachments/assets/59d816a0-96b7-4d7b-ba1e-4d15d299fc32)
+![image](https://github.com/user-attachments/assets/1c555923-f01a-4295-91e6-1bd2f59c0db3)
 
 Here you can create a set of rules that match your specific needs. First, you must give your rule a name, otherwise the `Add` and `Save` buttons remain disabled until you do so. Uniqueness of names is not enforced, but will most likely make life confusing for you if you choose to name things the same. After giving a rule a required name, you can then put in the source information to examine:
 
@@ -21,23 +21,25 @@ Here you can create a set of rules that match your specific needs. First, you mu
 
 With this information to test for, you can then set what you want to happen if the conditions are met:
 
-* You can choose to change a single field's value. This can be the source field (i.e., if the source field is `Station Logo`, so, too, will be the changed field), any other field, or no field at all if you only want to use this for parent assignment.
+* You can choose to change a single field's value. This can be the source field (i.e., if the source field is `Station Logo`, so, too, will be the changed field), any other field, or no field at all if you only want to use this for a [parent assignment](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-Parent-Stations) and/or [stream format override](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-Assigned-Stations-&-Advanced).
 
 * If you are changing a field, you can choose what you want to do by either replacing, appending, or prepending the value in that field. With a positive test (i.e., equals, contains, etc...), you can either choose to replace the matching string or the entire field's contents. Should you be replacing a string with a REGEX pattern match, you can also use a REGEX pattern for the target replacement. Otherwise, putting in a REGEX pattern in a non-REGEX text will treat those values as literal. Conversely, with a negative test (i.e., not equals, does not contain, etc...), you can only replace the entire field's contents. The `Add` and `Save` buttons are disabled when you have an incorrect combination selected.
 
 * The value you want to change the field to. Once more, leaving this blank is okay as it would set the field to be nothing, thus removing whatever came from the source playlist.
 
-* Finally, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent.
+* Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent.
 
-To further illustrate this, let's look at this example. The source playlist may have something like this:
+* Finally, as also referred to above, you can set a stream format override for the individual station or leave this as the default `None` and accept the stream format of the playlist itself.
 
-[IMAGE]
-
-Now, we'll create this rule:
+To further illustrate how this might work, let's look at this example. The source playlist may have something like this:
 
 [IMAGE]
 
-In this rule, we are saying [TBD]. Now, when the rule runs, the final output will look like this:
+Now, we'll create these rules:
+
+[IMAGE]
+
+In these rules, we are saying [TBD]. Now, when the rules run, the final output will look like this:
 
 [IMAGE]
 
@@ -49,9 +51,15 @@ These mapping rules execute as the last step in the [**Update Station List**](ht
 
 ![image](https://github.com/user-attachments/assets/105580fe-c22f-42ec-9625-003ac5cec3bf)
 
-The test will then run in order, allowing you to make one change then another in succession, almost like a nested statement. In other words, you can made one modification and then test that modification in order to do another action. It is up to you to decide the best order for you actions. It should also be noted that only `Active` mapping rules are available for prioritization and, thus, being able to be run.
+The test will then run in order, allowing you to make one change then another in succession, almost like a nested statement. In other words, you can make one modification and then test that modification in order to do another action. It is up to you to decide the best order for you actions. As these things happen, notifications will be added to let you know about the mappings:
 
-Another way that a rule might become inactive is if a source playlist is assigned, but then that source playlist is deleted.
+```
+    MAPPED: BBC Home & Garden on Test Playlist B [plex-bbc-home-and-garden]
+    MAPPED: BBC Sci-Fi on Test Playlist B [plex-bbc-sci-fi]
+    MAPPED: BBC Travel on Test Playlist B [plex-bbc-travel]
+```
+
+It should be noted that the next time stations are updated, these same children will give a notification of an update even if nothing has changed because they return to baseline before being mapped again. On a similar note, only `Active` mapping rules are available for prioritization and, thus, being able to be run. Another way that a rule might become inactive is if a source playlist is assigned, but then that source playlist is deleted.
 
 ![image](https://github.com/user-attachments/assets/f510f139-9109-4ff6-9a22-06ad21986bd7)
 
@@ -60,3 +68,5 @@ Another way that a rule might become inactive is if a source playlist is assigne
 As can be seen, not only did the rule become inactive, but its source playlist turned into a warning. The same is true if you delete a parent station that is used:
 
 ![image](https://github.com/user-attachments/assets/c44e5df7-3d63-4678-a0f1-bab8a965bfa1)
+
+Even if you make these active, though, the rule will not run so long as these "warning" values remain in place.
