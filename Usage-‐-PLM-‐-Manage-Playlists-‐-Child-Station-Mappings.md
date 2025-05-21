@@ -57,4 +57,6 @@ Another way that a rule might become inactive is if a source playlist is assigne
 
 ![image](https://github.com/user-attachments/assets/c1375b3b-d8c4-4970-88eb-6a424cff3b0c)
 
-As can be seen, not only did the rule become inactive, but its source playlist turned into a warning.
+As can be seen, not only did the rule become inactive, but its source playlist turned into a warning. The same is true if you delete a parent station that is used:
+
+![image](https://github.com/user-attachments/assets/c44e5df7-3d63-4678-a0f1-bab8a965bfa1)
