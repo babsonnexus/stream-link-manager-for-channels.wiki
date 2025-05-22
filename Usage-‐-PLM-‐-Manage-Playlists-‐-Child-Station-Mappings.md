@@ -27,7 +27,7 @@ With this information to test for, you can then set what you want to happen if t
 
 * The value you want to change the field to. Once more, leaving this blank is okay as it would set the field to be nothing, thus removing whatever came from the source playlist.
 
-* Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent.
+* Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent. Should you select `Make Parent`, it will only create a new parent if the child station is `Unassigned`; once it has a parent assignment, no new parent will be created again.
 
 * Finally, as also referred to above, you can set a stream format override for the individual station or leave this as the default `None` and accept the stream format of the playlist itself.
 
