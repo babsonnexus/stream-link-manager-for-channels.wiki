@@ -71,7 +71,7 @@ This reflects a one-time load of the source playlists and making/assigning one p
 
 Now, we'll create some rules:
 
-![image](https://github.com/user-attachments/assets/e1e50063-7bfd-42b6-b9b1-9c192460478f)
+![image](https://github.com/user-attachments/assets/d7983e9d-ff23-42b7-b13d-ecbf7cf6a9f3)
 
 In these rules, we are saying several things, some of them overlapping. Due to this, priority will matter:
 
@@ -83,14 +83,14 @@ As an overview, in this particular example, what we'll be looking to do is...
 2. Any station that has a "ñ" or other identifying marks as being Spanish language will be set to `Ignore`.
 3. Any station that begins with "BET " will be set to `Ignore`. That space is particularly important because another station could still begin with those letters but be something else.
 4. Any station that contains "Bloomberg TV" is assigned to the pre-existing parent of the same name.
-5. Based upon what remains, if " HD" can be found in the title, that is removed. Note the space again to make sure we are getting all the expected value taken off.
-6. Some daily games with "vs." or " @ " in the Title should be made a new parent so they are created without any manual intervention. They are also given a description of "Game of the Day" and have their stream format overridden to `MPEG-TS` from the playlist's default of `HLS`.
+5. Based upon what remains, if " HD" can be found in the title, that is removed. Note the space again to make sure we are getting all the expected string taken off.
+6. Some daily games with "vs." or " @ " in the `Title` should be made a new parent so they are created without any manual intervention. They are also given a description of "Game of the Day" and have their stream format overridden to `MPEG-TS` from the playlist's default of `HLS`.
 7. Through a waterfall of tests, check for various iterations of feed names, remove that text, and make those stations parents. It is worth again highlighting that case matters, so "Eastern Feed" is not the same as "Eastern feed", thus requiring both.
 
 Now, when the rules run, the final output will look like this:
 
-[IMAGE]
+![image](https://github.com/user-attachments/assets/fab23a97-4e3e-43cc-9392-b7e34caa0f1b)
 
-And this is what you'll see in final consumption tools like Channels DVR.
+![image](https://github.com/user-attachments/assets/a4bf8644-f794-4378-addd-9eeaafab8215)
 
-[IMAGE]
+As such, this is exactly what you'll see in the PLM created m3u's and final consumption tools like Channels DVR.
