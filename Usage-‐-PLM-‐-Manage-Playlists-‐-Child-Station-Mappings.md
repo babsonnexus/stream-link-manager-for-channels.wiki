@@ -63,7 +63,7 @@ Even if you make these active, though, the rule will not run so long as these "w
 
 To further illustrate how this might work, let's look at this example. Say we have a starting point like this:
 
-![image](https://github.com/user-attachments/assets/9fe99f75-af89-4661-b0fc-121e2af546fe)
+![image](https://github.com/user-attachments/assets/3012ebc3-3d55-43da-af2d-7bffb4b088c4)
 
 This reflects a one-time load of the source playlists and making/assigning one parent manually. This leaves our unassigned child stations looking like this:
 
