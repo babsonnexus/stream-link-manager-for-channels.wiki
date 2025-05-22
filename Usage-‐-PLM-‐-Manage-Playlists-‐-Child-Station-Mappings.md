@@ -29,7 +29,7 @@ With this information to test for, you can then set what you want to happen if t
 
 * Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent. Should you select `Make Parent`, it will only create a new parent if the child station is `Unassigned`; once it has a parent assignment, no new parent will be created again.
 
-* Finally, as also referred to above, you can set a stream format override for the individual station or leave this as the default `None` and accept the stream format of the playlist itself.
+* Finally, as also referred to above, you can set a stream format override for the individual station or leave this as the default `None` and accept the stream format of the playlist itself or whatever you have manually selected. In other words, if the mapping is set to `None`, but you have manually set the stream format override, that manual selection will be retained. However, if you choose a format here in the mapping, it will override any manually set value or `None`.
 
 To further illustrate how this might work, let's look at this example. The source playlist may have something like this:
 
