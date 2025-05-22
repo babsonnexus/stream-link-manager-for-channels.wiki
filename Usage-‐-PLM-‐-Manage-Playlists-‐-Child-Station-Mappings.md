@@ -25,7 +25,7 @@ With this information to test for, you can then set what you want to happen if t
 
 * If you are changing a field, you can choose what you want to do by either replacing, appending, or prepending the value in that field. With a positive test (i.e., equals, contains, etc...), you can either choose to replace the matching string or the entire field's contents. Should you be replacing a string with a REGEX pattern match, you can also use a REGEX pattern for the target replacement. Otherwise, putting in a REGEX pattern in a non-REGEX text will treat those values as literal. Conversely, with a negative test (i.e., not equals, does not contain, etc...), you can only replace the entire field's contents. The `Add` and `Save` buttons are disabled when you have an incorrect combination selected.
 
-* The value you want to change the field to. Once more, leaving this blank is okay as it would set the field to be nothing, thus removing whatever came from the source playlist.
+* The value you want to change the string or field to. Once more, leaving this blank is okay as it would set the string/field to be nothing, thus removing whatever came from the source playlist.
 
 * Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent. Should you select `Make Parent`, it will only create a new parent if the child station is `Unassigned`; once it has a parent assignment, no new parent will be created again.
 
