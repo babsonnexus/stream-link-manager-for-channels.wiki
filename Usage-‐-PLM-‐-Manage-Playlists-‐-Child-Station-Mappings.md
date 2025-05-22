@@ -31,22 +31,6 @@ With this information to test for, you can then set what you want to happen if t
 
 * Finally, as also referred to above, you can set a stream format override for the individual station or leave this as the default `None` and accept the stream format of the playlist itself or whatever you have manually selected. In other words, if the mapping is set to `None`, but you have manually set the stream format override, that manual selection will be retained. However, if you choose a format here in the mapping, it will override any manually set value or `None`.
 
-To further illustrate how this might work, let's look at this example. The source playlist may have something like this:
-
-[IMAGE]
-
-Now, we'll create these rules:
-
-[IMAGE]
-
-In these rules, we are saying [TBD]. Now, when the rules run, the final output will look like this:
-
-[IMAGE]
-
-And this is what you'll see in final consumption tools like Channels DVR.
-
-[IMAGE]
-
 These mapping rules execute as the last step in the [**Update Station List**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes) process, directly changing the details of the child stations each time. Because order matters, you have the ability to set the priority:
 
 ![image](https://github.com/user-attachments/assets/105580fe-c22f-42ec-9625-003ac5cec3bf)
@@ -70,3 +54,43 @@ As can be seen, not only did the rule become inactive, but its source playlist t
 ![image](https://github.com/user-attachments/assets/c44e5df7-3d63-4678-a0f1-bab8a965bfa1)
 
 Even if you make these active, though, the rule will not run so long as these "warning" values remain in place.
+
+---
+
+### Example
+
+---
+
+To further illustrate how this might work, let's look at this example. Say we have a starting point like this:
+
+![image](https://github.com/user-attachments/assets/9fe99f75-af89-4661-b0fc-121e2af546fe)
+
+This reflects a one-time load of the source playlists and making/assigning one parent manually. This leaves our unassigned child stations looking like this:
+
+![image](https://github.com/user-attachments/assets/7d61487a-1833-4f98-839d-da1f9ca802d6)
+
+Now, we'll create some rules:
+
+![image](https://github.com/user-attachments/assets/e1e50063-7bfd-42b6-b9b1-9c192460478f)
+
+In these rules, we are saying several things, some of them overlapping. Due to this, priority will matter:
+
+![image](https://github.com/user-attachments/assets/5527ec5d-9ce6-43b0-9868-ddbc408d3969)
+
+As an overview, in this particular example, what we'll be looking to do is...
+
+1. Any station that has been marked as "SD" will be set to `Ignore`.
+2. Any station that has a "ñ" or other identifying marks as being Spanish language will be set to `Ignore`.
+3. Any station that begins with "BET " will be set to `Ignore`. That space is particularly important because another station could still begin with those letters but be something else.
+4. Any station that contains "Bloomberg TV" is assigned to the pre-existing parent of the same name.
+5. Based upon what remains, if " HD" can be found in the title, that is removed. Note the space again to make sure we are getting all the expected value taken off.
+6. Some daily games with "vs." or " @ " in the Title should be made a new parent so they are created without any manual intervention. They are also given a description of "Game of the Day" and have their stream format overridden to `MPEG-TS` from the playlist's default of `HLS`.
+7. Through a waterfall of tests, check for various iterations of feed names, remove that text, and make those stations parents. It is worth again highlighting that case matters, so "Eastern Feed" is not the same as "Eastern feed", thus requiring both.
+
+Now, when the rules run, the final output will look like this:
+
+[IMAGE]
+
+And this is what you'll see in final consumption tools like Channels DVR.
+
+[IMAGE]
