@@ -35,7 +35,7 @@ These mapping rules execute as the last step in the [**Update Station List**](ht
 
 ![image](https://github.com/user-attachments/assets/105580fe-c22f-42ec-9625-003ac5cec3bf)
 
-The test will then run in order, allowing you to make one change then another in succession, almost like a nested statement. In other words, you can make one modification and then test that modification in order to do another action. It is up to you to decide the best order for you actions. As these things happen, notifications will be added to let you know about the mappings:
+The tests will then run in order, allowing you to make one change then another in succession, almost like a nested statement. In other words, you can make one modification and then test that modification in order to do another action. It is up to you to decide the best order for you actions. As these things happen, notifications will be added to let you know about the mappings:
 
 ```
     MAPPED: BBC Home & Garden on Test Playlist B [plex-bbc-home-and-garden]
