@@ -55,13 +55,15 @@ As can be seen, not only did the rule become inactive, but its source playlist t
 
 Even if you make these active, though, the rule will not run so long as these "warning" values remain in place.
 
----
-
-### Example
+To further illustrate how this might work, let's look at some examples... 
 
 ---
 
-To further illustrate how this might work, let's look at this example. Say we have a starting point like this:
+### Example #1: Auto-Ignore, Auto-Set Parent, Auto-Make Parent, Modify/Remove Strings in Title, Create Description Based on Title, Change Stream Format Based on Title
+
+---
+
+Say we have a starting point like this:
 
 ![image](https://github.com/user-attachments/assets/3012ebc3-3d55-43da-af2d-7bffb4b088c4)
 
@@ -94,3 +96,35 @@ Now, when the rules run, the final output will look like this:
 ![image](https://github.com/user-attachments/assets/a4bf8644-f794-4378-addd-9eeaafab8215)
 
 As such, this is exactly what you'll see in the PLM created m3u's and final consumption tools like Channels DVR.
+
+---
+
+### Example #2: Auto-mapping MPEG-DASH Media Presentation Description (MPD)
+
+---
+
+**Playlist Manager** has the ability to convert MPEG-DASH Media Presentation Description (MPD) live streams into the MPEG-TS format that can be consumed by programs like Channels DVR. While there are already options to use a [manual method](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations) or an [internally managed option](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations), sometimes these MPD streams are inside hosted m3u's. In these situations, we can combine the knowledge of the manual method with `Child Station Mappings`.
+
+![image](https://github.com/user-attachments/assets/5818d0b4-8fc7-46e6-85d9-a83a93531458)
+
+What is done here is:
+
+1. If it is the playlist we know has a MPD in it (it could run on all playlists, this was just for testing)...
+
+2. And if the `URL` contains `.mpd`...
+
+3. Then prepend the same field (`URL`) with `http://host.docker.internal:5000/playlists/streams/stream_mpegts?url=`, which in this case is the "manual method" base link.
+
+4. Then also set the `Stream Format Override` to `MPEG-TS` so it will be that no matter what the source playlist is set to. (_NOTE: The sample also uses the `Make Parent` function, but this was only done for testing purposes and is not necessary._)
+
+The result is although the originally imported m3u looked like this...
+
+![image](https://github.com/user-attachments/assets/7a656c7c-af1d-4c0a-802a-c13eb9ea31a8)
+
+...the resulting PLM m3u ended up having this:
+
+![image](https://github.com/user-attachments/assets/895be302-ae39-462c-a277-8020f798dddc)
+
+With that, once loaded into something like Channels DVR, it plays exactly as expected:
+
+![image](https://github.com/user-attachments/assets/035114cb-c06b-427d-a184-28d01f764636)
