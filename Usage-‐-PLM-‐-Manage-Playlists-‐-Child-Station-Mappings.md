@@ -1,10 +1,3 @@
----
-
-### NOTE: The feature is currently only available in [Prerelease](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease)!
-_Current status available [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/19)._
-
----
-
 There may be occasions when users need some automated solutions to deal with the large amount of potentially loaded child stations. For instance, perhaps a user wants a child station to be always set to a specific parent or `Ignore` if it contains a certain value in its name. Or there might be other situations where the URL needs to be corrected because it is not coming from the source in an expected way. With these situations and plenty more, there is the `Child Station Mappings` feature found in `Manage Playlists`.
 
 ![image](https://github.com/user-attachments/assets/1c555923-f01a-4295-91e6-1bd2f59c0db3)
