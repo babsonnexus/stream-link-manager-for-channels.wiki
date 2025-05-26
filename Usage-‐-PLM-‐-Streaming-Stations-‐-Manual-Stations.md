@@ -2,7 +2,7 @@ Out of the box, you do not even need to have PLM turned on to take advantage of 
 
 ---
 
-Enter the link `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=[URL_TO_CONTENT]`, filling in the fields between brackets and removing the brackets. For instance, to get an individual stream, you would use something like `http://localhost:5000/playlists/streams/stream?url=https://www.youtube.com/watch?v=R7vrbiDi0Tc`.
+Enter the link `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=[URL_TO_CONTENT]` for most content, filling in the fields between brackets and removing the brackets. For instance, to get an individual stream, you would use something like `http://localhost:5000/playlists/streams/stream?url=https://www.youtube.com/watch?v=R7vrbiDi0Tc`.
 
 _NOTE: If you used or are using the prior release with the `/youtubelive?url=` suffix, that will continue to work for the time being. It is recommended that you modify your links to this updated method as this old implementation will be discontinued in the future._
 
@@ -12,6 +12,8 @@ This works with a variety providers including _YouTube_, _Twitch_, _CBS News_, a
 * **YouTube Live Stream (Latest for Channel):** `https://www.youtube.com/@KittenAcademy/live`
 * **Twitch Live Stream:** `https://www.twitch.tv/timthetatmanvods`
 * **CBS News Live Stream:** `https://www.cbsnews.com/live`
+
+Some content requires a another approach, especially to get MPEG-TS streams. For instance, a MPEG-DASH Media Presentation Description (MPD) live stream would not work with the above way. However, if you use the base link is `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream_mpegts?url=[URL_TO_CONTENT]` such that it would look something like `http://localhost:5000/playlists/streams/stream_mpegts?url=https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd`, then that will create a valid MPEG-TS stream that can be consumed by tools like Channels DVR, VLC, and more. Please note that this way uses a totally different methodology compared to the one described above. As always, it is up to you to decide which is the best option for your particular use case.
 
 ---
 
