@@ -22,13 +22,17 @@ Meanwhile, outside the core settings, is the input and testing area. In the firs
 
 ![image](https://github.com/user-attachments/assets/fad552d7-3bff-4ee1-a5d4-909625df09cc)
 
-Doing so will give you the option to open the streaming m3u8 in the tool of your choice, thus confirming the availability and correctness of the original `URL`. If nothing happens, it is most likely you have a pop-up blocker enabled that is blocking this function and need to add an allowance exception for **Streaming Library Manager**.
+Doing so will give you the option to open the streaming m3u8 or similar extension in the tool of your choice, thus confirming the availability and correctness of the original `URL`. If nothing happens, it is most likely you have a pop-up blocker enabled that is blocking this function and need to add an allowance exception for **Streaming Library Manager**.
 
 ![image](https://github.com/user-attachments/assets/9a85673e-f6d7-4e9c-9f40-e7dc9f352f4c)
 
 ![image](https://github.com/user-attachments/assets/22e67d87-86ab-419f-8e95-f770b846b3f5)
 
-It should only be considered an issue if you receive an error similar to this:
+Should you be using the `Live Stream (MPEG-TS)` option for something like a MPEG-DASH Media Presentation Description (MPD) live stream...
+
+![image](https://github.com/user-attachments/assets/e99e37ae-f640-4b2e-b001-d4e3bfa16f5c)
+
+...you might get a pop-up that does not play in the browser. Rest assured this is a valid result due to how this particular feature works. It should only be considered an issue in this or any of the other options if you receive an error similar to this:
 
 ![JP_ScreenShot_2025_01_24_16_38_46](https://github.com/user-attachments/assets/c22ed8e5-f7dd-4d2d-9a49-fd5f1dae5f90)
 
