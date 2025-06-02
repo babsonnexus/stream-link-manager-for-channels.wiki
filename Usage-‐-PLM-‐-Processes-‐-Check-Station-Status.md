@@ -1,4 +1,4 @@
-While there are many sources for playlists, not all of the resulting stations are valid or working for any number of reasons. As such, it can be frustrating to launch a station and find that it is not available only after the fact. To alleviate this issue, users can turn on the `Check Station Status` option in the `Final Playlists` area.
+While there are many sources for playlists, not all of the resulting stations are valid or working for any number of reasons. Or, similarly, a source playlist might have a mix of HLS and MPEG-TS streams and it is not clear which ones are which. As such, it can be frustrating to launch a station and find that it is not available only after the fact. To alleviate this issue, users can turn on the `Check Station Status` option in the `Final Playlists` area.
 
 ![image](https://github.com/user-attachments/assets/201a092e-1121-49c4-909b-9e4c84269e37)
 
@@ -16,8 +16,8 @@ By default, each existing and newly added source playlist is set to be off, so y
 
 ```
 2025-05-13 13:26:58.729844:  Starting check of child stations...
-2025-05-13 13:27:01.607982:  INFO: ESPN on EPlusTV (Linear) [ESPN] responded 'ok'.
-2025-05-13 13:27:02.670048:  INFO: ESPN2 on EPlusTV (Linear) [ESPN2] responded 'ok'.
+2025-05-13 13:27:01.607982:  INFO: ESPN on EPlusTV (Linear) [ESPN] responded 'HLS'.
+2025-05-13 13:27:02.670048:  INFO: ESPN2 on EPlusTV (Linear) [ESPN2] responded 'HLS'.
 ```
 
 There will also be additional lines if there is some difficulty connecting for any reason. The process will make several attempts with a short spacer between each one. Eventually, though, the process will have to move on and the ones that cannot be connected to will look something like this:
@@ -32,13 +32,36 @@ After some time, the process will complete. Although source playlists that are i
 2025-05-13 13:37:36.718312:  Finished check of child stations.
 ```
 
-After the process is complete, you can [run the report](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Reports-&-Queries) `Linear: Stations - Parents and Children` and filter to see which child stations are now disabled.
+After the process is complete, you can [run the report](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Reports-&-Queries) `Linear: Stations - Parents and Children` and filter to see which child stations are now disabled or have been detected as either HLS or MPEG-TS.
 
 ![image](https://github.com/user-attachments/assets/47def590-492e-4d1d-8db1-b95def7965b5)
 
-This activity will happen whenever you run the `Update Station List` process, so make sure you have enough buffer space in your [automation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation) settings. Afterwards, when the `Update m3u(s) & XML EPG(s)` process is run, any child station that is `Disabled` will not be assigned to a Parent. In the end, you may see a significant change in total station counts and distribution.
+Should the station respond but its streaming format be unclear, there will be no value in this field. These activities will happen whenever you run the `Update Station List` process, so make sure you have enough buffer space in your [automation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation) settings. Afterwards, when the `Update m3u(s) & XML EPG(s)` process is run, any child station that is `Disabled` will not be assigned to a Parent. In the end, you may see a significant change in total station counts and distribution.
 
 ![image](https://github.com/user-attachments/assets/5aedd4c6-3b5f-4635-9da6-56744590876f)
 
 ![image](https://github.com/user-attachments/assets/2e001f18-c38c-4434-8ad5-db4f1efbd8af)
 
+In the end, a child station that is "Disabled" will not be able to be assigned to a Parent. Further, if a child station is detected as a different stream format than its source playlist, it will be reassigned appropriately. However, `Stream Format Override` still takes precedent.
+
+---
+
+### Example
+
+---
+
+Here we have a single HLS Source Playlist:
+
+![image](https://github.com/user-attachments/assets/bb63d3c2-618d-4851-813e-61f05359c6ed)
+
+After all the child stations are loaded and assigned, we can see that none have an override of MPEG-TS:
+
+![image](https://github.com/user-attachments/assets/8d1d0441-e805-4e83-9845-f0de765762d3)
+
+However, when we create the final playlists, we do end up with both HLS and MPEG-TS ones (as well as non-working stations not getting assigned to either) based upon the `Check Station Status` scan:
+
+![image](https://github.com/user-attachments/assets/0720e52b-0661-449c-96f0-73af67bf89bc)
+
+Now, if we go to a known MPEG-TS station and force it to be HLS, we can see that impact:
+
+![image](https://github.com/user-attachments/assets/7b0ddce1-02d7-4a5e-9f1c-16e6926220ca)
