@@ -36,7 +36,17 @@ After the process is complete, you can [run the report](https://github.com/babso
 
 ![image](https://github.com/user-attachments/assets/47def590-492e-4d1d-8db1-b95def7965b5)
 
-Should the station respond but its streaming format be unclear, there will be no value in this field. These activities will happen whenever you run the `Update Station List` process, so make sure you have enough buffer space in your [automation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation) settings. Afterwards, when the `Update m3u(s) & XML EPG(s)` process is run, any child station that is `Disabled` will not be assigned to a Parent. In the end, you may see a significant change in total station counts and distribution.
+You can see similar results in the `Unassigned` and `Assigned` stations pages, too:
+
+![image](https://github.com/user-attachments/assets/763b16e6-b846-4ab3-804e-9b9a0608fac9)
+
+Or, to get a quick glance, visit the `Final Playlists` summary area:
+
+![Image](https://github.com/user-attachments/assets/7fe10ac3-4fbe-489b-8f6f-cab44cdb9996)
+
+Do note that the "Disabled" bar is only visible if the `Check Station Status` feature is enabled.
+
+Should the station respond but its streaming format be unclear, or if the station is skipped entirely, there will be no value in the station status field. These activities will happen whenever you run the `Update Station List` process, so make sure you have enough buffer space in your [automation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation) settings. Afterwards, when the `Update m3u(s) & XML EPG(s)` process is run, any child station that is `Disabled` will not be assigned to a Parent. In the end, you may see a significant change in total station counts and distribution.
 
 ![image](https://github.com/user-attachments/assets/5aedd4c6-3b5f-4635-9da6-56744590876f)
 
