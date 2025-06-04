@@ -5,6 +5,12 @@
 
 Docker is the preferred route for those who have it, and the required path for most situations that do not have a direct installer. Although Docker is the most controlled and stable path, if you are not comfortable with Docker or are having issues, you can do a straight self-deployment in Windows or Linux, or use Python in any OS type.
 
+### Paths
+* **[Docker](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Docker)**
+* **[Windows](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Windows)**
+* **[Linux](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Linux)**
+* **[Python](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Python)**
+
 For those unfamiliar with Docker, it is fairly easy to [install Docker Desktop as a stand-alone application](https://www.docker.com/products/docker-desktop/). If you are installing Docker in Windows, please set up Windows Subsystem for Linux (WSL) first by following [these directions](https://community.getchannels.com/t/espn-fox-sports-with-custom-channels-via-eplustv/31144/591). Channels DVR users who have deployed [OliveTin for Channels](https://community.getchannels.com/t/37609) (including its core component [Project One-Click](https://community.getchannels.com/t/39669)) can use that, as well, to simplify the process. Just follow one of these paths throughout the entire installation, doing the step-by-step actions exactly as described.
 
 ![SLM Installation Decision Tree v2](https://github.com/user-attachments/assets/0cd52be1-bbe3-45ea-98b3-ecf906d2565f)
