@@ -52,7 +52,9 @@ Should the station respond but its streaming format be unclear, or if the statio
 
 ![image](https://github.com/user-attachments/assets/2e001f18-c38c-4434-8ad5-db4f1efbd8af)
 
-In the end, a child station that is "Disabled" will not be able to be assigned to a Parent. Further, if a child station is detected as a different stream format than its source playlist, it will be reassigned appropriately. However, `Stream Format Override` still takes precedent.
+Of note, a child station that is "Disabled" (of which there are several types, such as failure to respond, skipped, had DRM, etc...) will not be able to be assigned to a Parent. Further, if a child station is detected as a different stream format than its source playlist, it will be reassigned appropriately. However, `Stream Format Override` still takes precedent.
+
+Additional details, controls, functionality, information, and more can be found on the [**Settings and More**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes-%E2%80%90-Check-Station-Status-%E2%80%90-Settings-and-More) page.
 
 ---
 
