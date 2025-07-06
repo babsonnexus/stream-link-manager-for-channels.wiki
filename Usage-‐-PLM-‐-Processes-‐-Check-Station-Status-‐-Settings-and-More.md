@@ -22,7 +22,7 @@ This includes:
 
 * **Skip Playlist After Fails:** If a certain playlist has its stations failing, you can choose to skip checking the remainder of the stations within that playlist to save time. The number of allowed fails is this setting. Do note that these stations will then be marked as "Disabled (Skipped Check)" and will treated the same as any disabled one.
 
-   <img width="214" height="146" alt="Image" src="https://github.com/user-attachments/assets/9a1b0f13-06b2-4985-8f2f-0be00d944d15" />
+   ![image](https://github.com/user-attachments/assets/fe469631-fc5f-4e8c-99fc-c513a4bdf6d9)
 
    The default value of "0" means infinite fails.
 
