@@ -10,8 +10,7 @@ Users of Channels DVR also have the opportunity to modify certain fields when ad
 
 * The "Title" of the program
 * The "Summary" of the program (only for TV Shows and Video Groups)
-* The "Image Type" used for the program (only for TV Shows and Video Groups)
-* The "Image (Manual)" used for the program (only for TV Shows and Video Groups)
+* The "Image Type" and "Image (Manual)" used for the program (only for TV Shows and Video Groups)
 * The "Sort" and the "Sort Order" of the items within the program (only for Video Groups)
 
 Altering individual items like TV Shows episodes and videos within a Group, as well as affecting items like "Summary" and "Image" for a Movie, is discussed [elsewhere](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Advanced-Selections-and-Overrides).
