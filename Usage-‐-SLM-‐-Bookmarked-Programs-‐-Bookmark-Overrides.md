@@ -8,7 +8,7 @@ _Current status can be found [here](https://github.com/babsonnexus/stream-link-m
 
 Users of Channels DVR also have the opportunity to modify certain fields when adding or modifying a Movie, TV Show, or Video Group. These include:
 
-* The "Title" of the program
+* The "Title" of the program (only for Movies and TV shows)
 * The "Summary" of the program (only for TV Shows and Video Groups)
 * The "Image Type" and "Image (Manual)" used for the program (only for TV Shows and Video Groups)
 * The "Sort" and the "Sort Order" of the items within the program (only for Video Groups)
