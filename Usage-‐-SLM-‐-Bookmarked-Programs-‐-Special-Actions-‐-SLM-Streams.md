@@ -1,4 +1,8 @@
+---
+
 _**WARNING:** Currently, this is only working in Android/Google TV Channels DVR Clients and other third-party tools like VLC. There is a bug in the Channels DVR Apple TV client that must be resolved by the Devs there._
+
+---
 
 [![image](https://github.com/user-attachments/assets/b6509f11-7987-4a50-8653-bc0ccdf8bb3a)](https://www.youtube.com/watch?v=6_pZkAb6Pfs)
 _Click the video to watch at https://www.youtube.com/watch?v=6_pZkAb6Pfs_
@@ -25,7 +29,7 @@ This works with a variety providers including _YouTube_, _Twitch_, _Daily Motion
 * **Twitch:** `https://www.twitch.tv/videos/2403823983`
 * **Daily Motion:** `https://www.dailymotion.com/video/x6rjc8u`
 
-You can also test these ahead of time by using [**PLM Streaming Stations**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) and selecting the `Live Streams (HLS)` option.
+For items like these, there are also additional overrides available both at the [program level](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Bookmark-Overrides) and per [individual episode/video](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Advanced-Selections-and-Overrides). For videos in particular, there is functionality to import metadata like its title, duration, and more and control how the program looks inside Channels DVR. On top of this, even before creating a **SLM Stream**, you can test the link ahead of time by using [**PLM Streaming Stations**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) and selecting the `Live Streams (HLS)` option.
 
 In order for **SLM Streams** to function correctly, it's important to understand how it works. What this does is create a _Stream File (STRM)_ and point that file back at SLM. This is unlike _Streaming Stations_ which calls the activity on the server, thus allowing it to be directed to locations like `localhost`. When dealing with a _Stream File_, though, the client looks to consume it directly. That means that the address it is pointed to must be one that the client itself can understand. In other words, if you had the link pointed to `localhost`, the client would try to resolve to itself. As such, in `Manage Providers`, you must set a valid `SLM Stream Address`.
 
@@ -39,4 +43,4 @@ _**NOTE 1:** Like all Stream Files, these only work on the Channels Clients and 
 
 ![image](https://github.com/user-attachments/assets/458b9db7-1317-40cb-bb2b-2e43eb184c79)
 
-_**NOTE 2:** If you are looking to get all metadata information from the videos like their descriptions, or do something like sync YouTube playlists/subscriptions, a different solution will be [made available in the future](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
+_**NOTE 2:** In a [future release](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37), a function will be added to automatically bookmark videos and playlists from providers like these that will make the necessary selections and imports for you._
