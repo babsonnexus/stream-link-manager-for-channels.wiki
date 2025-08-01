@@ -6,7 +6,7 @@ _Current status can be found [here](https://github.com/babsonnexus/stream-link-m
 
 ---
 
-Users of Channels DVR also have the opportunity to adjust certain fields when adding or modifying a Movie, TV Show, or Video Group, although the selections vary by the type.
+Users of Channels DVR have the opportunity to adjust certain fields when adding or modifying a Movie, TV Show, or Video Group, although the selections vary by the type.
 
 #### Movie
 <img src="https://github.com/user-attachments/assets/960303a7-7875-4237-a7d8-dda071c2ce4b">
