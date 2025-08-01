@@ -53,6 +53,10 @@ Once refreshed to Channels DVR, this same image and all other pertinent details 
 
 <img src="https://github.com/user-attachments/assets/1324c285-2912-4ca5-93fa-303640bc37cb">
 
+To be clear, though, these functions can be very useful in non-video situations. One use case might be related to organizing streaming sports content and getting important details into Channels.
 
+<img src="https://github.com/user-attachments/assets/5c6842f7-cfa4-4f51-a086-e7e2f268bd15">
 
+Here, there is a TV Show for the sport, but we have created episodes that are not available in Gracenote or TheMovieDB in order to have them under a single "season". Additionally, we have added information like the "episode titles" and the "duration".
 
+<img src="https://github.com/user-attachments/assets/dff20376-7d18-438f-a105-8ba2a09f8f68">
