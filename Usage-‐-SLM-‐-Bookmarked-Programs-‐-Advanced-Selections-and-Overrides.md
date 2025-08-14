@@ -43,7 +43,7 @@ This includes the `Original Release Date` that is not visible to users but can b
 
 In either case, once the values are imported, you are free to edit it any way you see fit. It will only reset if you do a fresh import again.
 
-_**NOTE:** At this time, it is necessary to do these steps manually. However, in a [future release](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37), a function will be added to automatically bookmark videos and playlists from providers like YouTube that will make all the necessary selections and imports for you._
+_**NOTE:** These fields are automatically populated when you bookmark videos. Details are available [here](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Videos-and-Channels)._
 
 As an example, here we can see the `Image` link that was imported directly from a YouTube video:
 
