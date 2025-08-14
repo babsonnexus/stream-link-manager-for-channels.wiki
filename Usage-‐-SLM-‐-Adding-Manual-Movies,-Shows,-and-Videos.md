@@ -35,3 +35,25 @@ Unlike seen with 'episodes' for TV Shows, Videos are not reordered in **Stream L
 ![image](https://github.com/user-attachments/assets/22428150-2633-4b9c-854f-e385121b6fe6)
 
 Otherwise, they are exactly like other programs.
+
+---
+
+### NOTE: The following function is presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
+
+_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
+
+---
+
+Another way to add videos and a video group is by importing an existing playlist.
+
+<img src="https://github.com/user-attachments/assets/6001c94a-14e7-4870-9ba9-af42915c5fb3"><br>
+
+As with the other manual programs above, you must still fill in the same fields like the `Release Year`. The key difference is instead of inputting a name, you put a link to the playlist.
+
+<img src="https://github.com/user-attachments/assets/b4020dfe-f0c3-4a9d-99cd-39292450a7bb"><br>
+
+For example, a YouTube playlist would be something like `https://www.youtube.com/playlist?list=PL14ROmPIeY8pwm_a8IZJtpIL60E1dLu6L`. Do note that at this time only YouTube playlists can be imported directly using this method. However, in the future, other providers like Twitch will be added. In the meantime, if you want to use other providers, you must use the manual method as highlighted above. Once you do the import, though, you'll be brought to a similar setup as seen with manual videos.
+
+<img src="https://github.com/user-attachments/assets/74e09227-3cc1-4dc1-9dd0-a07f4b707033"><br>
+
+Unlike with manual additions, all of the appropriate metadata is already imported. Still, you can make any modifications you want at this point.
