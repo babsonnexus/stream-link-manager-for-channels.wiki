@@ -10,6 +10,8 @@ _Current status can be found [here](https://github.com/babsonnexus/stream-link-m
 
 _Coming soon..._
 
+All videos are bookmarked as **[SLM Streams](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams)**. As such, in order to watch videos in a client like Channels DVR or VLC, you must take into account all that is necessary there.
+
 ### Video Channels
 
 After selecting a **Video Channel** to subscribe to (whether individually or en mass), you will be presented with the opportunity to make adjustments to what you would see inside this program.
