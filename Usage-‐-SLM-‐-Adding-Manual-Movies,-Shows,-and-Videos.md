@@ -1,3 +1,5 @@
+### General Manual Considerations
+
 Sometimes when searching, you still might not be able to find the Movie or Show you are looking for. While uncommon (see [**Troubleshooting / FAQ**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ)), it may happen, especially for rare or foreign content. Also you may have Videos that do not fit neatly into the Movie or Show categories. In these cases, you can always create a manual bookmark.
 
 ![image](https://github.com/user-attachments/assets/e7d28e94-f44d-4fa7-8568-5df08514aa37)
@@ -13,6 +15,8 @@ Note that you will only be allowed to continue once you've correctly put in the 
 ![image](https://github.com/user-attachments/assets/a4532884-85c5-4f9a-9be7-39069abde5e1)
 
 Here you will see the episodes created as designed by the user. It should be highlighted that manual entries require a ```Stream Link Override``` to be entered, otherwise they will not generate a Stream Link file.
+
+### Videos and Video Groups
 
 Videos are somewhat similar to Shows in that the user is creating a 'Video Group' name and must select how many individual videos they might want.
 
@@ -35,6 +39,8 @@ Unlike seen with 'episodes' for TV Shows, Videos are not reordered in **Stream L
 ![image](https://github.com/user-attachments/assets/22428150-2633-4b9c-854f-e385121b6fe6)
 
 Otherwise, they are exactly like other programs.
+
+### Importing Playlists
 
 ---
 
