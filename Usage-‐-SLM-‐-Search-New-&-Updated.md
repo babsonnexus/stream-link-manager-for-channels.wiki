@@ -1,4 +1,4 @@
-Another option for searching is to see what has been ```New & Updated``` on the Movies & TV Shows Streaming Services and Subscribed Video Channels you selected in the ```Settings``` before.
+Another option for searching is to see what has been ```New & Updated``` on the "Movies & TV Shows Streaming Services" and "Subscribed Video Channels" you selected before.
 
 ![image](https://github.com/user-attachments/assets/d2cdb6c6-c99c-4c8b-8d80-5c217509b39f)
 
@@ -6,7 +6,7 @@ You can choose which providers you want to see in this type of search. For insta
 
 ![image](https://github.com/user-attachments/assets/4572e416-b123-4ab0-b82f-614d7a08d30f)
 
-No matter which you select, this will give you a list of Movies and TV Shows that have been added or updated on those streaming services, as well as the hundred most recently uploaded videos on each subscribed video channels.
+No matter which you select, this will give you a list of Movies, TV Shows that have been added or updated on those streaming services, as well as the hundred most recently uploaded videos on each subscribed video channels.
 
 ![image](https://github.com/user-attachments/assets/ed7b2c24-8065-4268-9cd3-e55d69723be7)
 
