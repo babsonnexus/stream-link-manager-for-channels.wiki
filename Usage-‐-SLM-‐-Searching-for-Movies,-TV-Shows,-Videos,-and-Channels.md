@@ -10,7 +10,7 @@ Before searching, there are a number of options that can be selected. Most of th
 
 ![image](https://github.com/user-attachments/assets/b990333b-9e8d-4e55-a541-4d65755de267)
 
-Be aware that `Video` and `Channel` results are limited to 100, no matter if you put a larger number in `Number of Results (Per Type)`. Also, the number of results is the gross value. Hidden items and previously bookmarked ones are filtered out to make the net list that is seen. In other words, if you set a return for 20 results, but 15 of them already bookmarked or hidden, you will only see 5 selections.
+Be aware that `Video` and `Channel` results are limited to 100, no matter if you put a larger number in `Number of Results (Per Type)`. Also, the number of results, no matter the type, is the gross value. Hidden items, previously bookmarked ones, and videos below the designated length are filtered out to make the net list that is seen. In other words, if you set a return for 20 results, but 15 of them already bookmarked or hidden or match the other filter criteria, you will only see 5 selections.
 
 After making your search, the default order is by best-match / popularity (by type). You can then choose to have the results re-display in alphabetical order and/or filter only for a specific type (i.e., "MOVIE", "SHOW").
 
