@@ -63,3 +63,5 @@ For example, a YouTube playlist would be something like `https://www.youtube.com
 <img src="https://github.com/user-attachments/assets/74e09227-3cc1-4dc1-9dd0-a07f4b707033"><br>
 
 Unlike with manual additions, all of the appropriate metadata is already imported. Still, you can make any modifications you want at this point.
+
+_**NOTE:** Currently, this function will only import the first 100 videos in the Playlist._
