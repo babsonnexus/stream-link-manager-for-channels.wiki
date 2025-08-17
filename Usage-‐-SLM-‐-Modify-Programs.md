@@ -1,6 +1,7 @@
 Even if a Movie, Show, or Video is added through search or manual selection, that does not mean they are set in stone. You can use the ```Modify Programs``` area to make any update as desired.
 
-![image](https://github.com/user-attachments/assets/085c917d-e27b-4907-81f3-df03382914a2)
+![image](https://github.com/user-attachments/assets/1ddf45ad-b219-4e65-8d66-35592bd23ade)
+![image](https://github.com/user-attachments/assets/15d84b9a-6008-47a3-bdcc-e53ffda1a44c)
 
 For instance, here is a Show that was created using search, but the search will only link to the subtitled episodes. In order to get dubbed episodes, a number of inputs are needed:
 
