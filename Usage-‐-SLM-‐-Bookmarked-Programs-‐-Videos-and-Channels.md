@@ -6,6 +6,9 @@ _Current status can be found [here](https://github.com/babsonnexus/stream-link-m
 
 ---
 
+![image](https://github.com/user-attachments/assets/6d2f6fba-c1c2-4379-87ca-2cad72df51f0)<br>
+_Learn more about Videos and Video Channels at https://www.youtube.com/watch?v=rIfpP-GngjQ_.
+
 ### Videos
 
 When you select a Video, all of its [metadata is imported automatically](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Advanced-Selections-and-Overrides) so the "override" fields are filled out.
