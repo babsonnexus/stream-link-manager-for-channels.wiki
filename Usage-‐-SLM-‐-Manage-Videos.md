@@ -1,11 +1,3 @@
----
-
-### NOTE: These functions are presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
-
-_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
-
----
-
 While it is possible to use **[Modify Programs](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs)** to make adjustments to Videos within Video Groups, there may be a need to make changes en mass or to move Videos from one Video Group to another. For that, there is the `Manage Videos` page.
 
 ![image](https://github.com/user-attachments/assets/a66c4c0e-6fca-4025-8e7b-6494e81b701f)
