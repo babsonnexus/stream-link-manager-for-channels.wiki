@@ -42,14 +42,6 @@ Otherwise, they are exactly like other programs.
 
 ### Importing Playlists
 
----
-
-### NOTE: The following function is presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
-
-_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
-
----
-
 Another way to add videos and a video group is by importing an existing playlist.
 
 <img src="https://github.com/user-attachments/assets/6001c94a-14e7-4870-9ba9-af42915c5fb3"><br>
