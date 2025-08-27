@@ -1,11 +1,3 @@
----
-
-### NOTE: These functions are presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
-
-_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
-
----
-
 Users have the ability to "subscribe" to **Video Channels** and see videos from these as part of their feed in `New & Updated On My Providers`. At this time, bookmarking is limited to YouTube, but other providers like Twitch will be added in the future. While it is possible to manually add these **Video Channels** on the `Manage Providers` page, it is generally recommend to use the search functionality on the `Add Programs` page to more easily find and subscribe to them.
 
 <img src="https://github.com/user-attachments/assets/ba8ef0f8-d0f6-4206-b38e-9267da9bfed3"><br>
