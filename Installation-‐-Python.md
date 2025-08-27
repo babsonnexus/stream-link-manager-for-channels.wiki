@@ -12,6 +12,13 @@ Using Python directly is not recommended, however it is available as an option. 
 pip install -r requirements.txt
 ```
 
+Due to constantly fluctuating requirements, in order to use the video-based functionality, you may need to specifically upgrade `yt-dlp` to the "bleeding edge" version. Follow the directions to do so [here](https://github.com/yt-dlp/yt-dlp/wiki/Installation#pip-master). Specifically:
+
+```
+pip install -U pip hatchling wheel
+pip install --force-reinstall "yt-dlp[default] @ https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz"
+```
+
 4. OPTIONAL: It is possible to generate an executable from the Python file directly. The only caveat is that in order to make one that works for that system type (say MacOS) your actions have to be run on that type of system. That means if you want to create an executable for an unsupported system type, you can do so with the following command:
 
 ```
