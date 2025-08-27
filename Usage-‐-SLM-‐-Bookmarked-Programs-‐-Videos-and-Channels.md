@@ -1,12 +1,3 @@
----
-
-### NOTE: These functions are presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
-
-_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
-
----
-
-
 [![image](https://github.com/user-attachments/assets/6d2f6fba-c1c2-4379-87ca-2cad72df51f0)](https://www.youtube.com/watch?v=rIfpP-GngjQ)<br>
 _Learn more about Videos and Video Channels at https://www.youtube.com/watch?v=rIfpP-GngjQ_.
 
