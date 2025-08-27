@@ -1,11 +1,3 @@
----
-
-### NOTE: These functions are presently in development/[pre-release](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Prerelease).
-
-_Current status can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/issues/37)._
-
----
-
 Users of Channels DVR have the opportunity to adjust certain fields when adding or modifying a Movie, TV Show, or Video Group, although the selections vary by the type.
 
 #### Movie
