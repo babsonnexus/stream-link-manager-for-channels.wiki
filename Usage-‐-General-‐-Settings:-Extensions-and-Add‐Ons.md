@@ -10,8 +10,4 @@ These toggles control which extensions and their add-on sub-functions are active
 
 * **Tools: [Media Tools Manager [MTM]](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Installation-and-Setup)**
 
-Further, there are some integrations that are not directly related to the extensions, but are used by them:
-
-* `Channels DVR Integration` is on by default. You have the option to turn it off if you are not a Channels DVR user or have a special use case where it makes sense not to have it on. It will hide everything related to Channels DVR (including mentions of it in text and logos), turning the program into **Streaming Library Manager Solo Edition**. Further, any actions that try to connect to Channels are disabled. You can also ignore any of the settings related to Channels below.
-
-* ```'Prune' function in Channels DVR``` is on by default, which means that the program will initiate a delete in Channels DVR for any missing personal media, not just Stream Links. You may decide that you do not want this to run automatically.
+Further, there are some integrations that are not directly related to the extensions, but are used by them. These are discussed in the **[Editions](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Editions)** section.
