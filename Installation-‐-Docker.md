@@ -21,17 +21,17 @@ volumes:
 
 Environment variables are included, some required, some optional.
 
-![image](https://github.com/user-attachments/assets/ebb9867e-c619-49f3-a09b-83de5efb6ea3)
+![image](https://github.com/user-attachments/assets/60f994f8-6795-4fe0-a12d-89bca06396d8)
 
 * <b>TAG</b> | OPTIONAL | Which version of the program you want. The default is "latest" if you do not add.
 
 * <b>SLM_PORT</b> | OPTIONAL | The port you want to access the program from in the web browser. The default is "5000" if you do not add.
 
+* <b>SLM_HOST_FOLDER</b> | OPTIONAL | The path on your local host machine where you would like the program files for **Streaming Library Manager** to reside. As discussed elsewhere in more detail, these are the files that the application uses to manage the entire solution. The software itself can be replaced at any time, but these files have all of your settings, bookmarks, etc.... As such, you may desire to have them available on your local machine that is hosting Docker in order to back them up. If you do not add this, it will be set to `slm_files` inside the `Volumes` area of Docker Desktop itself.
+
 * <b>SLM_MEDIA_FOLDER</b> | REQUIRED | The path to the host location that your client media player (i.e., Channels DVR, Infuse) has access to for scanning media. If you are a Channels DVR user, this must be the program's main parent directory (see details in [**Settings: Stream Links/Files and Media Base Directory**](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Channels-Directory)), i.e., ```/usr/lib/channels-dvr```. You could optionally put in any parent path, so long as the end-result path is accessible somewhere inside.  Similarly, if you are not a Channels DVR user, you can set this to any directory as a placeholder, so long as the first requirement is met.
 
    _NOTE: spaces are fine and you do not have to enclose the path in quotes. In Windows, your slashes should go the opposite of the normal way, i.e., `C:/Files/Media/Channels DVR`. In MacOS, be sure to include your ```/Volumes``` first, i.e., ```/Volumes/external-hdd/Channels DVR```. Be careful not to put extra characters as your system may then create that directory anyway. In other words, there will be no error as the directory exists, but it is not set to where you want it to be._
-
-* <b>SLM_HOST_FOLDER</b> | OPTIONAL | The path on your local host machine where you would like the program files for **Streaming Library Manager** to reside. As discussed elsewhere in more detail, these are the files that the application uses to manage the entire solution. The software itself can be replaced at any time, but these files have all of your settings, bookmarks, etc.... As such, you may desire to have them available on your local machine that is hosting Docker in order to back them up. If you do not add this, it will be set to `slm_files` inside the `Volumes` area of Docker Desktop itself.
 
 * <b>TIMEZONE</b> | OPTIONAL | The timezone you want to use. To know what to input, go [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), find your timezone, make sure it is a "Canonical" Type, and use the "TZ identifier". The default is "UTC" if you do not add. Please keep this in mind when using the scheduler function.
 
