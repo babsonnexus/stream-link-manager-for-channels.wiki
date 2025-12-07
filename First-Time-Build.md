@@ -26,6 +26,6 @@
 
 3. Once at the location, you should see the homepage:
 
-   ![image](https://github.com/user-attachments/assets/12a48c07-1e83-4e77-9abf-219c9efa7db3)
+   ![image](https://github.com/user-attachments/assets/d28056ae-3ab0-42fc-8f2f-f330f6ddee95)
   
 4. After this, the program is ready to use!
