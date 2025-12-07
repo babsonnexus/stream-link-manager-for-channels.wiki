@@ -1,1 +1,1 @@
-There is nothing additional to do as Docker will automatically start up.
+There is nothing additional to do as Docker will automatically start up. If the program doesn't start for any reason, check the Docker logs for conflict.
