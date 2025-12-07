@@ -12,14 +12,14 @@ If that does not bother you, you should be fine. However, it is recommended to b
 
 1. Make a new file called ```slm.app``` in the directory you created earlier, open it in Script Editor, and enter the following AppleScript code:
 
-```
-do shell script "nohup /usr/local/bin/python3 /[YOUR_SLM_DIRECTORY]/slm.py &> /dev/null &"
-```
+   ```
+   do shell script "nohup /usr/local/bin/python3 /[YOUR_SLM_DIRECTORY]/slm.py &> /dev/null &"
+   ```
 
-Replace ```[YOUR_SLM_DIRECTORY]``` with the path you created earlier and save the file.
+   Replace ```[YOUR_SLM_DIRECTORY]``` with the path you created earlier and save the file.
 
 2. Set the ```slm.app``` to run at startup:
 
-* Open ```System Preferences``` > ```Users & Groups```.
-* Select your user account and go to the ```Login Items``` tab.
-* Click the ```+``` button and add the ```slm.app``` you created.
+   * Open ```System Preferences``` > ```Users & Groups```.
+   * Select your user account and go to the ```Login Items``` tab.
+   * Click the ```+``` button and add the ```slm.app``` you created.
