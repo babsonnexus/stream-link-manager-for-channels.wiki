@@ -8,7 +8,8 @@ Included are a set of activities that can be done to help work with certain data
 * **[Installation & Setup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Installation-and-Setup)**
 * **Functions**
    * **[Reports & Queries](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Reports-&-Queries)**
-   * **[Gracenote Search](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Gracenote-Search)**
-   * **[CSV Explorer](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-CSV-Explorer)**
-   * **[Channels DVR Clients](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Channels-DVR-Clients)**
    * **[Automation](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Automation)**
+   * **For Channels DVR Users**
+      * **[Gracenote Search](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Gracenote-Search)**
+      * **[CSV Explorer](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-CSV-Explorer)**
+      * **[Clients Explorer](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Channels-DVR-Clients)**
