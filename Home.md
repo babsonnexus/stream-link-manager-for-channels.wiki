@@ -7,7 +7,7 @@ Dealing with all the media options available nowadays is a massive pain! For ins
 Making these tasks a seamless and simple experience is the purpose behind <b>Streaming Library Manager</b> and it's set of custom extensions. At this time, the available [editions](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Editions) are:
 
 * **Streaming Library Manager for Channels DVR** [Default]
-* [COMING SOON] **Streaming Library Manager for Media Players** (i.e., Infuse)
+* **Streaming Library Manager for Media Players** (i.e., Infuse)
 * **Streaming Library Manager Solo Edition**
 
-<i><b>NOTE:</b> Some of the visuals seen in the videos and in the screen shots throughout may be out of date as updates to format and functionality have been applied to the program.</i>
+<i><b>NOTE:</b> Some of the visuals seen in the videos and in the screen shots throughout this Wiki may be out of date as updates to format and functionality have been applied to the program.</i>
