@@ -42,4 +42,10 @@ You can also follow along in the video here:
 * [01:06:08](https://www.youtube.com/watch?v=APuUaAvNo-k&t=3968s) Settings - Scheduler
 * [01:08:56](https://www.youtube.com/watch?v=APuUaAvNo-k&t=4136s) Final Thoughts
 
-As a general note, it does not matter "where" <b>Streaming Library Manager</b> is installed; it could even be placed in the Channels DVR directory. The only requirements are that—if you are using Channels DVR—it must be on a machine and in a location that has directory access to the Channels DVR directory and be able to see the Channels DVR Administrative webpage. Otherwise, the program should function normally anywhere.
+As a general note, it does not matter "where" <b>Streaming Library Manager</b> is installed. The only requirements are:
+
+* If you are using SLM with one of the integrated media player clients like Channels DVR or Infuse, the '[Stream Links/Files and Media Base Directory](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Channels-Directory)' must be visible to that engine.
+* Specifically for Channels DVR, that directory must be the the parent of `Imports`.
+* Also for Channels DVR, in order for all automated connections to work correctly, that program's Administrative webpage must be accessible from <b>Streaming Library Manager</b>'s location.
+
+Otherwise, the program should function normally anywhere.
