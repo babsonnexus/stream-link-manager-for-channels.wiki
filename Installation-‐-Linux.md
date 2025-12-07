@@ -24,7 +24,7 @@ _**NOTE:** Due the variety and near infinite possible flavors of Linux installat
    ./slm.sh install
    ```
 
-4. You will be given one last chance to decide if you want to do the installation. Note that an installation will remove any previous instance of <b>Streaming Library Manager</b> at that location. This is unlike the "upgrade" below which will maintain all your files and settings.
+4. You will be given one last chance to decide if you want to do the installation. Note that an installation will remove any previous instance of <b>Streaming Library Manager</b> at that location. This is unlike the "upgrade" discussed in its own section which will maintain all your files and settings.
 
    ![image](https://github.com/user-attachments/assets/53160f56-0c47-4b07-be7b-dfc9bd4cfd03)
 
