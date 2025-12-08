@@ -1,5 +1,5 @@
-Lastly, there is the ```About``` area to see the latest version information, credits, and other information.
+The ```About``` area contains latest version information, credits, and other information.
 
-![image](https://github.com/user-attachments/assets/4214ae67-76de-41d2-b63d-64d8d2eeebdc)
+![image](https://github.com/user-attachments/assets/e1590956-b32a-490f-be9b-cc37d629cf19)
 
 When an upgrade is available, you can check here to see the details.
