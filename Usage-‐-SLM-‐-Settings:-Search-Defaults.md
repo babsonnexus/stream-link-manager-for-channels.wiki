@@ -1,8 +1,15 @@
-Before doing anything, you must set your country correctly (if it was not found or set incorrectly during initialization). This determines which streaming services are available to you. This setting, along with all one related to search defaults, can be found on the `Add Programs` page:
+Before doing anything with **Stream Link/File Manager**, you must set your country correctly (if it was not found or set incorrectly during initialization). This determines which streaming services are available to you. This setting, along with all ones related to search defaults, can be found on the `Manage Programs` page:
 
-![image](https://github.com/user-attachments/assets/064574fb-a374-4cd9-85bb-a28ddce880b0)
+![image](https://github.com/user-attachments/assets/c2f5afb5-1eaa-497c-b226-0e24951427b9)
 
-Click ```Save Default``` after you have selected your country, preferred language, default number of programs to come up when you search, which providers you want to check for new and updated programs, and if you want to hide previously bookmarked programs from search. Please be advised that only certain country/language combinations are valid. A non-exhaustive list is available [here](https://apis.justwatch.com/docs/api/#locales).
+Click `Save Default` after you have selected your country and preferred language, along with various other options such as:
+
+* Minimum Video Length (Seconds)
+* Number of results (per type) you want to show up when you search
+* Which providers you want to check for new and updated programs
+* If you want to hide previously bookmarked programs from search
+
+Please be advised that only certain country/language combinations are valid. A non-exhaustive list is available [here](https://apis.justwatch.com/docs/api/#locales).
 
 After selecting a country and saving, the list of available streaming services is updated. As an example, note for instance the difference between a US and GB list:
 
