@@ -10,7 +10,11 @@ Name of the Episode - S01E01.strmlnk
 The Name of the Show (2026) - Name of the Episode - S01E01.strmlnk
 ```
 
-Further, per individual episode, users have the ability to put a prefix on the generated file. As an example, you may want to designate that this is a subtitled episode and that dubbed episodes might become available in the future. For this, a prefix of `(SUB)` will result in a file name of:
+Further, per individual episode, users have the ability to put a prefix on the generated file.
+
+![](https://github.com/user-attachments/assets/8a10a7b3-2103-45ba-a2f3-2faa6e82eaf3)
+
+As an example, you may want to designate that this is a subtitled episode and that dubbed episodes might become available in the future. For this, a prefix of `(SUB)` will result in a file name of:
 
 ```
 (SUB) S01E01.strmlnk
