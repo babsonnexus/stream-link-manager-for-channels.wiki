@@ -6,6 +6,6 @@ By default, there are already grouping for "All Providers", "Active Providers", 
 
 ![image](https://github.com/user-attachments/assets/c6251d59-39c1-4bc3-8723-cd7de0bf8980)
 
-With this assignment, you can use these Provider Groups as one of the selections when searching `New & Updated On My Providers`:
+With this assignment, you can use these Provider Groups as one of the selections when searching `New & Updated` or when creating a **Feed Rule**:
 
-![image](https://github.com/user-attachments/assets/73adb305-e5f9-45b0-8b22-442a4db9fe1d)
+![image](https://github.com/user-attachments/assets/9a65febf-9a33-4bfe-b19b-b60f97986bb0)
