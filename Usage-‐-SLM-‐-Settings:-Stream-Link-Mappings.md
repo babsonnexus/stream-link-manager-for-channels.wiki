@@ -2,7 +2,7 @@ SLM uses JustWatch as the source for the final generated Stream Links. While a p
 
 ![image](https://github.com/user-attachments/assets/78ff1c44-11a6-4023-be21-de7b798cdb22)
 
-Out-of-the-box, several are included that are all functional as well as informative:
+Out-of-the-box, several are immediately available that are all functional as well as informative. A non-exhausted list includes:
 
 * Changing ```hulu.com/watch``` to ```disneyplus.com/play``` allows Hulu content to play within in the Disney+ app. This is off by default, but can be activated by clicking the checkbox and saving. It should be noted that not all Hulu content is available within Disney+. To work around this, ```Stream Link Overrides``` may be used as discussed below.
   
@@ -29,13 +29,13 @@ This results in the following for a Movie and TV Show:
 
 * Example Movie started as `https://www.peacocktv.com/watch/asset/movies/reality-bites-a-hannah-swensen-mystery/b6347be0-cbe9-34c5-afef-3307ea382849` and ended as...
 
-![image](https://github.com/user-attachments/assets/b7b999ff-2902-4e83-ab50-d315851829e9)
+   ![image](https://github.com/user-attachments/assets/b7b999ff-2902-4e83-ab50-d315851829e9)
 
 * Example TV Show episode started as `https://www.peacocktv.com/watch/asset/tv/pride-and-prejudice/6377756605557637112/seasons/1/episodes/--episode-1/e2c7c82f-1f4e-3916-a6af-b1983bef8bcd` and ended as...
 
-![image](https://github.com/user-attachments/assets/ea42f9c6-6f0b-4ec3-927b-5c5bb5ae0955)
+   ![image](https://github.com/user-attachments/assets/ea42f9c6-6f0b-4ec3-927b-5c5bb5ae0955)
 
-If for some reason an application has not been set up to accept deep links or was built incorrectly so it has improper behavior, you could also make the mapping just open up the app directly. For Android/Google TV, you can use the `intent://` command to open up an application. For example, Kanopy (`kanopy.com`) would be `intent://com.kanopy.tvapp` and Hoopla (`hoopladigital.com`) would be `intent://com.hoopladigital.android`.
+If for some reason an application has not been set up to accept deep links or was built incorrectly so it has improper behavior, you could also make the mapping just open up the app directly. For Android/Google TV (depending upon Android version and setup of the media client app), you can use the `intent://` command to open up an application. For example, Kanopy (`kanopy.com`) would be `intent://com.kanopy.tvapp` and Hoopla (`hoopladigital.com`) would be `intent://com.hoopladigital.android`.
 
 ![image](https://github.com/user-attachments/assets/fe5036ef-ea59-4c44-9c2f-1fb0863e2cfb)
 
