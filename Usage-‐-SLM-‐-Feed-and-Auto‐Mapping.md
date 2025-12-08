@@ -110,4 +110,4 @@ This will result in whatever has been catalogued in the feed being made availabl
 
 ![](https://github.com/user-attachments/assets/67abebc9-3d32-4018-b9cd-982f00607c37)
 
-As an added benefit, it does not matter how long you go between reviewing the feed; the items will remain on there indefinitely until you either bookmark or hide them.
+As an added benefit, it does not matter how long you go between reviewing the feed; the items will remain on there indefinitely until you either bookmark or hide them. This includes doing these actions through any other search method.
