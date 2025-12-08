@@ -30,15 +30,19 @@ Depending upon the size of your library (both Channels and SLM), this may take s
 
 Of course, you are free to add, delete, or modify these to your heart's content. You can even run the import again if you add another label and/or assignment in Channels and SLM will only pick up the difference.
 
-Now, when you add [search](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Searching-for-Movies-and-Shows) or [manual](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Adding-Manual-Movies,-Shows,-and-Videos) content, or [modify](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs) it after the fact, you will see a button for `Labels` with the program setting.
+Now, when you [search](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Searching-for-Movies-and-Shows), [add manual](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Adding-Manual-Movies,-Shows,-and-Videos), or [modify](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs) content after the fact, you will see a places for assigning labels.
 
-![image](https://github.com/user-attachments/assets/00d6e021-43dc-4ed9-814f-f39859157d41)
+![image](https://github.com/user-attachments/assets/f37c1b10-7f26-4a18-841b-1d4549b776e5)
 
-Clicking this will reveal a panel with all of those labels (assuming there are some).
+![image](https://github.com/user-attachments/assets/e4decfd8-8def-4191-bdfa-ea447080feff)
 
-![image](https://github.com/user-attachments/assets/fc3b939e-cf8e-46ab-a8d9-3be68a29e94c)
+At these junctures, you can check off which ones, if any, you want, always free to adjust later. You can even add one on the fly while modifying a program:
 
-At this juncture, you can check off which ones, if any, you want, always free to adjust later. When you save the program as normal, the labels assignments are also recorded.
+![image](https://github.com/user-attachments/assets/9487ade5-0f76-474a-833a-bd58e304d48b)
+
+When you save the program as normal, the labels assignments are also recorded, so long as the action is set to save them, too.
+
+![image](https://github.com/user-attachments/assets/fae8e9e9-d6e1-49fe-8c84-82e8ac4247e0)
 
 Back in `Manage Providers`, you can also update the name of the label and that will propagate everywhere without affecting the assignments. In other words, if you "misspeel" a label, you can fix it later to "misspell" and all the Movies, TV Shows, and Video Groups that have those labels checked off will automatically be updated. In the logs you might see something like this:
 
@@ -67,8 +71,8 @@ At any time you can also review the label assignments en masse (including seeing
 
 ![image](https://github.com/user-attachments/assets/c997f21e-561f-4363-801c-e9be6da694e0)
 
-Finally, in order to actually get SLM to assign labels in Channels, the option must be turned on in the `Settings` area.
+Finally, in order to actually get SLM to assign labels in Channels, the option must be turned on in the `Settings` area under `Add-Ons`.
 
-![image](https://github.com/user-attachments/assets/fe2183ec-d9f9-458c-a244-1009e2a1f00a)
+![image](https://github.com/user-attachments/assets/023acc2f-0f7e-4c7e-9afa-a50877549383)
 
 As warned in the description, only turn this on if you want to have SLM manage labels for Stream Link/File programs. Once this is done and `Run Updates in Channels` is run (either manually or through automation), SLM will remove any label in Channels DVR that is not assigned within it, so long as there is at least one generated Stream Link/File in there for that program.
