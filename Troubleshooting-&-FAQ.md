@@ -65,19 +65,19 @@ SLM is completely dependent upon Movie and Show data from the JustWatch website,
 ### [SLM] I'm able to bookmark a Movie or Show and I know it's on a streaming service I've selected, but a Stream Link still won't generate
 Go to the JustWatch website and search for it on there. A Movie or Show might be available, but still be missing links to the appropriate streaming service. If it is brand new, it might also take a day or two until they update their data, which is what SLM uses. Should the links be missing on JustWatch, submit a request by filling out [this form](https://support.justwatch.com/hc/en-us/requests/new) or sending an e-mail to feedback@justwatch.com. If you can confirm JustWatch has a working link on there and it still won't show up in this program, please submit an issue request with as much detail as possible. There may be an edge case for how that particular Movie or Show is stored on JustWatch that this software has not accounted for.
 
-### [SLM] I generated my Stream Links when I bookmarked my Movie/Show, but it didn't show up in Channels
-Generating the Stream Link(s) is not enough; you need to update personal media from within Channels so that it appears inside that interface. There are several ways to deal with this. First and foremost, within this software, under ```Automation``` in MTM, is a button that will do all the necessary steps:
+### [SLM] I generated my Stream Links when I bookmarked my Movie/Show, but it didn't show up in my Media Player (i.e., Channels DVR, Infuse, etc...)
+Generating the Stream Link(s) is not enough; you need to update personal media from within those tools so that it appears inside that interface. There are several ways to deal with this, depending upon your engine and Edition. For instance, if you are a Channels DVR user, within this software, under `Automation` in MTM, is a button that will do all the necessary steps:
 
 ![image](https://github.com/user-attachments/assets/7163353d-9e95-42b9-9bf3-2c942f2aa490)
 
-However, it is worth noting that there is a setting in Channels for how often it scans for personal media:
+However, it is worth noting that there is a setting in Channels DVR for how often it scans for personal media:
 
 ![image](https://github.com/user-attachments/assets/f68c4f56-c124-4f6b-bf5c-99dce7c38d1f)
 
-As such, you could just wait for that to run if you have it set for a particular interval.
+As such, you could just wait for that to run if you have it set for a particular interval. This is also true for other programs such as Infuse.
 
-### [SLM] A Stream Link generated and the Movie or Show is available in Channels, but when I click to launch it, I get an error. It works in the web, though. | The Stream Link works on one platform like iPad OS but does not work in another like tvOS.
-There are two main potential situations. The most likely one is that the Streaming Service's app itself is written incorrectly and cannot accept "deep links". Without this, options are limited. First, you can request the app developers to update their program, but it is highly unlikely they will do so in a timely manner. In a similar vein, they may have programmed it to accept "deep links", but only in a certain way. If there is a systematic method to do a replacement in the generated link, then it could be added to SLM in the **[Stream Link Mappings](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Stream-Link-Mappings)** setting. For instance, JustWatch provides a link for Amazon content like ```watch.amazon.com/detail?gti=``` and, by default, this program replaces it with ```www.amazon.com/gp/video/detail/```. If this is the case, please add a new mapping. Among these mappings, you could even launch the application directly, such as using the `intent://` command on Android/Google TV. Should this be your situation, please let the community know about your mapping and, if it is useful for many people, it will be added to the default list that comes with a new installation.
+### [SLM] A Stream Link generated and the Movie or Show is available in my media player client, but when I click to launch it, I get an error. It works in the web, though. | The Stream Link works on one platform like iPad OS but does not work in another like tvOS.
+There are two main potential situations. The most likely one is that the Streaming Service's app itself is written incorrectly and cannot accept "deep links". Without this, options are limited. First, you can request the app developers to update their program, but it is highly unlikely they will do so in a timely manner. In a similar vein, they may have programmed it to accept "deep links", but only in a certain way. If there is a systematic method to do a replacement in the generated link, then it could be added to SLM in the **[Stream Link Mappings](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Stream-Link-Mappings)** setting. For example, JustWatch provides a link for Amazon content like ```watch.amazon.com/detail?gti=``` and, by default, this program replaces it with ```www.amazon.com/gp/video/detail/```. If this is the case, please add a new mapping. Among these mappings, you could even launch the application directly, such as using the `intent://` command on Android/Google TV (depending upon Android version and the client media player app). Should this be your situation, please let the community know about your mapping and, if it is useful for many people, it will be added to the default list that comes with a new installation.
 
 There is also the possibility that the link cleaning and replacement process that this program is doing is overzealous. Please also put in a request for those situations and examples of working Stream Links.
 
@@ -86,8 +86,8 @@ There are two components that relate to this. First is the quality of the links 
 
 The second situation is that even though JustWatch provides links to more generic areas, there may be systematic ways to correct them. As an example, JustWatch provides a link to a movie on Netflix that looks like this: ```http://www.netflix.com/title/81078554```. However, if you replace ```title``` with ```watch```, it will play automatically. This being a “systematic way” to do a replace, it was included in the ```Stream Link Mappings``` settings as highlighted above. If you have more examples that could be accomplished this way, please let the community know. If they are deemed beneficial for other users, they will be added to the default list that comes with a new installation.
 
-### [PLM] Is Playlist Manager a complete replacement for all my sources in Channels?
-There is no "right way" to approach this; PLM is a tool to use as you please, with thousands of possibilities on what you might want to do. While one user might desire to have PLM playlists be the only sources in Channels, others will not choose to go down that path. For instance, there is no great replacement for how Channels handles TVE (unless you have Frndly or use ADBTuner or CC4C for every station), so a user who wants those stations would have to keep that as a source no matter what, just at a lower priority so it is not used by default.
+### [PLM] Is Playlist Manager a complete replacement for all my linear sources?
+There is no "right way" to approach this; PLM is a tool to use as you please, with thousands of possibilities on what you might want to do. While one user might desire to have PLM playlists be the only sources in something like Channels DVR, others will not choose to go down that path. For instance, there is no great replacement for how Channels DVR handles TVE (unless you have Frndly or use ADBTuner or CC4C for every station), so a user who wants those stations would have to keep that as a source no matter what, just at a lower priority so it is not used by default. Or they will have to set up a separate instance of Channels DVR just to serve as the source for those stations.
 
 In the end, it's totally up to the end user how far they want to take this. Give it a try, play around, and see what happens. There's no danger in just starting PLM up!
 
@@ -113,15 +113,15 @@ First, make sure your link is `http` instead of `https` as that latter may not b
 
 Also, you can test these in the `Channels URL` section of `Settings`, making sure you get a positive response. Just be sure not to save!
 
-### [PLM] I set custom logos and they show up in the web, but they don't appear in the Channels app
+### [PLM] I set custom logos and they show up in the web, but they don't appear in the my client app like Channels DVR
 If you see a situation like this...
 
 ![Missing Station Logos](https://github.com/user-attachments/assets/b632a80d-2c33-4707-b19e-e71f2e078694)
 
-... the most likely culprit is the file type for the images. The Channels DVR apps require images to be either `.png` or `.jpg`, unlike the web which can accept about anything.
+... the most likely culprit is the file type for the images. For instance, the Channels DVR app require images to be either `.png` or `.jpg`, unlike the web which can accept about anything.
 
 ### [MTM] I set the scheduler for a certain time and it is running hours earlier/later. | The time showing in the logs is wrong.
-Follow the directions related to "TIMEZONE" in the installation steps above.
+Follow the directions related to "TIMEZONE" in the installation steps.
 
 ### [MTM] I never see anything in the "Live Process Log (While Running)" block
 This block is just an indicator to let you know nothing is stuck and that things are still running in the background. For actions that last less than a couple of seconds, not enough time will pass to begin to fill it in. For anything longer, you will see information fill up to the top, but it will all clear out when the process finishes running. However, there are some issues with certain browsers like Safari where it seems incapable of displaying what is happening. Rest assured that although the background process is running as expected, you can always verify in the logs if desired.
