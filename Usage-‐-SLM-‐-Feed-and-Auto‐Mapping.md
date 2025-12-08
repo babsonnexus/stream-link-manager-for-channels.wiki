@@ -54,7 +54,7 @@ _NOTE: Feed Maps are completely optional and do not need to be created if not de
 
    ![](https://github.com/user-attachments/assets/1d7bc242-238f-4e64-b9d8-46a214d1d9ec)
 
-* **THEN check IF field**: These are comparative checks. Here, you are going to check the value of the field in the prior items against the entered value in the next item. Again, these must be logical. If you select "Greater than...", then the field value and test value must be numbers. Should you enter something illogical, it will either be rejected or ignored, depending upon the situation. Also of note, comparison options also allow for simple and complex text searches through "Contains..." statements, as well as [REGEX patterns](https://www.regular-expressions.info/quickstart.html).
+* **THEN check IF field**: These are comparative validations. Here, you are going to compare the value of the field in the prior items against the entered value in the next item. Again, these must be logical. If you select "Greater than...", then the field value and test value must be numbers. Should you enter something illogical, it will either be rejected or ignored, depending upon the situation. Also of note, comparison options also allow for simple and complex text searches through "Contains..." statements, as well as [REGEX patterns](https://www.regular-expressions.info/quickstart.html).
 
    ![](https://github.com/user-attachments/assets/9dc1dec7-1bc3-4f83-8beb-1ab22bfd78e7)
 
