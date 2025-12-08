@@ -2,7 +2,7 @@ There are a lot of fantastic methods for integrating [custom linear stations](ht
 
 Enter **Playlist Manager**!
 
-![image](https://github.com/user-attachments/assets/1d1b0189-ec17-4ba8-8232-62b448b5b734)
+![image](https://github.com/user-attachments/assets/c50b3446-e924-41e0-9732-40f6e1c53d7a)
 
 From a high-level perspective, PLM works on the same premise as SLM. The idea is that there is some piece of content that can come from multiple sources that you have legal access to and it will "assign" which one to use based upon a priority that you set. With SLM, it takes a movie or an episode of a TV show and parses through all the streaming services you have set, sees if it is there, and assigns the appropriate Stream Link. Similarly, with PLM, it takes a "parent" station that you define and parses through all the playlists that you have set, sees if there is a matching "child" station, and assigns the appropriate info to m3u and EPG files that can be integrated into Channels DVR or any other similar tool. Still, this is just the beginning of its capabilities!
 
