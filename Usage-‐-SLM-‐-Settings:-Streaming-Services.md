@@ -8,4 +8,6 @@ Remember to click ```Save``` when complete.
 
 ![image](https://github.com/user-attachments/assets/f47f4621-9139-4dc0-9ef8-64a6f082a5a7)
 
-Be sure to keep this up-to-date as you subscribe, unsubscribe, and change preferences. This list is what determines which Stream Links you will get.
+Additional details about this list and how it functions is available on the **[Troubleshooting & FAQ](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Troubleshooting-&-FAQ#slm-what-is-the-difference-between-streaming-services-with-similar-names-ie-apple-tv-vs-apple-tv-plus-or-amazon-video-vs-amazon-prime-video-should-i-select-both-or-is-it-redundant)** page.
+
+Be sure to keep this up-to-date as you subscribe, unsubscribe, and change preferences. This list is what determines which Stream Links you will get. Further, there are even [more granular controls you can take over these subscribed streaming services](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Subscribed-Streaming-Services-Settings).
