@@ -40,41 +40,39 @@ Thus the feed will consist of built-in functionality mixed with user controlled 
 
 ### Feed Maps
 
-The first area under `Show/Hide` is called `Maps`:
+The second area under `Show/Hide` is called `Maps`:
 
 ![](https://github.com/user-attachments/assets/f91d0082-b961-475c-8510-3d67127af631)
 
 These maps are meant to be used as automatic bookmarking/hiding option based upon the entered criteria, much as a user would normally do themselves through regular [basic selections](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Basic-Selections). As with the `Rules` above, there is `Active` switch and name/description to fill in. After that, though, it becomes and IF/THEN situation.
 
-* **IF 'Source(s)' is/are**:
+* **IF 'Source(s)' is/are**: This is very similar to "Provider" except that it excludes individual streaming services and user-defined groups. However, it is possible to select a specific Video Channel.
 
    ![](https://github.com/user-attachments/assets/bce87fe6-2dc6-40f7-96a3-0111b442d469)
 
-* **AND field is**:
+* **AND field is**: This is a selection of the fields you would see in normal search results. The various types (Movies & TV Shows versus Videos) have different uses for these fields and thus change what you might be looking for. For instance `Core Info` contains the numeric `Release Year` of a Movie or TV Show, while a Video has the Video Channel name. This is very important in `THIS value` below for making logical inputs.
 
    ![](https://github.com/user-attachments/assets/1d7bc242-238f-4e64-b9d8-46a214d1d9ec)
 
-* **THEN check IF field**:
+* **THEN check IF field**: These are comparative checks. Here, you are going to check the value of the field in the prior items against the entered value in the next item. Again, these must be logical. If you select "Greater than...", then the field value and test value must be numbers. Comparison options also allow for simple and complex text searches through "Contains..." statements, as well as [REGEX pattern](https://www.regular-expressions.info/quickstart.html).
 
    ![](https://github.com/user-attachments/assets/9dc1dec7-1bc3-4f83-8beb-1ab22bfd78e7)
 
-* **THIS value**:
+* **THIS value**: The value to compare against.
 
+As an example, let's say we set this to look at a specific Video Channel and test if the "Other Info" [which is "Video Duration (Seconds)" for a video] is greater than or equal to 7200. Since 7200 seconds is two hours, this indicates for this particular video channel that it was a live stream. As such, the map will then need an action to take. Those actions consists of:
 
+* **IF TRUE, THEN set 'Status' to**: This is the watched/unwatched status for that specific video. It can be set to either, although hiding a video will make it "watched" no matter what.
 
-
-* **IF TRUE, THEN set 'Status' to**:
-
-
-
-* **AND set 'Movie / TV Show Label(s)' to**:
+* **AND set 'Movie / TV Show Label(s)' to**: If it is a Movie or TV Show, labels can be assigned automatically. If this is set on for a Video that matches the criteria, it will be ignored.
 
    ![](https://github.com/user-attachments/assets/6ada4d51-7e46-419e-b0b3-d11ba6fbd56e)
 
-* **AND do this 'Bookmark Action'**:
+* **AND do this 'Bookmark Action'**: Here is the crux of the actions. If it is a Movie or TV Show, the items can be bookmarked, have metadata imported, and/or have Stream Link(s) generated. Similarly, a Video can be added to an existing Video Group and also potentially have its Stream File generated. It should be noted that new Video Groups cannot be created through this method. Still, with any source, the option to "Hide" remains available, which can be a powerful way to not need to bother with many programs.
 
    ![](https://github.com/user-attachments/assets/b1c80818-98ec-4669-9c7a-930752a7b79f)
 
+Continuing the example from above, that is exactly what was entered. The user did not want the long live streams as opposed to the regular videos, so the "Hide" selection was made.
 
 ### Adding and Modifying
 
