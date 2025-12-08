@@ -1,10 +1,10 @@
-Users have the ability to "subscribe" to **Video Channels** and see videos from these as part of their feed in `New & Updated On My Providers`. At this time, bookmarking is limited to YouTube, but other providers like Twitch will be added in the future. While it is possible to manually add these **Video Channels** on the `Manage Providers` page, it is generally recommend to use the search functionality on the `Add Programs` page to more easily find and subscribe to them.
+Users have the ability to "subscribe" to **Video Channels** and see videos from these as part of their feed or in `New & Updated`. At this time, bookmarking is limited to YouTube, but other providers like Twitch will be added in the future. While it is possible to manually add these **Video Channels** on the `Manage Providers` page, it is generally recommend to use the search functionality on the `Manage Programs` page to more easily find and subscribe to them.
 
-<img src="https://github.com/user-attachments/assets/ba8ef0f8-d0f6-4206-b38e-9267da9bfed3"><br>
+![](https://github.com/user-attachments/assets/d853af95-6a8d-41bc-ab59-744723714a7e)
 
 This makes the whole process just the click of a button! Complete details can be found [here](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Videos-and-Channels).
 
-<img src="https://github.com/user-attachments/assets/92c85de4-d5bd-4097-875d-4a3f7244c674"><br>
+![](https://github.com/user-attachments/assets/ffcfa669-0251-4339-bc05-41b2d969bb6b)
 
 However, no matter how the **Video Channel** is added, it can always be modified or removed in the `Subscribed Video Channels` area.
 
