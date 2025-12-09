@@ -108,6 +108,6 @@ In this example, the feed is updated on an hourly basis at four past the hour. H
 
 This will result in whatever has been catalogued in the feed being made available in the same menu as with any of the other search methods.
 
-![](https://github.com/user-attachments/assets/67abebc9-3d32-4018-b9cd-982f00607c37)
+![](https://github.com/user-attachments/assets/3d4bc109-53f0-4ac4-9bbe-5bf7f664ff0a)
 
 As an added benefit, it does not matter how long you go between reviewing the feed; the items will remain on there indefinitely until you either bookmark or hide them. This includes doing these actions through any other search method.
