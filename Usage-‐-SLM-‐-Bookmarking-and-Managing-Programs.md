@@ -25,3 +25,7 @@ In this area are a plethora of capabilities that are each discussed on their own
    * **[Examine Programs](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Examine-Programs)**
    * **[Edit Programs](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs)**
    * **[Manage Videos](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Manage-Videos)**
+
+Do note that none of these functions can be executed while an SLM process like `End-to-End` or `New & Recent Releases` is underway. Instead, you'll be greeted with a message similar to this:
+
+![](https://github.com/user-attachments/assets/0d7d8e88-aa15-42b6-9529-9822c3033a21)
