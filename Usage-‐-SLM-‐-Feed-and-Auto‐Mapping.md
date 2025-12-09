@@ -102,7 +102,14 @@ Doing so will kick off the process and then display the results of the feed. How
 
 ![](https://github.com/user-attachments/assets/acdd15e2-2d3e-4f6f-87dc-0971dba2e7a2)
 
-In this example, the feed is updated on an hourly basis at four past the hour. However, if another SLM process (such as `End-to-End` or `New & Recent Releases`) is underway, then it will not run and there will be a note in the logs. So long as it is able to, the process will continue to add items to the feed. As such, instead of manually kicking it off and waiting for the results, you can just click `View Feed`.
+In this example, the feed is updated on an hourly basis at four past the hour. However, if another SLM process (such as `End-to-End` or `New & Recent Releases`) is underway, then it will not run and there will be a note in the logs. Otherwise, although it is not required, you can check the logs to see the actions of the process. Doing so will reveal something like this (if using Maps):
+
+```
+2025-12-09 16:05:01.520683:  INFO: Bookmarked 'Using Forbidden Movesets On Pokemon Showdown (Channel: temp6t) | VIDEO' using Feed Map 'Hide - temp6y Live Streams'.
+2025-12-09 16:05:02.013492:  INFO: After selections/imports, 0 item(s) bookmarked, 1 item(s) hidden, and 0 item(s) skipped due to already being previously bookmarked.
+```
+
+So long as it is able to, the process will continue to add items to the feed. As such, instead of manually kicking it off and waiting for the results, you can just click `View Feed`.
 
 ![](https://github.com/user-attachments/assets/7c83de8c-8208-4c18-aeb3-5ee988ebe330)
 
