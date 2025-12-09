@@ -1,15 +1,13 @@
-Users of Channels DVR have the opportunity to adjust certain fields when adding or modifying a Movie, TV Show, or Video Group, although the selections vary by the type.
+There are certain overrides at the program level that can either be input or imported, although the selections vary by the type. Users of the "for Channels DVR" Edition in particular have the opportunity have these values sync'd into Channels DVR during regular refresh processes. For other Editions, this remains more information for the time being.
 
 #### Movie
-<img src="https://github.com/user-attachments/assets/960303a7-7875-4237-a7d8-dda071c2ce4b">
+![](https://github.com/user-attachments/assets/a28b007d-1d87-4e8c-8415-74e57a156d7a)
 
 #### TV Show
-<img src="https://github.com/user-attachments/assets/23ed099b-3402-4716-8073-700f8bcab8f6">
+![](https://github.com/user-attachments/assets/5321257c-2ed4-431d-aa16-6e9b789dae2e)
 
 #### Video Group
-<img src="https://github.com/user-attachments/assets/09b4352a-1001-4269-8fa3-40efbec900a8">
-
-####
+![](https://github.com/user-attachments/assets/cbf92909-d06c-4bff-ab3c-5eea832dc44e)
 
 Of note, these override fields include:
 
@@ -19,19 +17,19 @@ Of note, these override fields include:
 
 * **Image Type** and **Image (Manual):** The picture used to represent the program, either based upon the list of available episodes/videos or a direct link to an image provided by the user.
 
-   <img src="https://github.com/user-attachments/assets/b7842d87-b833-441d-9d2a-91b9843a3914">
+   <img width="242" height="324" alt="image" src="https://github.com/user-attachments/assets/7dbc5a8d-c364-4c8d-97c6-2a6792e1879b" />
 
 * **Sort and Sort Order:** For videos, in what order should they appear and be listed.
 
-   <img src="https://github.com/user-attachments/assets/feaf353f-b2b9-47bd-b308-0f3dfedf9aae">
+   <img width="218" height="341" alt="image" src="https://github.com/user-attachments/assets/c0fcf999-de83-49da-a595-fd7618c8d6c0" />
 
-   This includes being able to set the order manually.
+   This includes being able to set the order manually, which appears in its own block.
 
-   <img src="https://github.com/user-attachments/assets/81557e9a-e8fd-4e28-8dac-0086a1a9d62e">
+   <img width="1275" height="190" alt="image" src="https://github.com/user-attachments/assets/f67a5f41-3282-4b4c-a8a1-3895f05b6553" />
 
    The name of the videos shown are dependent upon if the user has added a `Video Title` override or not.
 
-   <img src="https://github.com/user-attachments/assets/49d040f8-b760-49d9-a283-c230c83e10f6">
+   <img width="449" height="78" alt="image" src="https://github.com/user-attachments/assets/92c72e1a-4937-419b-9430-73c91783156b" />
 
 Altering individual components like the aforementioned video title or TV Shows episodes, as well as affecting items like `Summary` and `Image` for a Movie, is discussed [elsewhere](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Advanced-Selections-and-Overrides).
 
