@@ -1,3 +1,7 @@
+---
+### THIS PAGE IS UNDER EDIT
+---
+
 Even if a Movie, Show, or Video is added through search or manual selection, that does not mean they are set in stone. You can use the ```Modify Programs``` area to make any update as desired.
 
 ![image](https://github.com/user-attachments/assets/1ddf45ad-b219-4e65-8d66-35592bd23ade)
@@ -36,3 +40,19 @@ Programs that were previously hidden are not show in the list by default. Howeve
 ![image](https://github.com/user-attachments/assets/9f1baf57-3da4-4954-960a-c9afd313780e)
 
 At this point, you can edit them and make them not hidden by changing their ```Bookmark Status``` to "None".
+
+---
+
+<img width="723" height="58" alt="image" src="https://github.com/user-attachments/assets/bc624aba-b47f-4182-8d87-6056b19b0cff" />
+
+You can also cancel out anything you have done at anytime by just backing out without an executions.
+
+<img width="365" height="65" alt="image" src="https://github.com/user-attachments/assets/cce3c02a-1fb5-48b0-a205-688870e32c0b" />
+
+At the program level, these actions do vary by type, but might consist of something like this:
+
+<img width="225" height="296" alt="image" src="https://github.com/user-attachments/assets/be1d1575-1634-453c-a355-62809b8638d4" />
+
+Thus, if you make a change at the program level, you must choose to `Save`. If you want to delete the program in its entirety, you would select `Delete`. Similarly, if you wanted to generate Stream Links/Files on the fly, you can do so with that selection and it will run that for every child detail item. In the same vein, those lines have their own actions, again slightly different by object type.
+
+<img width="501" height="358" alt="image" src="https://github.com/user-attachments/assets/c65a06e6-0ae0-4dd9-90bd-7a5f36db6558" />
