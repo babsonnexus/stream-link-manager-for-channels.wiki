@@ -46,10 +46,14 @@ Unlike with manual additions, all of the appropriate metadata is already importe
 
 ![image](https://github.com/user-attachments/assets/ff39b8b9-fd12-451d-a96a-46514888c3cf)
 
-Here, you can choose to `Sync Online Playlist` so that as new videos are added, they are also imported into SLM during the `Check for New Episodes` subprocess. For instance, here is a Playlist for a Video Channel that does live streams but does not post those in their feed:
+Here, you can choose to `Sync Online Playlist` so that as new videos are added, they are also imported into SLM during the `Check for New Episodes` subprocess. For example, here is a Playlist for a Video Channel that does live streams but does not post those in their feed:
 
 ![image](https://github.com/user-attachments/assets/98f2acac-483d-4180-bcf9-fdd5e4735e5c)
 
 Instead, they add the latest stream to the top of the list. When that happens and the appropriate sync runs, it automatically appears:
 
-[IMAGE COMING SOON]
+![](https://github.com/user-attachments/assets/62e34d11-4cd8-403f-a171-1c88b24ccea0)
+
+This is also captured by **Streaming Library Manager** in the logs and notifications:
+
+![](https://github.com/user-attachments/assets/234a7b92-9197-4d0e-88c6-983821f422d8)
