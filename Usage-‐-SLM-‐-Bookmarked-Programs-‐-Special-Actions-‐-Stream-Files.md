@@ -1,5 +1,5 @@
-You might have a link to the media directly and, thus, would want to create a "Stream File" instead of "Stream Link". In this case, you would select ```Make STRM```.
+You might have a link to a piece media directly and, thus, would want to create a "Stream File" instead of a default "Stream Link", the latter of which would launch an app and go to that content. In this case, you would select the `Special Action` of `Make STRM`.
 
-![image](https://github.com/user-attachments/assets/4feb7340-453b-44de-b8c6-b5c2b1b29580)
+![image](https://github.com/user-attachments/assets/e4271c5d-5037-4b73-96e5-af86f124bdf2)
 
-It is important to note that with **Stream Files**, the client being used to play the video must have access to the address it is pointed at.
+In order for a Stream File to be created, you must also fill in the `Stream Link/File Override` (`Video Link` for Videos), which is the direct link to the content. In the example shown above, the public domain Movie `Suddenly (1954)` is available on `archive.org` at the address `https://archive.org/download/suddenly/suddenly.mp4`. Putting this link in the appropriate field and setting the `Special Action` makes it so that Movie is available as a Stream File and can be watched natively in the client player. It is important to note that with Stream Files, the client being used to play the video must have access to the address it is pointed at.
