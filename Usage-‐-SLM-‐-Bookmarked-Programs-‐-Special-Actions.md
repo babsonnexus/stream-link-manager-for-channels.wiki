@@ -1,10 +1,9 @@
-When bookmarking or modifying a bookmark, there is a selection called ```Special Action``` that can also be propagated down to the individual episodes from the entire show or per season perspective:
+The field `Special Action` seen in the details of Movies, TV Show Episodes, and Videos is used to make specific changes to potentially generated Stream Links/Files. For instance, if your Movie or Show is available on multiple Streaming Services but you prefer it to be from one with a lower priority, you can make that assignment.
 
-![image](https://github.com/user-attachments/assets/db039128-8fd1-4a2c-aa3b-1d7c8d8cb4c8)
+![image](https://github.com/user-attachments/assets/48ea98ea-93d3-4ab6-8f85-4e89e903efa2)
 
-In most cases, users will leave this as ```None```, but there are situations when it will necessary to take advantage of these functions. For instance, if your Movie or Show is available on multiple Streaming Services but you prefer it to be on one with a lower priority, you can make that assignment.
+The options that are available are different by type, but there are overall commonalities. In most cases, users will leave it as `None`, which means that a Stream Link will try to be generated [by the normal methods](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Basic-Selections#generating-stream-linksfiles). However, aside from the scenario described above, there are situations when it is necessary to take advantage of these functions. These additional `Special Actions` are discussed in their own pages:
 
-Additional Special Actions are discussed in their own subpages, including:
+* **[Make STRM](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-Stream-Files)**: Stream Files (`.strm`) link directly to a video file and can be watched natively in a client player. This is in contrast to the default Stream Links (`.strmlnk`) that launch a separate app and load the content there.
 
-* **[Stream Files](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-Stream-Files)**
-* **[SLM Streams](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams)**
+* **[Make SLM Stream](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams)**: SLM Streams are a type of Stream File that works internally inside **Streaming Library Manager**. These allow you to use a link to online videos on providers like YouTube, Twitch, and other similar hosts and be able to watch them natively in a client player. Some setting changes are required to get this to work properly.
