@@ -8,7 +8,7 @@ Users can search for any Movie, TV Show, or Video and bookmark it. If it cannot 
 
 [![image](https://github.com/user-attachments/assets/0100b998-f9ea-46f8-8baa-59213d398cd3)](https://www.youtube.com/watch?v=5qm_2pU1h1c)
 
-While originally designed for Channels DVR, SLM is compatible with any tool that accepts "Stream Links" and/or "Stream Files". Users who do not have such an option can still use SLM to keep track of their programs and what services they are available on. See the information [here](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Editions) to disable the integration into Channels DVR and/or other media tools and switch to "Solo Edition".
+While originally designed for Channels DVR, SLM is compatible with any tool that accepts "Stream Links" and/or "Stream Files". Users who do not have such an option can still use SLM to keep track of their programs and what services they are available on. See the information [here](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-General-%E2%80%90-Settings:-Editions) on how to disable the integration into Channels DVR and/or other media tools and switch to "Solo Edition".
 
 ### On-Demand: SLM
 * **[Installation & Setup](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Installation-and-Setup)**
