@@ -1,4 +1,6 @@
-There are certain overrides at the program level that can either be input or imported, although the selections vary by the type. Users of the "for Channels DVR" Edition in particular have the opportunity have these values sync'd into Channels DVR during regular refresh processes. For other Editions, this remains more information for the time being.
+There are certain overrides at the program level that can either be input or imported, although the selections vary by the type. Users of the "Channels DVR" Edition in particular have the opportunity have these values sync'd into Channels DVR during regular refresh processes. For other Editions, this remains more information for the time being.
+
+_NOTE: For an overview of the import metadata functions, read about the similar function for the lower level details [here](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Advanced-Selections-and-Overrides). The same concepts apply, just to the program itself._
 
 #### Movie
 ![](https://github.com/user-attachments/assets/a28b007d-1d87-4e8c-8415-74e57a156d7a)
