@@ -2,30 +2,53 @@
 ### THIS PAGE IS UNDER EDIT
 ---
 
-Even if a Movie, Show, or Video is added through search or manual selection, that does not mean they are set in stone. You can use the ```Modify Programs``` area to make any update as desired.
+No matter if a Movie, TV Show, or Video was added through search, import, or manual selection, that does not mean they are set in stone. You can use the `Previously Bookmarked` area to make any update as desired.
 
-![image](https://github.com/user-attachments/assets/1ddf45ad-b219-4e65-8d66-35592bd23ade)
-![image](https://github.com/user-attachments/assets/15d84b9a-6008-47a3-bdcc-e53ffda1a44c)
+![image](https://github.com/user-attachments/assets/9cf2eb33-bd43-407f-86fb-1bc4fc9917ea)
 
-For instance, here is a Show that was created using search, but the search will only link to the subtitled episodes. In order to get dubbed episodes, a number of inputs are needed:
+This is also a good area just to check on the status of generation results.
 
-![image](https://github.com/user-attachments/assets/1e31e68c-fb2c-4d6a-8b28-bba50b6d1c7b)
+![image](https://github.com/user-attachments/assets/761510bb-67eb-404a-abdc-d3566d2d3330)
 
-While you can delete an episode, if it is a searched bookmark and not a manual one, the episode will just get re-added as "unwatched". Aside from deleting episodes, there is also the ability to add additional episodes:
+Note that the `Current Stream Link` field for Movies and TV Show episodes will always be greyed out and unable to be modified (It is not available for Videos because it is irrelevant as you must input a `Video Link` for those). If it is blank, this is an indication that no Stream Link was generated. If you want to change the Stream Link, give it one when none was generated, or input something for a Stream File, that is what the `Stream Link/File Override` field is for. After regenerating Stream Links/Files through any method, you should see something like this:
+
+![](https://github.com/user-attachments/assets/3f94f34d-1dfb-439a-805f-d28932f4650e)
+
+![](https://github.com/user-attachments/assets/36c479cc-3571-4370-85ca-d4af6df8dfdb)
+
+The `Current Stream Link` field having the `skipped_for_override` or `strm_must_use_override` value lets you know a Stream Link/File file was creating using the `Stream Link/Files Override` value that was input.
+
+Aside from these modification, there is much more that can be done here. Potential actions at the program and details level include:
+
+* Generating Stream Links/Files
+* Hiding
+* Deleting
+* Importing Metadata
+* Modifying other fields
+
+At the program level, these actions do vary by type, but might consist of something like this:
+
+![](https://github.com/user-attachments/assets/be1d1575-1634-453c-a355-62809b8638d4)
+
+Thus, if you make a change at the program level, you must choose to `Save`. If you want to delete the program in its entirety, you would select `Delete`. Similarly, if you wanted to generate Stream Links/Files on the fly, you can do so with that selection and it will run that for every child detail item. In the same vein, those lines have their own actions, again slightly different by object type.
+
+![](https://github.com/user-attachments/assets/c65a06e6-0ae0-4dd9-90bd-7a5f36db6558)
+
+As a use case example, here is a TV Show that was created using search, but the natural Stream Link generation will only link to the subtitled episodes. In order to get dubbed episodes, a number of inputs are needed, including a `Stream Link/File Override` and an `Episode Prefix`:
+
+![image](https://github.com/user-attachments/assets/d6b0fa91-94ba-4ea4-8b4e-6f470d7296a7)
+
+---
+
+_ITEMS TO EDIT IN_
+
+While you can delete an episode, if it is a searched bookmark and not a manual one, the episode will just get re-added as "unwatched" unless you `Disable Get New Episodes`.
+
+![image](https://github.com/user-attachments/assets/66533af0-a686-42a2-b132-9b649292d3af)
+
+Aside from deleting episodes, there is also the ability to add additional episodes:
 
 ![image](https://github.com/user-attachments/assets/3797fb27-4249-42db-b099-78e6332a91e4)
-
-This is also a good area just to check on the status of Movies and Shows.
-
-![image](https://github.com/user-attachments/assets/a0d572d4-3fa9-497d-b72b-ec871eb534ed)
-
-Note that the ```Current Stream Link``` field will always be greyed out and unable to be modified. If it is blank, this is an indication that no Stream Link was generated. If you want to change the Stream Link, give it one when none was generated, or input something for a Stream File, that is what the ```Stream Link Override``` field is for. After regenerating Stream Links/Files through any method discussed thus far or below, you should see something like this:
-
-![e172001b269677d537a74807fb36538a7d8be685-1](https://github.com/user-attachments/assets/70fa7901-8163-4565-b7b0-f58581dc7b03)
-
-![image](https://github.com/user-attachments/assets/8fa9c358-e442-4de3-b266-f53dd95fc5ba)
-
-The ```Current Stream Link``` field having the ```skipped_for_override``` or ```strm_must_use_override``` value lets you know a Stream Link/File file was creating using the ```Stream Link Override``` value that was input.
 
 Movies are fairly similar to Shows in the options, including updating the ```Title``` and ```Release Year``` itself if the data is incorrect or not how you want it.
 
@@ -41,18 +64,9 @@ Programs that were previously hidden are not show in the list by default. Howeve
 
 At this point, you can edit them and make them not hidden by changing their ```Bookmark Status``` to "None".
 
----
-
-<img width="723" height="58" alt="image" src="https://github.com/user-attachments/assets/bc624aba-b47f-4182-8d87-6056b19b0cff" />
+![image](https://github.com/user-attachments/assets/bc624aba-b47f-4182-8d87-6056b19b0cff)
 
 You can also cancel out anything you have done at anytime by just backing out without an executions.
 
-<img width="365" height="65" alt="image" src="https://github.com/user-attachments/assets/cce3c02a-1fb5-48b0-a205-688870e32c0b" />
+![image](https://github.com/user-attachments/assets/cce3c02a-1fb5-48b0-a205-688870e32c0b)
 
-At the program level, these actions do vary by type, but might consist of something like this:
-
-<img width="225" height="296" alt="image" src="https://github.com/user-attachments/assets/be1d1575-1634-453c-a355-62809b8638d4" />
-
-Thus, if you make a change at the program level, you must choose to `Save`. If you want to delete the program in its entirety, you would select `Delete`. Similarly, if you wanted to generate Stream Links/Files on the fly, you can do so with that selection and it will run that for every child detail item. In the same vein, those lines have their own actions, again slightly different by object type.
-
-<img width="501" height="358" alt="image" src="https://github.com/user-attachments/assets/c65a06e6-0ae0-4dd9-90bd-7a5f36db6558" />
