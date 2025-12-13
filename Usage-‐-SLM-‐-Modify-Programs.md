@@ -1,10 +1,8 @@
----
-### THIS PAGE IS UNDER EDIT
----
-
 No matter if a Movie, TV Show, or Video was added through search, import, or manual selection, that does not mean they are set in stone. You can use the `Previously Bookmarked` block to make any update as desired.
 
 ![image](https://github.com/user-attachments/assets/4d34d26a-6948-4cfc-8728-9369d688ed3d)
+
+### Basics
 
 All that is necessary is selecting an item from the list and clicking the `Edit` button.
 
@@ -18,7 +16,11 @@ Whether modifying a visible or hidden program, upon editing, you will be brought
 
 ![image](https://github.com/user-attachments/assets/895cb065-106f-4269-bf2d-0919f834fcf0)
 
-This is also the same space you would be thrown into should you choose to edit a program while bookmarking. Within this area are many functions, as will be discussed. For instance, one such thing you can do just by looking is to check on the status of generation results.
+For performance reasons, only 100 line items are initially loaded. As you scroll down, more become available. Nevertheless, as will be discussed below, you can affect changes to large swaths of the items using filtering and/or global controls. As such, even a TV Show with thousands of Episodes can be easily handled without worry!
+
+### Reviewing Programs and Stream Links/Files
+
+This screen is also the same space you would be thrown into should you choose to edit a program while bookmarking. Within this area are many functions, as will be discussed. For instance, one such thing you can do just by looking is to check on the status of generation results.
 
 ![image](https://github.com/user-attachments/assets/761510bb-67eb-404a-abdc-d3566d2d3330)
 
@@ -30,7 +32,9 @@ Note that the `Current Stream Link` field for Movies and TV Show episodes will a
 
 The `Current Stream Link` field having the `skipped_for_override` or `strm_must_use_override` value lets you know a Stream Link/File file was creating using the `Stream Link/Files Override` value that was input.
 
-Aside from these modification, there is much more that can be done here. Potential actions at the program and details levels include:
+### Core Functions
+
+Aside from these modifications, there is much more that can be done here. Potential actions at the program and details levels include:
 
 * Generating Stream Links/Files
 * Hiding
@@ -54,7 +58,9 @@ There is very little that is beyond the reach of an end-user to modify if necess
 
 ![image](https://github.com/user-attachments/assets/e838e53a-fb6b-41d4-9e89-443d750ec07c)
 
-In this same location, you can change other elements like hiding / unhiding using the **[Bookmarks Status](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Bookmark-Actions)** and Inputting or [importing](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Bookmark-Overrides) program-level metadata. Video Groups have even [more things to control](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Videos-and-Channels), such as the sort order. In other blocks, there is even the ability to assign / unassign **[labels](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Labels)**
+In this same location, you can change other elements like hiding / unhiding using the **[Bookmarks Status](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Bookmark-Actions)** and inputting or [importing](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Bookmark-Overrides) program-level metadata. Video Groups have even [more things to control](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Videos-and-Channels), such as the sort order. In other blocks, there is even the ability to assign / unassign **[labels](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Labels)**
+
+### Managing Detail Level
 
 Down in the details, you can manually add additional TV Show Episodes and Videos:
 
@@ -65,23 +71,42 @@ Similarly, these and any of the existing ones can be deleted. However, if it is 
 
 ![image](https://github.com/user-attachments/assets/66533af0-a686-42a2-b132-9b649292d3af)
 
+### Global Controls
+
 In some situations, you may want to take actions against a mass of TV Show Episodes or Videos at once. In these situations, there is a "Global" block.
 
 ![image](https://github.com/user-attachments/assets/983b6530-cfc1-4a61-8be9-464724b60dc2) ![image](https://github.com/user-attachments/assets/98b6c911-c77a-4bd4-a1e2-a6b61c50ecbf)
 
-[GLOBAL WRITE UP HERE]
+From the global selection dropdown, you can choose which TV Show Episodes or Videos you want to run actions against.
 
-With any of these selections, whenever you are ready, you can click to execute the actions, either continuing to ensure everything is as you desire or finishing up and moving on to your next task (if any).
+![image](https://github.com/user-attachments/assets/9d1b2bb4-4d6d-43a8-a68a-a7f669493fa7) ![image](https://github.com/user-attachments/assets/28c0429b-c341-45d6-b694-bc32f9b4cf1e)
+
+With TV Shows, you could make the changes happen to every episode, only in a specific season, or all episode through a designated season. It is much the same with Videos, except there are no differentiators like Seasons. However, with both TV Shows and Videos, you can actually use the filter functionality to get it down to whatever you want and then run these actions against only what is visible.
+
+![image](https://github.com/user-attachments/assets/a693f4a8-2f1c-487a-ae96-f067f26e584c)
+
+Most fields are available for modification, although there are some exceptions where it doesn't make logical sense. For instance, with Videos, you cannot assign the same `Video Link` to every single one of them. In order for an item field to be changed among your selection, you must check off that specific global version of the field.
+
+![image](https://github.com/user-attachments/assets/a972a70d-eee1-4918-85bb-4b4488cef424)
+
+That way, global changes will only impact exactly where you want them to while leaving all other fields alone. As a use case example, if you have a TV Show where neither Gracenote nor TMDB have duration data, you'd want to use the import metadata function to get all that detail. Yet, when doing so, you also end up with Episode Titles and Summaries, which you may not need. In that case, you could then use the global function to clear out the Episode Titles and Summaries for the individual episodes while retaining that Duration data.
+
+### Wrapping Up
+
+When mixing actions from the global and detail level, and including the program level and other items like manual order, there is a priority order. It will always go:
+
+1. Deleting Program or Hiding Program
+2. Deleting Item or Global Delete
+3. Hiding/Moving Item or Global Hiding/Moving
+4. Saving Item Data
+5. Importing Item Metadata
+6. Global Modifying or Importing Metadata
+7. Manual Order (if applicable)
+
+Whenever you are ready for any or all of these tasks to be undertaken, you can click to execute the actions, either continuing to ensure everything is as you desire or finishing up and moving on to your next task (if any).
 
 ![image](https://github.com/user-attachments/assets/bc624aba-b47f-4182-8d87-6056b19b0cff)
 
 You can also cancel out anything you have done at anytime by just backing out without any execution.
 
 ![image](https://github.com/user-attachments/assets/cce3c02a-1fb5-48b0-a205-688870e32c0b)
-
-
-
-
-
-
-
