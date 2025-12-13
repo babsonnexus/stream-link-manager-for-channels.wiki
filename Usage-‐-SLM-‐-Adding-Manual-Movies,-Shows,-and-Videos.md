@@ -32,7 +32,7 @@ Since these are manual entries, you must give them a Stream Link/File Override (
 
 Another way to add Videos and a Video Group is by importing an existing playlist.
 
-<img width="1269" height="144" alt="image" src="https://github.com/user-attachments/assets/e898e115-caf1-4caa-8965-3d368c914cdc" />
+![image](https://github.com/user-attachments/assets/e898e115-caf1-4caa-8965-3d368c914cdc)
 
 Unlike with the other manual programs above, you do not need to input a `Title` and `Release Year`. Instead, these values are derived from the playlist itself, with the `Release Year` being set to that of the oldest video. For example, a YouTube playlist would be something like `https://www.youtube.com/playlist?list=PL14ROmPIeY8pwm_a8IZJtpIL60E1dLu6L`.
 
