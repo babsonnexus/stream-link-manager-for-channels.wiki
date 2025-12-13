@@ -2,7 +2,7 @@
 
 ---
 
-There are so many ways and places to watch media nowadays, but just being able to figure out what's available and where is a massive pain!
+There are so many ways and places to watch media nowadays, but just being able to figure out what's available and where it is a massive pain!
 
 Some providers have tried to resolve this by making it possible to integrate disparate content. For instance, in client-based media players like <b>[Channels DVR](https://getchannels.com/)</b> and **[Infuse](https://firecore.com/infuse)**, users have the ability to add on-demand movies, TV show episodes, and videos through "<b>[Stream Links](https://getchannels.com/docs/channels-dvr-server/how-to/stream-links/)</b>" and "<b>[Stream Files](https://getchannels.com/docs/channels-dvr-server/how-to/stream-files/)</b>" that are housed alongside all other sources (recordings, local files, etc...). Some of these can also add <b>[custom linear stations](https://getchannels.com/custom-channels/)</b> by integrating streaming m3u playlists. And then there are even more ways to personalize the experience! While these engines are powerful, they have limitations that often require a fair bit of maintenance and know-how. But what if we could make the whole process a little... easier?
 
