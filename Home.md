@@ -16,7 +16,7 @@ Depending upon the end user's specific media consumption tools and clients, whic
 
 What these mean in detail and how to choose which is right for you is discussed elsewhere. This Wiki is meant to be your first and most up-to-date resource on all that <b>Streaming Library Manager</b> has to offer!
 
-<i><b>NOTE:</b> Some of the visuals seen in the videos and in the screen shots throughout this Wiki may be out of date as updates to format and functionality have been applied to the program. Also, as of 2025-12-10, the Wiki is in a state of flux in preparation for a major release update. As such, you may see features that are not available yet.</i>
+<i><b>NOTE:</b> Some of the visuals seen in the videos and in the screen shots throughout this Wiki may be out of date as updates to format and functionality have been applied to the program.</i>
 
 # Star History
 
