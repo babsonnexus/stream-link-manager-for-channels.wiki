@@ -103,7 +103,7 @@ When mixing actions from the global and detail level, and including the program 
 6. Global Modifying or Importing Metadata
 7. Manual Order (if applicable)
 
-Whenever you are ready for any or all of these tasks to be undertaken, you can click to execute the actions, either continuing to ensure everything is as you desire or finishing up and moving on to your next task (if any).
+Should you choose to `Generate Stream Links/Files` for the program, that will happen after all other actions. Whenever you are ready for any or all of these tasks to be undertaken, you can click to execute the actions, either continuing to ensure everything is as you desire or finishing up and moving on to your next task (if any).
 
 ![image](https://github.com/user-attachments/assets/bc624aba-b47f-4182-8d87-6056b19b0cff)
 
