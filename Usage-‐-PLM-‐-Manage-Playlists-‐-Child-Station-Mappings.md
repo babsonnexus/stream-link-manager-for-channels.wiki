@@ -18,7 +18,7 @@ With this information to test for, you can then set what you want to happen if t
 
 * If you are changing a field, you can choose what you want to do by either replacing, appending, or prepending the value in that field. With a positive test (i.e., equals, contains, etc...), you can either choose to replace the matching string or the entire field's contents. Should you be replacing a string with a REGEX pattern match, you can also use a REGEX pattern for the target replacement. Otherwise, putting in a REGEX pattern in a non-REGEX text will treat those values as literal. Conversely, with a negative test (i.e., not equals, does not contain, etc...), you can only replace the entire field's contents. The `Add` and `Save` buttons are disabled when you have an incorrect combination selected.
 
-* The value you want to change the string or field to. Once more, leaving this blank is okay as it would set the string/field to be nothing, thus removing whatever came from the source playlist.
+* The value you want to change the string or field to. Once more, leaving this blank is okay as it would set the string/field to be nothing, thus removing whatever came from the source playlist. You can also use the variable `var_use_source_field_value` and it will take the value of the source field and insert it in the entered text (An example of this is shown below).
 
 * Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent. Should you select `Make Parent`, it will only create a new parent if the child station is `Unassigned`; once it has a parent assignment, no new parent will be created again.
 
@@ -121,3 +121,31 @@ The result is although the originally imported m3u looked like this...
 With that, once loaded into something like Channels DVR, it plays exactly as expected:
 
 ![image](https://github.com/user-attachments/assets/035114cb-c06b-427d-a184-28d01f764636)
+
+---
+
+### Example #3: Using another field as a variable
+
+---
+
+Another use case for "[streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations)", and specifically [manual ones](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations), is when there are other sources that can be used to get the a linear source. For instance, the **[Distro TV](https://gitlab.com/miibeez/vlc-bridge-distrotv)** provider has not been updated to handle changes to the website, but there is a way around it using existing PLM functionality.
+
+![image](https://github.com/user-attachments/assets/e5fd10c6-0cff-4d4a-bc0c-561ef684f5be)
+
+1. If the `Source Playlist` is the **Distro TV** one...
+
+2. And the `Source Field` of `Channel ID` does not equal a blank value (i.e., it has a value)...
+
+3. If true, then change the target field of `URL` by replacing the entire contents with `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=https://www.distro.tv/live/var_use_source_field_value/` (i.e., `http://localhost:7901/playlists/streams/stream?url=https://www.distro.tv/live/var_use_source_field_value/`)
+
+Using this, the original stream URL that looks like this in the source m3u...
+
+![image](https://github.com/user-attachments/assets/5413bc0e-bed7-4906-905a-23a7fb453cd7)
+
+... gets transformed into this in the final PLM m3u:
+
+![image](https://github.com/user-attachments/assets/be2edc46-7de3-40af-a842-2d40fd473d16)
+
+This stream can then be consumed by downstream media clients like Channels DVR, VLC, and others:
+
+![image](https://github.com/user-attachments/assets/6a269d72-59cb-4a69-b47f-d6af5e50733b)
