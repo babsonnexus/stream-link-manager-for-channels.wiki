@@ -18,7 +18,29 @@ With this information to test for, you can then set what you want to happen if t
 
 * If you are changing a field, you can choose what you want to do by either replacing, appending, or prepending the value in that field. With a positive test (i.e., equals, contains, etc...), you can either choose to replace the matching string or the entire field's contents. Should you be replacing a string with a REGEX pattern match, you can also use a REGEX pattern for the target replacement. Otherwise, putting in a REGEX pattern in a non-REGEX text will treat those values as literal. Conversely, with a negative test (i.e., not equals, does not contain, etc...), you can only replace the entire field's contents. The `Add` and `Save` buttons are disabled when you have an incorrect combination selected.
 
-* The value you want to change the string or field to. Once more, leaving this blank is okay as it would set the string/field to be nothing, thus removing whatever came from the source playlist. You can also use the variable `var_use_source_field_value` and it will take the value of the source field and insert it in the entered text (An example of this is shown below).
+* The value you want to change the string or field to. Once more, leaving this blank is okay as it would set the string/field to be nothing, thus removing whatever came from the source playlist. You can also use a variable to get certain field values and it will take that and insert it in the entered text (An example of this is shown below). The available variables are:
+   * `var_use_source_field_value`: The selected "source field" for testing
+   * `var_use_field_channel_id_value`: Channel ID (channel-id)
+   * `var_use_field_title_value`: Station Name
+   * `var_use_field_tvg_name_value`: Guide Station Name/Callsign (tvg-name)
+   * `var_use_field_tvg_description_value`: Station Description (tvg-description)
+   * `var_use_field_tvg_logo_value`: Station Logo (tvg-logo)
+   * `var_use_field_tvg_chno_value`: Channel Number (tvg-chno)
+   * `var_use_field_channel_number_value`: Channel Number (channel-number)
+   * `var_use_field_tvc_guide_stationid_value`: Gracenote ID (tvc-guide-stationid)
+   * `var_use_field_tvg_id_value`: XML EPG Guide ID (tvg-id)
+   * `var_use_field_tvc_guide_placeholders_value`: Guide Placeholders (tvc-guide-placeholders)
+   * `var_use_field_group_title_value`: Categories (group-title)
+   * `var_use_field_tvc_stream_vcodec_value`: Stream Video Codec (tvc-stream-vcodec)
+   * `var_use_field_tvc_stream_acodec_value`: Stream Audio Codec (tvc-stream-acodec)
+   * `var_use_field_tvc_guide_title_value`: Guide Item Title (tvc-guide-title)
+   * `var_use_field_tvc_guide_description_value`: Guide Item Description (tvc-guide-description)
+   * `var_use_field_tvc_guide_art_value`: Guide Item Art (tvc-guide-art)
+   * `var_use_field_tvc_guide_tags_value`: Guide Item Tags (tvc-guide-tags)
+   * `var_use_field_tvc_guide_genres_value`: Guide Item Genres (tvc-guide-genres)
+   * `var_use_field_tvc_guide_categories_value`: Guide Item Categories (tvc-guide-categories)
+   * `var_use_field_url_value`: URL
+
 
 * Next, as referred to above, you can set the parent station. This can be any existing station, setting it to be `Ignore`, making it into a parent itself, or just left at `Manual Assignment` if you do not want the rule to set the parent. Should you select `Make Parent`, it will only create a new parent if the child station is `Unassigned`; once it has a parent assignment, no new parent will be created again.
 
@@ -130,13 +152,13 @@ With that, once loaded into something like Channels DVR, it plays exactly as exp
 
 Another use case for "[streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations)", and specifically [manual ones](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations), is when there are other sources that can be used to get the a linear source. For instance, the **[Distro TV](https://gitlab.com/miibeez/vlc-bridge-distrotv)** provider has not been updated to handle changes to the website, but there is a way around it using existing PLM functionality.
 
-![image](https://github.com/user-attachments/assets/e5fd10c6-0cff-4d4a-bc0c-561ef684f5be)
+![image](https://github.com/user-attachments/assets/3cc285cb-c77e-4fec-b687-79761cda21c0)
 
 1. If the `Source Playlist` is the **Distro TV** one...
 
-2. And the `Source Field` of `Channel ID` does not equal a blank value (i.e., it has a value)...
+2. And the `Source Field` of `URL` contains `/v1/master/`...
 
-3. If true, then change the target field of `URL` by replacing the entire contents with `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=https://www.distro.tv/live/var_use_source_field_value/` (i.e., `http://localhost:7901/playlists/streams/stream?url=https://www.distro.tv/live/var_use_source_field_value/`)
+3. If true, then change the target field of `URL` by replacing the entire contents with `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream?url=https://www.distro.tv/live/var_use_field_channel_id_value/` (i.e., `http://localhost:7901/playlists/streams/stream?url=https://www.distro.tv/live/var_use_field_channel_id_value/`)
 
 Using this, the original stream URL that looks like this in the source m3u...
 
