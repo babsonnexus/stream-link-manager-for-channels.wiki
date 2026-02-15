@@ -1,6 +1,6 @@
-Repull the Image and rebuild the Container. The ```program_files``` will be protected, so there should be no concerns about losing your settings and critical files.
+If you are new to Docker or have never upgraded a Container before, please [review the basics of Docker](https://community.getchannels.com/t/article-from-june-2021-docker-for-beginners/41078) first. **Streaming Library Manager** is no different than any other Docker Container. As such, [generic instructions](https://phoenixnap.com/kb/update-docker-image-container) for upgrading a Container apply. In other words, just repull the Image and rebuild the Container.
 
-If you are using ```Portainer```, you can use the ```Recreate``` button:
+While you can follow the command line steps as linked above, if you are using `Portainer` (as recommended), you can just click the `Recreate` button instead:
 
 ![image](https://github.com/user-attachments/assets/f16eccd8-2539-4678-80c8-22c1e4bbf94e)
 
