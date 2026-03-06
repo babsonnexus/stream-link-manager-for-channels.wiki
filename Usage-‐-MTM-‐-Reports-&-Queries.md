@@ -21,3 +21,9 @@ To navigate the data, there are several functions such as number of results per 
 ... and on individual columns:
 
 ![image](https://github.com/user-attachments/assets/5ff9add2-2837-4e3f-ba20-aaf41a603b62)
+
+You also have the ability to export the results and work in an outside tool like Excel.
+
+![image](https://github.com/user-attachments/assets/8b5509c8-25a8-4bba-9dc7-64245a1bdd37)
+
+![image](https://github.com/user-attachments/assets/6f77ac8e-ef2b-479f-90ad-53af2398eae7)
