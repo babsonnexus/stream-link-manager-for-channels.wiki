@@ -18,7 +18,7 @@ In order for this to be populated, at least one scrapping needs to happen. If th
 
 With all of this set, the PBS Stations playlist can be added directly to Channels DVR with the click of the button shown above.
 
-![image](https://github.com/user-attachments/assets/d826bdbd-16b6-435e-855f-392fa67d16da)
+![image](https://github.com/user-attachments/assets/41308b92-6126-4926-832e-5650920d2f0a)
 
 The data already contains everything necessary for a fully functional playlist, including unique channel IDs, individualized and differentiating icons, and Gracenote IDs for guide data. Of course, though, you can (and it is recommended to do so) select `Add to Playlists` instead and parse these through PLM like any regular station. This will give you the ability to quickly assign the ones you want and are entitled to and set the rest to ignore, well before these stations hit any other programs.
 
