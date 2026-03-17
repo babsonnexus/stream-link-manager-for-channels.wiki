@@ -1,4 +1,8 @@
-PBS streams local versions of its stations from its website, but it is not possible to directly integrate these outputs into PLM or other downstream consumers like Channels DVR. However, if you install the [**VLC Bridge PBS**](https://gitlab.com/miibeez/vlc-bridge-pbs) tool, you can quickly gain access to the local PBS stations and various substations (i.e., PBS Kids, Create, World, NHK World, First Nations Experience, etc..) that are available in your market. Nevertheless, this is not foolproof as the function is dependent upon internet geolocation, which oftentimes is not accurate, especially if you have a cellular or satellite provider. To resolve this situation and make sure you can receive your legally entitled stations is the **PBS Stations** internal playlist.
+PBS streams local versions of its stations from its website, but it is not possible to directly integrate these outputs into PLM or other downstream consumers like Channels DVR. However, if you install the [**VLC Bridge PBS**](https://gitlab.com/miibeez/vlc-bridge-pbs) tool, you can quickly gain access to the local PBS stations and various substations (i.e., PBS Kids, Create, World, NHK World, First Nations Experience, etc..) that are available in your market.
+
+![image](https://gitlab.com/-/project/44098137/uploads/08ac20cea06830277fd85ba2ef8042c7/image.png)
+
+Nevertheless, this is not foolproof as the function is dependent upon internet geolocation, which oftentimes is not accurate, especially if you have a cellular or satellite provider. To resolve this situation and make sure you can receive your legally entitled stations is the **PBS Stations** internal playlist.
 
 In order to use this, it is as simple as checking off the box for `PBS Stations` under `Internal Playlists` on the `Manage Playlists` page and putting in the base link to your local copy of **VLC Bridge PBS** (i.e., `http://localhost:7777`).
 
