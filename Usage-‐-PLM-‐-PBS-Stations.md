@@ -12,7 +12,7 @@ Once you have done so, a new playlist will appear under `Uploaded and Generated 
 
 ![image](https://github.com/user-attachments/assets/e164cc33-1db4-40ee-9ee2-ad098818045c)
 
-This playlists is created dynamically every time it is called, so it always up-to-date. The data it's based upon is scraped from the PBS website and API, and then stored in **Streaming Library Manager**. Thus, you can see this base data at any time in the **[Files](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-Files)** area:
+This playlist is created dynamically every time it is called, so it always up-to-date. The data it's based upon is scraped from the PBS website and API, and then stored in **Streaming Library Manager**. Thus, you can see this base data at any time in the **[Files](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-Files)** area:
 
 ![image](https://github.com/user-attachments/assets/e3447795-e08c-4a2c-acd6-16d449b1bff1)
 
