@@ -122,6 +122,10 @@ If you see a situation like this...
 
 ... the most likely culprit is the file type for the images. For instance, the Channels DVR app require images to be either `.png` or `.jpg`, unlike the web which can accept about anything.
 
+### [SLM/PLM] I'm trying to watch videos and/or live streams, but they don't work and the logs indicate I need to log in or some other similar errors
+
+It's a constant struggle to stay ahead of the video providers like YouTube. There is a three-tier (plus sub-tier) backup system for limiting the possibility of a video/live stream being completely unwatchable, but even that has the chance to fail. Usually, should this happen or Tier 3 has been activated, it will trigger automatic work and an update is coming. However, if you are experiencing an issue that is not shared by others, there are a couple of potential solutions. First, check on the video provider's website (especially YouTube) that you are are not being blocked. Too much activity at once can result in a temporary or permanent ban of your IP address, and you'll need to get a new one. If that is fine, you might have to force an update of the yt-dlp sub-program. If you are using Docker, just re-pulling the Image should be enough to get to this to work. If you are using the self-deployed method, Linux, or some other package manager, you might have to do this manually using direction in the Linux Installation area. If you are using Windows, you will probably have to wait for an update to come out.
+
 ### [MTM] I set the scheduler for a certain time and it is running hours earlier/later. | The time showing in the logs is wrong.
 Follow the directions related to "TIMEZONE" in the installation steps.
 
