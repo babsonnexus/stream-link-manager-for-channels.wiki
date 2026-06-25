@@ -52,6 +52,12 @@ Once all your selections are made, you can then click `Execute Visible`. Again, 
 
 ![](https://github.com/user-attachments/assets/fb45a9fc-ce0a-42f9-8315-73d79169c36d)
 
+You also have the option to automatically do the "Hide" function against the "None" selections by pressing the `+ Hide 'None' Action` button instead.
+
+![](https://github.com/user-attachments/assets/fb0b1327-ca0e-4904-91bf-f336bdb3b843)
+
+This will do everything `Execute Visible` does, except it changes "None" to "Hide".
+
 As noted above, one of the options is to edit the programs in more detail. What can be done there is discussed in totality [on its own page](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Modify-Programs).
 
 Of course, there is always the option to do nothing with what it is visible and just click `Clear Results` to return to the main menu.
