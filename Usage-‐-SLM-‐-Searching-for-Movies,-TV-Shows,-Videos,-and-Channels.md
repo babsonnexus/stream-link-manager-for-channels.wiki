@@ -6,7 +6,7 @@ Before searching, there are a number of options that can be selected. Most of th
 
 ![image](https://github.com/user-attachments/assets/de35b5c7-17c4-40a5-ad65-0c6075d636a1)
 
-Be aware that `Video` and `Channel` results are limited to 100, no matter if you put a larger number in `Quantity`. Also, the number of results, no matter the type, is the gross value. Hidden items, previously bookmarked ones, and videos below the designated video length are filtered out to make the net list that is seen. In other words, if you set a return for 20 results, but 15 of them already bookmarked or hidden or match the other filter criteria, you will only see 5 selections.
+Be aware that `Video` and `Channel` results may be limited to 100, no matter if you put a larger number in `Quantity`. This depends upon several technical factors with your setup, the version of SLM and its helper subprograms, and if certain backup features are executed or not. Also, the number of results, no matter the type, is the gross value. Hidden items, previously bookmarked ones, and videos below the designated video length are filtered out to make the net list that is seen. In other words, if you set a return for 20 results, but 15 of them already bookmarked or hidden or match the other filter criteria, you will only see 5 selections.
 
 After making your search (or entering nothing to see trending items), the default order is by best-match / popularity (by type). You can then choose to have the results re-display in alphabetical order and/or use the filter functionality (i.e., see only "Movie" or "TV Show" results).
 
