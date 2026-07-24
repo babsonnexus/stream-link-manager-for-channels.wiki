@@ -1,10 +1,10 @@
 The automated **[Check Station Status](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes-%E2%80%90-Check-Station-Status)** routine will run against all valid stations, but there are some ways to adjust this process, examine a single station, and see additional detail about them. This can all be found in the `Station Status` area, which becomes visible when `Check Station Status` is activated.
 
-![image](https://github.com/user-attachments/assets/fbd961dd-3058-4c19-bdc2-3c5e6c5d2716)
+![image](https://github.com/user-attachments/assets/e2564a27-8253-4104-a04f-0746e67579d0)
 
-Here, you can make some modifications to how the process functions.
+Elsewhere, on the `Summary` page, are a variety of settings you can make to control this process.
 
-![image](https://github.com/user-attachments/assets/76ccc689-cb93-4df7-b93f-04cdb3ba7827)
+![image](https://github.com/user-attachments/assets/949aae28-b818-419d-a677-f295bc9dfbd0)
 
 This includes:
 
