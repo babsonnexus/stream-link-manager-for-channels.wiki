@@ -1,6 +1,6 @@
 Whereas most of the options and controls for **Stream Link/File Manager** are covered in **[Manage Providers](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Manage-Providers)**, the actual acts of searching for, bookmarking, and maintaining Movies, TV Shows, and Videos happens in `Manage Programs`.
 
-![](https://github.com/user-attachments/assets/743b5958-ef84-470d-9909-0a31cd196390)
+![](https://github.com/user-attachments/assets/552c61e2-e92e-4875-868f-1982e0d237c3)
 
 In this area are a plethora of capabilities that are each discussed on their own individual pages.
 
