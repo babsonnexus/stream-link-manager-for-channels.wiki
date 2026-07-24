@@ -1,8 +1,8 @@
-At any time, on the `Final Playlists` page, you can click the ```Update m3u(s) and XML EPG(s)```. This is the process that will parse through all of these parent-child assignments and create the playlists and guide links that you will load into Channels DVR or other tools. It should be noted that when PLM processes a station, if a certain field does not have a value in the higher priority playlist, it will take that field from a lower priority one. For instance, if your preferred playlist does not have a "description", but a lower priority one does, it will get that "description" and make it available in the final output.
+At any time, on the `Summary` page, you can click the `Update m3u(s) and XML EPG(s)`. This is the process that will parse through all of the Parent-Child assignments and create the playlists and guide links that you will load into Channels DVR or other tools. It should be noted that when PLM processes a station, if a certain field does not have a value in the higher priority playlist, it will take that field from a lower priority one. For instance, if your preferred playlist does not have a "description", but a lower priority one does, it will get that "description" and make it available in the final output.
 
 ![e3ba0b4c08c7abceba0f1f7e10c04bdacc010572](https://github.com/user-attachments/assets/8a931bb1-da96-4ac7-988b-ff0c1b1ceb41)
 
-As before, this process can be automated and is discussed later. At this point, though, you will now have fully active m3u and EPG files that you can integrate. The links will be visible in this section of the page:
+As before, this process can be automated and is discussed elsewhere. At this point, though, you will now have fully active m3u and EPG files that you can integrate. The links will be visible in this section of the page:
 
 ![image](https://github.com/user-attachments/assets/db522039-36f8-46fd-b226-6672a0aeb4ed)
 
