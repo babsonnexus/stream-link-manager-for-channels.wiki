@@ -1,6 +1,7 @@
 Before doing anything with **Stream Link/File Manager**, you must set your country correctly (if it was not found or set incorrectly during initialization). This determines which streaming services are available to you. This setting, along with all ones related to search defaults, can be found on the `Manage Programs` page:
 
-![image](https://github.com/user-attachments/assets/c2f5afb5-1eaa-497c-b226-0e24951427b9)
+![image](https://github.com/user-attachments/assets/321efaac-1993-4ebb-82fb-27708cf43432)
+
 
 Click `Save Default` after you have selected your country and preferred language, along with various other options such as:
 
