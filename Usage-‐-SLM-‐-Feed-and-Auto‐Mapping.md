@@ -12,7 +12,7 @@ Once done, the menu shown above will appear. Expanding `Show/Hide` will reveal t
 
 The first area under `Show/Hide` is called `Rules`:
 
-![](https://github.com/user-attachments/assets/d4325727-3156-4a1b-bed0-d142319a118d)
+![](https://github.com/user-attachments/assets/bd550254-5350-4ec2-a475-bf04a9104bf9)
 
 Here, you can set up what items you want your feed to check. The selections are very much the same as **New & Updated** with a few caveats.
 
@@ -24,15 +24,15 @@ Here, you can set up what items you want your feed to check. The selections are 
 
    ![](https://github.com/user-attachments/assets/a69cd3a5-a766-496a-bb7a-1af6794abfc9)
 
-4. The `Minimum Video Length (Seconds)` can be overwritten from the default setting.
+4. The `Minimum Video Length` and `Max Videos` can be overwritten from the default setting.
 
-In the example shown in the screenshot above, there are three rules. They are:
+As an example, let's say we have three Feed Rules:
 
 * On all Movie & TV Show Providers, get today and the prior two days. This is because JustWatch sometimes adds programs post-dated, especially on certain providers. As such, this user wants to make sure they always get the late additions.
 
-* For most YouTube subscribed Channels, get posted videos that are longer than the default `Minimum Video Length (Seconds)`. This prevents most of the YouTube "Shorts" from clogging up the feed.
+* For most YouTube subscribed Channels, get posted videos that are longer than the default `Minimum Video Length`. This prevents some lower quality content that should be a "Short" from appearing.
 
-* Some YouTube providers post videos that are short length, but aren't "Shorts". These ones have their own rule where the `Minimum Video Length (Seconds)` is overwritten with zero in order to make sure all their videos appear.
+* Some YouTube providers post videos that are in that length, but are actually worthwhile. These ones have their own rule where the `Minimum Video Length` is overwritten with zero in order to make sure all their videos appear.
 
 Thus the feed will consist of built-in functionality mixed with user controlled **[Provider Groups](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Settings:-Provider-Groups)**, differentiating between what is expected for Movies & TV Shows versus Videos.
 
