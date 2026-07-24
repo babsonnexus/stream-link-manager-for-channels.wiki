@@ -1,12 +1,12 @@
-While there are many sources for playlists, not all of the resulting stations are valid or working for any number of reasons. Or, similarly, a source playlist might have a mix of HLS and MPEG-TS streams and it is not clear which ones are which. As such, it can be frustrating to launch a station and find that it is not available only after the fact. To alleviate this issue, users can turn on the `Check Station Status` option in the `Final Playlists` area.
+While there are many sources for playlists, not all of the resulting stations are valid or working for any number of reasons. Or, similarly, a source playlist might have a mix of HLS and MPEG-TS streams and it is not clear which ones are which. As such, it can be frustrating to launch a station and find that it is not available only after the fact. To alleviate this issue, users can turn on the `Check Station Status` option in the `Summary` area.
 
-![image](https://github.com/user-attachments/assets/201a092e-1121-49c4-909b-9e4c84269e37)
+![image](https://github.com/user-attachments/assets/4f544dec-5836-4a09-86af-3e54cb37e5e4)
 
 This is off by default for reasons that will be outlined below. However, just turning it on here is not enough; you must also activate it for each source playlist in the `Manage Playlists` area.
 
 ![image](https://github.com/user-attachments/assets/65e9f3b6-6c70-4e3d-927e-260ff6d5aa86)
 
-There are some playlists that you would most likely not want to run this process for. For instance, HDHR might not be a good choice because the rapid nature of the checks might result in filling all the available tuners and ending up with a false negative. For similar reasons, **[PLM Internal Playlists](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations)** should most likely not be checked off because of the circular references and slower start-up time for some stations. Also, things tied to other tools like [**Chrome Capture for Channels**](https://community.getchannels.com/t/chrome-capture-for-channels/36667/130), HDMI encoder capture, and similar situations would not be best.
+There are some playlists that you would most likely not want to run this process for. For instance, HDHR might not be a good choice because the rapid nature of the checks might result in filling all the available tuners and ending up with a false negative. For similar reasons, **[PLM Internal Playlists](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Internal-Stations)** should most likely not be checked off because of the circular references and slower start-up time for some stations. Also, things tied to other tools like Chrome capture (i.e., PrismCast), HDMI encoder capture (i.e., ADBTuner), and similar situations would not be best.
 
 Further, on the `Assigned` and `Unassigned` pages, you can choose to disable this feature for each unique child station, especially if one is being particularly troublesome.
 
@@ -40,9 +40,9 @@ You can see similar results in the `Unassigned` and `Assigned` stations pages, t
 
 ![image](https://github.com/user-attachments/assets/763b16e6-b846-4ab3-804e-9b9a0608fac9)
 
-Or, to get a quick glance, visit the `Final Playlists` summary area:
+Or, to get a quick glance, visit the `Summary` area:
 
-![Image](https://github.com/user-attachments/assets/7fe10ac3-4fbe-489b-8f6f-cab44cdb9996)
+![Image](https://github.com/user-attachments/assets/3b4b876c-6ba7-47bc-a4c2-dce1c762b128)
 
 Do note that the "Disabled" bar is only visible if the `Check Station Status` feature is enabled.
 
