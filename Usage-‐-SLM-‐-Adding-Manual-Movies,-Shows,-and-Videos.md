@@ -36,7 +36,7 @@ Another way to add Videos and a Video Group is by importing an existing playlist
 
 Unlike with the other manual programs above, you do not need to input a `Title` and `Release Year`. Instead, these values are derived from the playlist itself, with the `Release Year` being set to that of the oldest video. For example, a YouTube playlist would be something like `https://www.youtube.com/playlist?list=PL14ROmPIeY8pwm_a8IZJtpIL60E1dLu6L`.
 
-_NOTE: At this time, only YouTube playlists can be imported directly using this method. However, in the future, modifications will be made to expand to other providers like Twitch. In the meantime, if you want to use them, you must use the manual method as highlighted above. Also, this function may only import the first 100 videos in the Playlist, depending upon several technical factors related to your setup, the version of SLM and its helper subprograms, and if certain back functions have been executed._
+_NOTE: At this time, only YouTube playlists can be imported directly using this method. However, in the future, modifications will be made to expand to other providers like Twitch. In the meantime, if you want to use them, you must use the manual method as highlighted above._
 
 Once you do the import, though, you'll be brought to a similar setup as seen with manual videos.
 
