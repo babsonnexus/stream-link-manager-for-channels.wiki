@@ -4,10 +4,10 @@ Before doing anything with **Stream Link/File Manager**, you must set your count
 
 Click `Save Default` after you have selected your country and preferred language, along with various other options such as:
 
-* Minimum Video Length (Seconds)
 * Number of results (per type) you want to show up when you search
 * Which providers you want to check for new and updated programs
 * If you want to hide previously bookmarked programs from search
+* Various controls for what type and how many videos you want to see
 
 Please be advised that only certain country/language combinations are valid. A non-exhaustive list is available [here](https://apis.justwatch.com/docs/api/#locales).
 
