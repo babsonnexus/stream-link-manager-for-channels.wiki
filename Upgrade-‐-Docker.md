@@ -10,4 +10,4 @@ When the option comes up, make sure "Re-pull image and redeploy" is selected.
 
 It then rebuilds the Image and the Container with all the original command lines. Remember to delete the old, unused Image afterwards.
 
-Otherwise, you could use tools like **[Docker Watch](https://dockwatch.wiki/)** or **[Watchtower](https://github.com/nicholas-fedor/watchtower/)** to always have the latest version. This solution can also be set to get rid of the old Image, too.
+Otherwise, you could use tools like **[DockWatch](https://dockwatch.wiki/)** (recommended) or **[Watchtower](https://github.com/nicholas-fedor/watchtower/)** to always have the latest version. This solution can also be set to get rid of the old Image, too.
