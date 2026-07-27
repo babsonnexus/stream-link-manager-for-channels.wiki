@@ -24,17 +24,17 @@ The end result is that if you have multiple copies of a particular station, you 
 
 This is as opposed to the "Fallback" feed option. Here, the process is similar, but not exact. It starts the same, but then:
 
-4. If one is found, break it out to the appropriate list type (non-sTRMLNK or STRMLNK; Gracenote if any Child or the Parent has Gracenote IDs, otherwise non-Gracenote)
+4. If one is found, break it out to the appropriate list type (non-STRMLNK or STRMLNK; Gracenote if any Child or the Parent has Gracenote IDs, otherwise non-Gracenote)
 5. Parse those lists out to a final MPEG-TS and STRMLNK m3u(s) and XML guide(s), with a special link for each resulting station
 
-Here, it does not matter if you have multiple copies of a particular station; it is actually encouraged. Instead of getting a link directly to one source, PLM acts an intermediary with its own specialized link, like this:
+Here, it does not matter if you have multiple copies of a particular station; it is actually encouraged. Instead of getting a URL directly to one source, PLM acts an intermediary with its own specialized link, like this:
 
 ```
 #EXTINF:-1 tvc-guide-title="HGTV" channel-id="plm_0204" tvg-id="6104" tvg-name="HGTVD" tvg-logo="https://tmsimg.fancybits.co/assets/s49788_ll_h15_ab.png?w=360&h=270" tvg-chno="1204" channel-number="1204" tvg-description="No description available..." tvc-guide-description="No description available..." group-title="HD" tvc-guide-stationid="49788" tvc-guide-art="" tvc-guide-tags="" tvc-guide-genres="" tvc-guide-categories="" tvc-guide-placeholders="" tvc-stream-vcodec="" tvc-stream-acodec="",HGTV
 http://localhost:7901/playlists/streams/fallback?parent=plm_0204
 ```
 
-What happens when this link is engaged is that PLM undertakes a process to verify, in priority order, if the child station is functioning as expected. If it is, it then passed on that link to the consuming media tool, like Channels DVR. If it finds the station is unavailable, then it moves on to the next one in order, repeating the process until it finds one or exhausts all potential child stations. In other words, something like Channels DVR calls "HGTV". It hits this link in PLM, which then tests the "Channels TVE" source and finds it is working. At that point, PLM parses the "Channels TVE" link to Channels DVR and it starts playing. Conversely, if it finds the "Channels TVE" source is unavailable, it then proceeds to ADBTuner and returns that one if a test reveals it is available. But let's say all ADBTuner tuners are in use. In that case, it will then move down to Roku Bridge and go through the same analysis. Therefore, instead of there being "one version of the truth" like the "Default" feed, there are endless possibilities depending upon your setup. The tradeoff is that you must use PLM as the middleman and that it can take longer to tune to a specific station, especially if it has to go through multiple options. Also, there are a number of prerequisites to consider before jumping in to using the "Fallback" feed.
+What happens when this link is engaged is that PLM undertakes a process to verify, in priority order, if the child station is functioning as expected. If it is, it then passed on that link to the consuming media tool, like Channels DVR. If it finds the station is unavailable, then it moves on to the next one in order, repeating the process until it finds one or exhausts all potential child stations. In other words, something like Channels DVR calls "HGTV". It hits this link in PLM, which then tests the "Channels TVE" source and finds it is working. At that point, PLM parses the "Channels TVE" URL to Channels DVR and it starts playing. Conversely, if it finds the "Channels TVE" source is unavailable, it then proceeds to ADBTuner and returns that one if a test reveals it is available. But let's say all ADBTuner tuners are in use. In that case, it will then move down to Roku Bridge and go through the same analysis. Therefore, instead of there being "one version of the truth" like the "Default" feed, there are endless possibilities depending upon your setup. The tradeoff is that you must use PLM as the middleman and that it can take longer to tune to a specific station, especially if it has to go through multiple options. Also, there are a number of prerequisites to consider before jumping in to using the "Fallback" feed.
 
 ### Fallback - Setting Stream Type
 
@@ -80,7 +80,7 @@ Use **[Child Station Mappings](https://github.com/babsonnexus/stream-link-manage
 * **AND set 'Parent' to:** `Manual Assignment`
 * **AND set 'Stream Format Override' to:** `None`
 
-<img width="1125" height="50" alt="image" src="https://github.com/user-attachments/assets/273e1230-477c-4c5f-9f99-62da8434407e" />
+![](https://github.com/user-attachments/assets/273e1230-477c-4c5f-9f99-62da8434407e)
 
 Also, set the source playlist to be `MPEG-TS`, too.
 
@@ -100,7 +100,7 @@ Occasionally, there will be a HLS stream that cannot play in MPEG-TS no matter w
 Detected HLS playlist instead of MPEG-TS
 ```
 
-For these situation, PLM has a built-in function that can convert HLS to MPEG-TS so that it can be used in the same "Fallback" mechanism. In order to trigger this, you must set either the source playlist or the individual child station to a `Stream Format` of `HLS (Locked)`.
+For these situations, PLM has a built-in function that can convert HLS to MPEG-TS so that it can be used in the same "Fallback" mechanism. In order to trigger this, you must set either the source playlist or the individual child station to a `Stream Format` of `HLS (Locked)`.
 
 ![](https://github.com/user-attachments/assets/ddb679d9-1974-4612-961f-2418aaaa3e95)
 
@@ -110,7 +110,7 @@ In order for the "Fallback" feed to function, there are a number of settings to 
 
 ![](https://github.com/user-attachments/assets/d6ba4933-858e-4191-96cf-a6bdf950930a)
 
-For instance, if PLM and Channels DVR are on the same server, `localhost` or `host.docker.internal` may be appropriate. If they are in separate locations, you may want this as a the machine name or IP address. No matter your desire, in order to modify this, navigate to PLM in the base root you want. Then, toggle `Add URL tag to m3u(s)` to on and save. At this point, the value in the `URL Root` field will update and should match what you want. After that, you can turn `Add URL tag to m3u(s)` off and save again, or leave it on if you want this option.
+For instance, if PLM and Channels DVR are on the same server, `localhost` or `host.docker.internal` may be appropriate. If they are in separate locations, you may want this as the machine name or IP address. No matter your desire, in order to modify this, navigate to PLM in the base root you want. Then, toggle `Add URL tag to m3u(s)` to on and save. At this point, the value in the `URL Root` field will update and should match what you want. After that, you can turn `Add URL tag to m3u(s)` off and save again, or leave it on if you want this option.
 
 Next, there are a number of items under `Stations & Testing`.
 
