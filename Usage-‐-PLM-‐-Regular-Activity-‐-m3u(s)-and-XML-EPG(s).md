@@ -1,8 +1,8 @@
-At any time, on the `Summary` page, you can click the `Update m3u(s) and XML EPG(s)`. This is the process that will parse through all of the Parent-Child assignments and create the playlists and guide links that you will load into Channels DVR or other tools. It should be noted that when PLM processes a station, if a certain field does not have a value in the higher priority playlist, it will take that field from a lower priority one. For instance, if your preferred playlist does not have a "description", but a lower priority one does, it will get that "description" and make it available in the final output.
+At any time, on the `Summary` page, you can click the `Update m3u(s) and XML EPG(s)` button. This is the process that will parse through all of the Parent-Child assignments and create the playlists and guide links that you will load into Channels DVR or other tools, depending upon which [Feed(s)](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-m3u(s)-and-XML-EPG(s)-%E2%80%90-Feeds) you have selected. It should be noted that when PLM processes a station, if a certain field does not have a value in the higher priority playlist, it will take that field from a lower priority one. For instance, if your preferred playlist does not have a "description", but a lower priority one does, it will get that "description" and make it available in the final output.
 
 ![e3ba0b4c08c7abceba0f1f7e10c04bdacc010572](https://github.com/user-attachments/assets/8a931bb1-da96-4ac7-988b-ff0c1b1ceb41)
 
-As before, this process can be automated and is discussed elsewhere. At this point, though, you will now have fully active m3u and EPG files that you can integrate. The links will be visible in this section of the page:
+As with other similar functions, this process can be [automated](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Processes). No matter the generation method, though, you will then have fully active m3u and EPG files that you can integrate. The links will be visible in this section of the page:
 
 ![image](https://github.com/user-attachments/assets/db522039-36f8-46fd-b226-6672a0aeb4ed)
 
@@ -10,7 +10,7 @@ As before, this process can be automated and is discussed elsewhere. At this poi
 
 ![7d29a9e78fb4a76389438800549f02a6ff5f67ea](https://github.com/user-attachments/assets/0b122137-be06-4262-b106-07a132a9103d)
 
-From this point, you could directly load these playlists into Channels DVR with a click of a single button.
+For Channels DVR users, from this point, you could directly load these playlists into Channels DVR with a click of a single button.
 
 ![image](https://github.com/user-attachments/assets/2f6657a3-df78-43e4-8540-35c14df8256b)
 
