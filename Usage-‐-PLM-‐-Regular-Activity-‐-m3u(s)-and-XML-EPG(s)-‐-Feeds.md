@@ -1,9 +1,3 @@
----
-
-### IN DEVELOPMENT, ONLY AVAILABLE IN PRERELEASE
-
----
-
 ### Overview and Default Feed(s)
 
 Which types of [m3u playlists and XML guide data](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-m3u(s)-and-XML-EPG(s)) get generated is dependent upon the "Feed(s)" that you choose. These can be found on the PLM `Summary` page as part of the `Feeds and Playlists` settings.
