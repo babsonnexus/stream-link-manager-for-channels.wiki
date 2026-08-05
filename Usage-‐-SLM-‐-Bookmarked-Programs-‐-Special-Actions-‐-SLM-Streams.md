@@ -51,7 +51,9 @@ As previously discussed, there are actually two potential engines for SLM Stream
 
 ![image](https://github.com/user-attachments/assets/ae319954-355b-4a24-a603-2f5305c394cb)
 
-At the time of this writing, YouTube has been identified as broken with the default method, so switching to that secondary method is necessary. As such, a pattern of `youtu` will capture any type of YouTube link and move it from the default HLS to the MPEG-TS way. Should in the future this be unnecessary, the pattern can be easily removed. After doing so, the Stream Files need to be regenerated, but that can take place during normal automation routines. Similarly, any and all other patterns can be added here. It is up to you to decide which, if any, providers you want to use this function with. Per the discussion above, you will want to test which method works best for your provider.
+At the time of this writing, YouTube has been identified as broken with the default method. You do have the potential of adding the use of a **[PO Token server](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations)**, but this is highly experimental and may still not work. As such, switching to that secondary method is recommended. 
+
+In order to activate the secondary method, a pattern of `youtu` has been added. SLM will capture any type of YouTube link with this and move it from the default HLS to the MPEG-TS way. Should in the future this be unnecessary, or you want to use the HLS method with or without PO Tokens, the pattern can be easily removed. After doing so, the Stream Files need to be regenerated, but that can take place during normal automation routines. Similarly, any and all other patterns can be added here. It is up to you to decide which, if any, providers you want to use this function with. Per the discussion above, you will want to test which method works best for your provider.
 
 YouTube, though, as a company is the most aggressive in targeting the tools necessary for these capabilities to work. Due to this, a "Special Treatment" is also available for these videos.
 
