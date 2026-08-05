@@ -1,14 +1,14 @@
 While maintaining your own m3u using the "[Manual Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations)" option is available, it does not take advantage of the functionality inherent in PLM. Clicking on `Streaming Stations` will reveal the "Managed Stations" area for this tool:
 
-![image](https://github.com/user-attachments/assets/eb56118d-92d3-4502-9dca-8ee42fcc9ea8)
+![image](https://github.com/user-attachments/assets/9099d1f1-7958-4ff8-945f-e650f80507c5)
 
-![image](https://github.com/user-attachments/assets/93638f8e-71a0-4025-af55-bae4e1fbc518)
+![image](https://github.com/user-attachments/assets/85ee46b1-9f7a-42d9-821a-7988a52d2e00)
 
-If you do not see this navigation option, you need to check `Linear: Playlist Manager Extension [PLM]` on the `Settings` page and save that first. Once this is done and you have activated `Linear: PLM Streaming Stations Add-on` (on by default), you will find an option under `Internal Playlists` on the `Manage Playlists` page called `Streaming Stations`.
+If you do not see this option, review the [general settings for Streaming Stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations). While there are several items that apply to both the "Manual" and "Managed" methods, a significant set relates specifically to the "Managed" way.
 
-![image](https://github.com/user-attachments/assets/ee313b47-8be5-40e6-81ae-9c31446f5da7)
+![image](https://github.com/user-attachments/assets/1cdd6bb8-9028-4011-b3c0-228a578a1c07)
 
-On this page, you have similar settings for overall **Playlist Manager**, with the ability of `Streaming Stations` to have its own station numbers and maximum number of stations per playlist. How you approach this will depend upon how you intend to integrate Streaming Stations, either directly into something like Channels DVR or parsing through the main PLM functionality.
+Similar to settings for overall **Playlist Manager**, `Streaming Stations` has its own station numbers and maximum number of stations per playlist. How you approach this will depend upon how you intend to integrate Streaming Stations, either directly into something like Channels DVR or parsing through the main PLM functionality, which is recommended.
 
 Meanwhile, outside the core settings, is the input and testing area. In the first row, you can select a `Source`, put a `URL`, and click the `Test` button, which will do the same function as going to the direct links discussed under [manual stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Manual-Stations).
 
@@ -32,7 +32,7 @@ Should you be using the `Live Stream (MPEG-TS)` option for something like a MPEG
 
 ![JP_ScreenShot_2025_01_24_16_38_46](https://github.com/user-attachments/assets/c22ed8e5-f7dd-4d2d-9a49-fd5f1dae5f90)
 
-_**NOTE**: Due to YouTube's aggressive actions around eliminating outside tools that access their streams, it is highly recommended to permanently switch that content to the "MPEG-TS" option._
+_**NOTE**: Due to YouTube's aggressive actions around eliminating outside tools that access their streams, it is highly recommended to permanently switch that content to the "MPEG-TS" option. If you want to stick with the "HLS" methodology, you also have the ability to provide a PO Token server, which, as discussed in the main Streaming Stations article, may provide a workaround for YouTube's stance._
 
 With this confirmation, you can then `Add` these details as stations of your own. You could even use the `Custom` selections if you know an m3u8.
 
