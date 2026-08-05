@@ -15,7 +15,7 @@ This works with a variety providers including _YouTube_, _Twitch_, _CBS News_, a
 
 Some content requires a another approach, especially to get MPEG-TS streams. For instance, a MPEG-DASH Media Presentation Description (MPD) live stream would not work with the above way. However, if you use the base link of `http://[SLM_SERVER]:[SLM_PORT]/playlists/streams/stream_mpegts?url=[URL_TO_CONTENT]` such that it would look something like `http://localhost:5000/playlists/streams/stream_mpegts?url=https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd`, then that will create a valid MPEG-TS stream that can be consumed by tools like Channels DVR, VLC, and more. Please note that this way uses a totally different methodology compared to the one described above. As always, it is up to you to decide which is the best option for your particular use case.
 
-_**NOTE**: Due to YouTube's aggressive actions around eliminating outside tools that access their streams, it is highly recommended to permanently switch that content to the "MPEG-TS" option._
+_**NOTE**: Due to YouTube's aggressive actions around eliminating outside tools that access their streams, it is highly recommended to permanently switch that content to the "MPEG-TS" option. If you want to stick with the "HLS" methodology, you also have the ability to provide a PO Token server, which, as discussed in the main Streaming Stations article, may provide a workaround for YouTube's stance._
 
 ---
 
