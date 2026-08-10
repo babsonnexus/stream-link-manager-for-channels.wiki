@@ -36,7 +36,12 @@ As shown above, there is no HLS option in the "Fallback" feed; the choices are e
 
 #### ADBTuner
 
-This is MPEG-TS by default and requires no changes.
+This is MPEG-TS by default and requires no changes. However, you may want to modify the Docker container to include the environment variable setting for `KNOWN_STREAM_DEFAULT_TIMEOUT`:
+
+![](https://github.com/user-attachments/assets/77341b41-e6e7-40fa-ad52-f34b2b333716)
+![](https://github.com/user-attachments/assets/47ab2502-fcbc-4e4a-8ab0-6916d76ba661)
+
+This is the amount of time ADBTuner keeps a tuner alive after a disconnect. In the event that a playback client like Channels DVR loses the resulting ADBTuner stream for a moment, it is useful to keep it running for a quicker reconnect. In the example shown above, it was set to 60 seconds, but it could be more or less depending upon your needs and acceptable risk level.
 
 #### Channels TVE
 
