@@ -1,15 +1,23 @@
-### Overview and Default Feed(s)
+### Overview and Playlist Behavior
 
-Which types of [m3u playlists and XML guide data](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-m3u(s)-and-XML-EPG(s)) get generated is dependent upon the "Feed(s)" that you choose. These can be found on the PLM `Summary` page as part of the `Feeds and Playlists` settings.
+Which types of [m3u playlists and XML guide data](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Regular-Activity-%E2%80%90-m3u(s)-and-XML-EPG(s)) get generated is dependent upon the "Playlist Behavior" and "Feed(s)" that you choose. These can be found on the PLM `Summary` page as part of the `Feeds and Playlists` settings.
 
-![](https://github.com/user-attachments/assets/b22f6b56-ac93-4bd3-9a7e-5a05ef8e5dba)
+![](https://github.com/user-attachments/assets/f3dcc7be-4c6b-4a80-bee4-8d915b6866dc)
+
+The Feed options are discussed in detail below. No matter which Feed(s) you choose, though, they are constrained by what is selected from the `Playlist Behavior` dropdown.
+
+![](https://github.com/user-attachments/assets/a6af1976-1d09-473d-a215-a903b105b6a1)
+
+By default, the Gracenote and Non-Gracenote stations are separated into their own specific playlists. However, you have the ability to select generating playlists that are a combination of Gracenote and Non-Gracenote stations, either in addition to or in place of the default setting. No matter which Feed(s) you have, they all will follow this rule. Just note that the more playlists that require XML guide data, the longer the generation process will take.
+
+### Default Feed(s)
 
 Out of the box, the "Default" feed is active, although this can be disabled at any time. The "Default" feed consists of playlists that reflect the following process:
 
 1. Go through each Parent station
 2. Find the highest priority Child stations that is not "Disabled" (either manually or by testing)
 3. If no available Child stations are found, the Parent is skipped
-4. If one is found, add it to the appropriate list type (HLS, MPEG-TS, STRMLNK; Gracenote vs. Non-Gracenote there within)
+4. If one is found, add it to the appropriate list type (HLS, MPEG-TS, STRMLNK; Gracenote vs. Non-Gracenote or combined there within)
 5. Parse those lists out to final m3u(s) and XML guide(s)
 
 The end result is that if you have multiple copies of a particular station, you end up with the highest priority one available. For instance, if you have something like "HGTV" on Channels TVE, ADBTuner, Roku Bridge, and PrismCast (in that preference order), then if the Channels TVE option is accessible, the resulting final station will point to the Channels TVE link. If it is not accessible for whatever reason, then it will receive the ADBTuner link instead. More so, since the Channels TVE source playlist is HLS by default, and ADBTuner is MPEG-TS, then the station moves from the a HLS m3u to a MPEG-TS one. The bottom line is that you end up with a single station that refers to a specific source, with nothing in the middle.
@@ -18,7 +26,7 @@ The end result is that if you have multiple copies of a particular station, you 
 
 This is as opposed to the "Fallback" feed option. Here, the process is similar, but not exact. It starts the same, but then:
 
-4. If one is found, break it out to the appropriate list type (non-STRMLNK or STRMLNK; Gracenote if any Child or the Parent has Gracenote IDs, otherwise non-Gracenote)
+4. If one is found, break it out to the appropriate list type (non-STRMLNK or STRMLNK; Gracenote or combined if any Child or the Parent has Gracenote IDs, otherwise non-Gracenote)
 5. Parse those lists out to a final MPEG-TS and STRMLNK m3u(s) and XML guide(s), with a special link for each resulting station
 
 Here, it does not matter if you have multiple copies of a particular station; it is actually encouraged. Instead of getting a URL directly to one source, PLM acts an intermediary with its own specialized link, like this:
