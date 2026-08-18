@@ -8,7 +8,7 @@ Uncheck the box for `Linear: Playlist Manager Extension [PLM]` and click save. W
 
 Assuming PLM is set to be on, there are some additional inputs that you can find on the `Summary` page.
 
-![image](https://github.com/user-attachments/assets/332929b6-3c67-4f31-bfc3-8226b5ce1fe6)
+![image](https://github.com/user-attachments/assets/7b5bc8db-cc34-46f1-8d98-e0b6c2f7bba4)
 
 One is the station number you would like to start at, with a default of `1000`. Each new Parent that is added will increase this value by one.
 
