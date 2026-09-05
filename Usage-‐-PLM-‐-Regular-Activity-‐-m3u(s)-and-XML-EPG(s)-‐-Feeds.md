@@ -8,7 +8,7 @@ The Feed options are discussed in detail below. No matter which Feed(s) you choo
 
 ![](https://github.com/user-attachments/assets/a6af1976-1d09-473d-a215-a903b105b6a1)
 
-By default, the Gracenote and Non-Gracenote stations are separated into their own specific playlists. However, you have the ability to select generating playlists that are a combination of Gracenote and Non-Gracenote stations, either in addition to or in place of the default setting. No matter which Feed(s) you have, they all will follow this rule. Just note that the more playlists that require XML guide data, the longer the generation process will take.
+By default, the Gracenote and Non-Gracenote stations are separated into their own specific playlists. However, you have the ability to select generating playlists that are a combination of Gracenote and Non-Gracenote stations, either in addition to or in place of the default setting. No matter which Feed(s) you have, they all will follow this rule. Just note that the more playlists that require XML guide data, the longer the generation process may take.
 
 ### Default Feed(s)
 
@@ -36,7 +36,15 @@ Here, it does not matter if you have multiple copies of a particular station; it
 http://localhost:7901/playlists/streams/fallback?parent=plm_0204
 ```
 
-What happens when this link is engaged is that PLM undertakes a process to verify, in priority order, if the child station is functioning as expected. If it is, it then passed on that link to the consuming media tool, like Channels DVR. If it finds the station is unavailable, then it moves on to the next one in order, repeating the process until it finds one or exhausts all potential child stations. In other words, something like Channels DVR calls "HGTV". It hits this link in PLM, which then tests the "Channels TVE" source and finds it is working. At that point, PLM parses the "Channels TVE" URL to Channels DVR and it starts playing. Conversely, if it finds the "Channels TVE" source is unavailable, it then proceeds to ADBTuner and returns that one if a test reveals it is available. But let's say all ADBTuner tuners are in use. In that case, it will then move down to Roku Bridge and go through the same analysis. Therefore, instead of there being "one version of the truth" like the "Default" feed, there are endless possibilities depending upon your setup. The tradeoff is that you must use PLM as the middleman and that it can take longer to tune to a specific station, especially if it has to go through multiple options. Also, there are a number of prerequisites to consider before jumping in to using the "Fallback" feed.
+What happens when this link is engaged is that PLM undertakes a process to verify, in priority order, if the child station is functioning as expected. If it is, it then passes on that link to the consuming media tool, like Channels DVR. If it finds the station is unavailable, then it moves on to the next one in order, repeating the process until it finds one or exhausts all potential child stations. In other words, something like Channels DVR calls "HGTV". It hits this link in PLM, which then tests the "Channels TVE" source and finds it is working. At that point, PLM parses the "Channels TVE" URL to Channels DVR and it starts playing. Conversely, if it finds the "Channels TVE" source is unavailable, it then proceeds to ADBTuner and returns that one if a test reveals it is available. But let's say all ADBTuner tuners are in use. In that case, it will then move down to Roku Bridge and go through the same analysis. Therefore, instead of there being "one version of the truth" like the "Default" feed, there are endless possibilities depending upon your setup.
+
+The tradeoff is that you must use PLM as the middleman and that it can take longer to tune to a specific station, especially if it has to go through multiple options. That said, if a Parent only has one active Child, there is an option to bypass getting the fallback link and instead get the direct one in the playlist, thus speeding up tuning.
+
+![](https://github.com/user-attachments/assets/370e85d8-1b09-4ffe-94d2-3e2f7b98351a)
+
+This can be especially useful for things like security cameras that use the `rtsp` carrying standard. Channels DVR can parse `rtsp` when it is called directly, but unable to do so when `http` forwards to it, thus making the need for a direct link higher.
+
+Beyond this, there are a number of prerequisites to consider before jumping in to using the "Fallback" feed.
 
 ### Fallback - Setting Stream Type
 
