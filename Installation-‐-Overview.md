@@ -31,7 +31,7 @@ Just follow one of these paths throughout the entire installation, doing the ste
 
    * Run **one** of the following commands in your terminal to install the required Playwright Chromium browser:
 
-     **If Python is installed...**
+     **If Python is installed (recommended)...**
      ```
      python -m playwright install --with-deps chromium
      ```
