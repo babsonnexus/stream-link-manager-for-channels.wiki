@@ -32,4 +32,8 @@ This will bring you to the `More Parents` page. Conversely, you can navigate to 
 
 ![image](https://github.com/user-attachments/assets/0eff2bfb-8cf2-4dc3-9fd7-f6f061f88707)
 
-There are a plethora of potential fields to edit here, although almost all of them are optional.
+There are a plethora of potential fields to edit here, although almost all of them are optional. One special one in particular is `Additional XML Guide Categories`.
+
+![image](https://github.com/user-attachments/assets/76b2d457-2f98-4034-ae9f-161b7458aa22)
+
+For consumption tools like Channels DVR, when a station receives its guide data from a XML source, it ignores the guide categories in the playlist. As such, what this does is append additional categories to the individual programs of that station in the XML guide source, thus ensuring the these programs can use them for other features like automatic station lists. Think of the idea of adding a tag for "Olympics" to a FAST provider station that contains that type of programming, but does not label it as such.
