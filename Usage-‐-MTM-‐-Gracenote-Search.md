@@ -1,6 +1,6 @@
 **Gracenote Search** is a tool used to find the correct `Gracenote ID` for a station, something very useful for getting guide data when using extensions like PLM. While there are other solutions available for this in various locations like **OliveTin for Channels**, the MTM approach is to have the visual interaction be at the forefront. Please note that an active subscription to Channels DVR is required to use this tool.
 
-There are two approaches to searching for Gracenote IDs, notably the base function that uses the capabilities that come with Channels DVR, and another that builds and stores a local map. Each have their strengths and tradeoffs to consider.
+There are two approaches to searching for Gracenote IDs, notably the base function that uses the capabilities that come with Channels DVR, and another that builds and stores a local map. Each have their strengths and tradeoffs to consider. Also, if you are non-Docker user, please make sure you have the **Playwright Chromium Browser** installed by [following the directions in the prerequisites](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Overview#windows--linux--python).
 
 ![image](https://github.com/user-attachments/assets/435797ad-617d-480e-89e0-f277fcf7fcdc)
 
