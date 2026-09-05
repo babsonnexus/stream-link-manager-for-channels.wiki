@@ -11,19 +11,36 @@ Just follow one of these paths throughout the entire installation, doing the ste
 
 ![SLM Installation Decision Tree v2](https://github.com/user-attachments/assets/0cd52be1-bbe3-45ea-98b3-ecf906d2565f)
 
-* **[Docker](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Docker)**
+---
+
+### [Docker](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Docker)
+
    * For those unfamiliar with Docker, it is fairly easy to [install Docker Desktop as a stand-alone application](https://www.docker.com/products/docker-desktop).
+
    * If you are installing Docker in Windows, set up Windows Subsystem for Linux (WSL) first by following [these directions](https://community.getchannels.com/t/espn-fox-sports-with-custom-channels-via-eplustv/31144/591).
+
    * _Channels DVR_ users who have deployed [OliveTin for Channels](https://community.getchannels.com/t/37609) (including its core component [Project One-Click](https://community.getchannels.com/t/39669)) can use that, as well, to simplify the process.
 
-* **[Windows](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Windows)**
-   * If you are planning on using the video functionality either for [live streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations) or [on-demand watching](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams), please install **[Node.js](https://nodejs.org/)** first. It is recommended to use **[v24.13.0](https://nodejs.org/en/download/archive/v24.13.0)** to avoid compatibility issues.
+   * All other prerequisites are taken care of during the normal Docker build.
 
-* **[Linux](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Linux)**
-   * If you are planning on using the video functionality either for [live streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations) or [on-demand watching](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams), please install **[Node.js](https://nodejs.org/)** first. It is recommended to use **[v24.13.0](https://nodejs.org/en/download/archive/v24.13.0)** to avoid compatibility issues.
+---
 
-* **[Python](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Python)**
-   * If you are planning on using the video functionality either for [live streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations) or [on-demand watching](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams), please install **[Node.js](https://nodejs.org/)** first. It is recommended to use **[v24.13.0](https://nodejs.org/en/download/archive/v24.13.0)** to avoid compatibility issues.
+### [Windows](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Windows) | [Linux](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Linux) | [Python](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Installation-%E2%80%90-Python)
+
+   * If you are planning on using the video functionality either for [live streaming stations](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations-%E2%80%90-Managed-Stations) or [on-demand watching](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams), or you are going to use certain automations like [building a Gracenote map](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-MTM-%E2%80%90-Gracenote-Search), please install **[Node.js](https://nodejs.org/)** first. It is recommended to use **[v24.13.0](https://nodejs.org/en/download/archive/v24.13.0)** to avoid compatibility issues.
+
+   * Run **one** of the following commands in your terminal to install the required Playwright Chromium browser:
+
+     **If Python is installed...**
+     ```
+     python -m playwright install --with-deps chromium
+     ```
+     **If Python is not installed but Node.js is...**
+     ```
+     npx playwright install --with-deps chromium
+     ```
+
+---
 
 As a general note, it does not matter "where" <b>Streaming Library Manager</b> is installed. The only requirements are:
 
