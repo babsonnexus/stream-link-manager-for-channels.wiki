@@ -26,6 +26,8 @@ You can also get a point-in-time snapshot of available Gracenote stations by run
 
 Here, you can see the option to enter in one or many zip/postal codes, although only U.S. and Canadian ones are considered valid and all others or incorrect input ones are ignored. It should be noted that spaces should not be used, especially for the Canadian ones. With this, when the process runs, it takes these localities as providers and combines them with every found national provider in the U.S. and Canada. Going one-by-one, it searches for unique Gracenote IDs and other information about them, including locally cache'ing their logos. This process can take a significant amount of time and is resource intensive, so it is recommended to only run this on an ad-hoc basis or, at most, once per day.
 
+_**WARNING:** Docker users who are consuming [videos](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-SLM-%E2%80%90-Bookmarked-Programs-%E2%80%90-Special-Actions-%E2%80%90-SLM-Streams) and [video streams](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-PLM-%E2%80%90-Streaming-Stations) via SLM/PLM processing should avoid doing so during the function that builds Gracenote maps as there may be errors._
+
 After it runs, on the `Gracenote Search` page, you will see a button for displaying the results, with a number telling you how many Gracenote IDs are available.
 
 ![image](https://github.com/user-attachments/assets/192be4fb-2a41-4bb1-b2e5-8e6f437b18a8)
