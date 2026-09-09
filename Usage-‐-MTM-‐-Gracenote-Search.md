@@ -44,6 +44,10 @@ The available fields in this method can also help determine if the source is val
 
 ![image](https://github.com/user-attachments/assets/fdf36d2a-7f77-4ad2-9055-f867bb5be48e)
 
+The same results are stored in a local database table that can be exported through the **[Files](https://github.com/babsonnexus/stream-link-manager-for-channels/wiki/Usage-%E2%80%90-Controls-%E2%80%90-Files)** area to a spreadsheet tool to do more detailed analysis.
+
+![image](https://github.com/user-attachments/assets/22eef4a3-07a4-42ba-93b2-6810123ea47e)
+
 ### Final Selection
 
 Although some of the columns are different between the methods, they both share the same core information that is needed. Once you identify the correct station, you can copy the `Gracenote ID` from the first column and use it elsewhere.
