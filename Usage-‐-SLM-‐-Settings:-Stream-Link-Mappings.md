@@ -20,7 +20,7 @@ For instance, here is one for getting the provided PeacockTV Stream Links into a
 
 ![image](https://github.com/user-attachments/assets/421602f2-8b94-42a0-a153-549addd279d3)
 
-* **If 'Stream Link' contains:** `peacocktv.com/watch/asset/.+?/([a-zA-Z0-9\\-]+)$`
+* **If 'Stream Link' contains:** `peacocktv.com/watch/asset/.+?/([a-zA-Z0-9\-]+)$`
 * **For 'Object Type:** `MOVIE or SHOW`
 * **Do this activity:** `Replace pattern (REGEX) with...`
 * **Using this:** `peacocktv.com/deeplink?deeplinkData={"pvid":"\1","type":"PROGRAMME","action":"PLAY"}`
